@@ -141,5 +141,11 @@
  "oBest": "Is fearr: {p}",
  "oDesc": "Féach ar dhá uimhirphláta Eorpacha agus abair an bhfuil an dara ceann níos sine nó níos nuaí. Cé mhéad a bheidh ceart agat as a chéile?",
  "oEasy": "Tosaitheoir",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dúshlán an lae",
+ "gFree": "Cleachtadh",
+ "gShare": "Comhroinn",
+ "gCopied": "Cóipeáilte",
+ "gDays": "Laethanta as a chéile: {p}",
+ "gWait": "An chéad dúshlán eile i gceann {p}"
 }

@@ -141,5 +141,11 @@
  "oBest": "Record : {p}",
  "oDesc": "Regardez deux plaques européennes et dites si la deuxième est plus ancienne ou plus récente. Combien de bonnes réponses d'affilée ?",
  "oEasy": "Débutant",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Défi du jour",
+ "gFree": "Entraînement",
+ "gShare": "Partager",
+ "gCopied": "Copié",
+ "gDays": "Jours d'affilée : {p}",
+ "gWait": "Prochain défi dans {p}"
 }

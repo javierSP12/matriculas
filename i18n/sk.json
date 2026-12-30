@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Pozrite si dve európske značky a povedzte, či je druhá staršia alebo novšia. Koľko ich uhádnete v rade?",
  "oEasy": "Začiatočník",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Denná výzva",
+ "gFree": "Tréning",
+ "gShare": "Zdieľať",
+ "gCopied": "Skopírované",
+ "gDays": "Dni v rade: {p}",
+ "gWait": "Ďalšia výzva o {p}"
 }

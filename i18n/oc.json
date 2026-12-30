@@ -141,5 +141,11 @@
  "oBest": "Rècord: {p}",
  "oDesc": "Guarda dues matricules europèes e ditz se era dusau ei mès anciana o mès naua. Guaires n'endonvies de seguit?",
  "oEasy": "Principiant",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Rèpte diari",
+ "gFree": "Practica",
+ "gShare": "Compartir",
+ "gCopied": "Copiat",
+ "gDays": "Dies seguits: {p}",
+ "gWait": "Rèpte següent en {p}"
 }

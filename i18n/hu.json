@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Nézz meg két európai rendszámot, és mondd meg, hogy a második régebbi vagy újabb. Hányat találsz el egymás után?",
  "oEasy": "Kezdő",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Napi kihívás",
+ "gFree": "Gyakorlás",
+ "gShare": "Megosztás",
+ "gCopied": "Másolva",
+ "gDays": "Napok egymás után: {p}",
+ "gWait": "Következő kihívás: {p}"
 }

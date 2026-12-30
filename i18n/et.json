@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Vaata kahte Euroopa numbrimärki ja ütle, kas teine on vanem või uuem. Mitu sa järjest ära arvad?",
  "oEasy": "Algaja",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Päeva väljakutse",
+ "gFree": "Harjutamine",
+ "gShare": "Jaga",
+ "gCopied": "Kopeeritud",
+ "gDays": "Päevi järjest: {p}",
+ "gWait": "Järgmise väljakutseni {p}"
 }

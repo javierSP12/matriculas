@@ -141,5 +141,11 @@
  "oBest": "Récord: {p}",
  "oDesc": "Mira dúas matrículas europeas e di se a segunda é máis antiga ou máis nova. Cantas acertas seguidas?",
  "oEasy": "Principiante",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Reto diario",
+ "gFree": "Práctica",
+ "gShare": "Compartir",
+ "gCopied": "Copiado",
+ "gDays": "Días seguidos: {p}",
+ "gWait": "Próximo reto en {p}"
 }

@@ -141,5 +141,11 @@
  "oBest": "Rècord: {p}",
  "oDesc": "Mira dues matrícules europees i digues si la segona és més antiga o més nova. Quantes n'encertes seguides?",
  "oEasy": "Principiant",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Repte diari",
+ "gFree": "Pràctica",
+ "gShare": "Comparteix",
+ "gCopied": "Copiat",
+ "gDays": "Dies seguits: {p}",
+ "gWait": "Pròxim repte en {p}"
 }

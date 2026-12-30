@@ -141,5 +141,11 @@
  "oBest": "Rekordas: {p}",
  "oDesc": "Pažiūrėkite į du europietiškus numerius ir pasakykite, ar antras senesnis, ar naujesnis. Kiek atspėsite iš eilės?",
  "oEasy": "Naujokas",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dienos iššūkis",
+ "gFree": "Treniruotė",
+ "gShare": "Dalintis",
+ "gCopied": "Nukopijuota",
+ "gDays": "Dienos iš eilės: {p}",
+ "gWait": "Kitas iššūkis po {p}"
 }

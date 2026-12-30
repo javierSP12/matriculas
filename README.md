@@ -30,6 +30,10 @@ The region is picked on a map for the countries in `data/regions/` (Natural Eart
 
 `data/map.json` comes from Natural Earth 1:50m (public domain), equal-area projection. Crimea is drawn as part of Ukraine, matching the plate codes.
 
+## Daily challenge
+
+`js/daily.js`: the map game opens with five plates seeded by the visitor's calendar day (number 1 is 2026-12-30), the same for everyone on the same version of the site. `play.html#free` is endless practice. Progress, days in a row and records stay in `localStorage`; the share button uses the phone's share sheet or copies the text. Changing `SHAPES`, the seed or the plate data changes the plates of the day.
+
 ## Older or newer game
 
 `/<language>/older.html` (`site/templates/older.html`, `js/older.js`): one plate shows its year, the visitor says whether the next is older or newer, and a mistake ends the streak. `nextPlate` in `js/rounds.js` only uses plates dated within ten years whose dates don't overlap; the gap starts at 10 years and shrinks to 1. Beginners see the country; in Pro it is hidden until the answer, and plates that fit another country are left out. The best streak of each level stays in the browser (`localStorage`).

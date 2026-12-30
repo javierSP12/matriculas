@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import { COUNTRIES } from '../js/countries/index.js';
 import { written } from '../js/countries/guess.js';
 import { makeRounds, nextPlate, yearsBetween, countryPoints, yearPoints } from '../js/rounds.js';
+import { dayNumber, seeded, squares } from '../js/daily.js';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
 const modules = Object.fromEntries(Object.entries(COUNTRIES).map(([cc, c]) => [cc, c.create(c.files.map(read))]));
@@ -44,4 +45,10 @@ test('older or newer: always one right answer, both ways, and closer as the stre
   }
   assert.ok(older / n > 0.35 && older / n < 0.65, `older ${older / n}`);
   const mean = (l) => l.reduce((a, b) => a + b, 0) / l.length; assert.ok(mean(gaps.start) > mean(gaps.end));
+});
+test('daily challenge: the same for everyone, different every day', () => {
+  const of = (d) => makeRounds(modules, 5, seeded(d)).map((q) => q.text + (q.region?.options ?? '')).join('|');
+  assert.equal(of(5), of(5)); assert.equal(new Set(Array.from({ length: 60 }, (_, i) => of(i + 1))).size, 60);
+  assert.equal(dayNumber(new Date(2026, 11, 30, 23, 59)), 1); assert.equal(dayNumber(new Date(2026, 11, 31, 0, 1)), 2); assert.equal(dayNumber(new Date(2027, 11, 30, 12)), 366);
+  assert.equal(squares([5000, 3200, 1500, 0]), '🟩🟨🟧🟥');
 });

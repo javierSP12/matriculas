@@ -141,5 +141,11 @@
  "oBest": "Record: {p}",
  "oDesc": "Privește două numere europene și spune dacă al doilea este mai vechi sau mai nou. Câte ghicești la rând?",
  "oEasy": "Începător",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Provocarea zilei",
+ "gFree": "Antrenament",
+ "gShare": "Distribuie",
+ "gCopied": "Copiat",
+ "gDays": "Zile la rând: {p}",
+ "gWait": "Următoarea provocare în {p}"
 }

@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Se på to europeiske bilskilt og si om det andre er eldre eller nyere. Hvor mange klarer du på rad?",
  "oEasy": "Nybegynner",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dagens utfordring",
+ "gFree": "Øving",
+ "gShare": "Del",
+ "gCopied": "Kopiert",
+ "gDays": "Dager på rad: {p}",
+ "gWait": "Neste utfordring om {p}"
 }

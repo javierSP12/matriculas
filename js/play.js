@@ -1,6 +1,7 @@
-// "Where is this plate from?": five plates, a map of Europe, then the region and the year.
+// "Where is this plate from?": the five plates of the day, the same for everyone, or endless practice (#free); a map of Europe, then the region and the year.
 import { load, COUNTRIES } from './countries/index.js';
-import { initLang, t, lang, countryName } from './i18n.js';
+import { initLang, t, lang, countryName, store } from './i18n.js';
+import { dayNumber, seeded, played, save, daysRun, finishDay, untilTomorrow, squares, number, shareButton } from './daily.js';
 import { drawPlate } from './plate.js';
 import { makeRounds, countryPoints, regionPoints, yearPoints, YEARS } from './rounds.js';
 
@@ -9,8 +10,8 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const button = (cls, text, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
 const SVG = 'http://www.w3.org/2000/svg';
 const svg = $('map'); const panel = $('panel'); const list = $('guess');
-const number = (n) => new Intl.NumberFormat(lang).format(n);
 
+let daily = location.hash !== '#free'; let day; let clock;
 let map; let modules = {}; let rounds; let at; let total; let chosen; let open = false;
 let zones = null; let zone = null;                  // regions of the country on the map, and the chosen one
 const shapes = {};
@@ -76,7 +77,10 @@ function leave() {                                  // back from the regions to 
   flight += 1; zones = null; zone = null; $('zones').replaceChildren(); delete svg.dataset.mode; svg.querySelectorAll('.gone').forEach((p) => p.classList.remove('gone')); look(0, 0, 1);
 }
 function start() {
-  rounds = makeRounds(modules, 5); rounds.forEach((q) => { if (q.region) q.map = regionsOf(q.cc); }); at = 0; total = 0; document.body.classList.remove('over'); $('end').replaceChildren(); question();
+  clearInterval(clock); day = dayNumber(); const done = daily ? played(day) : [];
+  $('levels').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', (b.dataset.level === 'daily') === daily));
+  rounds = daily ? makeRounds(modules, 5, seeded(day)) : makeRounds(modules, 5);
+  rounds.forEach((q, i) => { q.points = done[i] ?? 0; if (q.region && i >= done.length) q.map = regionsOf(q.cc); }); at = Math.min(done.length, rounds.length); total = done.reduce((a, b) => a + b, 0); document.body.classList.remove('over'); $('end').replaceChildren(); if (at < rounds.length) question(); else finish();
 }
 function question() {
   const q = rounds[at]; q.points = 0; chosen = null; open = true; score(); leave();
@@ -100,6 +104,7 @@ function add(points) { rounds[at].points += points; total += points; score(); }
 function bonus(q, left, max, done) {
   const [what, ...rest] = left;
   if (!what) {
+    if (daily) save(day, rounds.slice(0, at + 1).map((x) => x.points));   // a reload goes on from here
     const next = button('go', t('gNext'), () => { at += 1; if (at < rounds.length) question(); else finish(); });
     panel.replaceChildren(...done, next); next.focus({ preventScroll: true }); return;
   }
@@ -152,9 +157,19 @@ function finish() {
     const a = el('a', 'pick-one'); a.href = `./#${q.cc === 'es' ? '' : `${q.cc}/`}${encodeURIComponent(q.text.replace(/ /g, '-'))}`;
     a.append(drawPlate(modules[q.cc], q.result), el('span', 'pick-name', countryName(q.cc)), el('b', '', number(q.points))); return a;
   });
-  const again = button('go', t('gAgain'), start); const big = el('p', 'total', number(total)); big.append(el('small', '', ` / ${number(rounds.length * 5000)}`));
-  $('end').replaceChildren(big, ...rows, again); again.focus({ preventScroll: true });
+  const big = el('p', 'total', number(total)); big.append(el('small', '', ` / ${number(rounds.length * 5000)}`));
+  const marks = squares(rounds.map((q) => q.points)); const show = el('p', 'result-row', marks); show.setAttribute('aria-hidden', 'true');
+  const share = shareButton(`${t('game')}${daily ? ` #${day}` : ''}\n${marks} ${number(total)} / ${number(rounds.length * 5000)}`); const other = el('a', 'more-game', t('older')); other.href = 'older.html';
+  if (daily) {
+    finishDay(day); const run = el('p', 'streak', t('gDays', { p: number(daysRun(day)) })); const wait = el('p', 'streak');
+    const tick = () => { if (dayNumber() !== day) { start(); return; } wait.textContent = t('gWait', { p: untilTomorrow() }); }; tick(); clock = setInterval(tick, 15000);
+    share.classList.add('go'); $('end').replaceChildren(el('p', 'which', `${t('gDaily')} #${day}`), big, show, run, share, wait, button('', t('gFree'), () => mode(false)), ...rows, other); share.focus({ preventScroll: true });
+  } else {
+    const best = Math.max(total, Number(store.get('mapBest')) || 0); store.set('mapBest', best); const again = button('go', t('gAgain'), start);
+    $('end').replaceChildren(big, show, el('p', 'streak', t('oBest', { p: number(best) })), again, share, ...rows, other); again.focus({ preventScroll: true });
+  }
 }
+function mode(d) { daily = d; history.replaceState(null, '', d ? location.pathname : '#free'); scrollTo(0, 0); start(); }
 
 try {
   await initLang($('lang')); $('round').textContent = '…';
@@ -165,5 +180,6 @@ try {
   list.append(new Option(t('fCountry'), ''), ...Object.keys(COUNTRIES).map((cc) => new Option(countryName(cc), cc)).sort((a, b) => a.text.localeCompare(b.text, lang)));
   list.onchange = () => { if (list.value) choose(list.value); };
   await Promise.all(Object.keys(COUNTRIES).map(async (cc) => { modules[cc] = await load(cc).catch(() => null); }));
+  $('levels').onclick = (e) => { const l = e.target.dataset.level; if (l && (l === 'daily') !== daily) mode(l === 'daily'); };
   start();
 } catch (e) { console.error(e); panel.replaceChildren(el('p', 'ask', t('sLoad'))); }

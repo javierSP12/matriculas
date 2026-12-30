@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Titta på två europeiska skyltar och säg om den andra är äldre eller nyare. Hur många klarar du i rad?",
  "oEasy": "Nybörjare",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dagens utmaning",
+ "gFree": "Övning",
+ "gShare": "Dela",
+ "gCopied": "Kopierat",
+ "gDays": "Dagar i rad: {p}",
+ "gWait": "Nästa utmaning om {p}"
 }

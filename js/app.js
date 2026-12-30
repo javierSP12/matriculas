@@ -1,6 +1,7 @@
 import { load, homeOf, COUNTRIES, DATED, PLACED } from './countries/index.js';
 import { guess, written } from './countries/guess.js';
 import { drawPlate, star } from './plate.js';
+import { dayNumber, played, daysRun, untilTomorrow, number } from './daily.js';
 import { initLang, t, value, lang, store, countryName } from './i18n.js';
 import { dateText, typeText, headline } from './text.js';
 import { initScene } from './scene.js';
@@ -151,6 +152,18 @@ function ask(found) {
   $('pick').showModal();
 }
 $('pickClose').addEventListener('click', () => $('pick').close());
+// Games: a menu with today's challenge and the records; the red dot means it hasn't been played yet
+function games() {
+  const day = dayNumber(); const points = played(day); const run = daysRun(day); const done = points.length >= 5; const line = (k, v) => (Number(v) ? t(k, { p: number(Number(v)) }) : '');
+  $('playBtn').classList.toggle('new', !done);
+  $('gDaily').textContent = [done && `✓ ${t('gPts', { p: number(points.reduce((a, b) => a + b, 0)) })}`, run && t('gDays', { p: number(run) }), done && t('gWait', { p: untilTomorrow() })].filter(Boolean).join(' · ');
+  $('gMap').textContent = line('oBest', localBest('mapBest')); $('gOlder').textContent = line('oBest', Math.max(localBest('olderBest-easy'), localBest('olderBest-pro')));
+}
+const localBest = (k) => Number(store.get(k)) || 0;
+$('playBtn').addEventListener('click', (e) => { if (e.ctrlKey || e.metaKey || e.shiftKey) return; e.preventDefault(); games(); $('games').showModal(); });
+$('gamesClose').addEventListener('click', () => $('games').close());
+$('games').addEventListener('click', (e) => { if (e.target === $('games')) $('games').close(); });
+games(); addEventListener('pageshow', games);
 $('pick').addEventListener('click', (e) => { if (e.target === $('pick')) $('pick').close(); });
 
 // When several countries fit, the plate works as a select: hover it (or tap it, or press an arrow key) and the list opens above.

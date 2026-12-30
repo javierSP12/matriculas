@@ -141,5 +141,11 @@
  "oBest": "Best: {p}",
  "oDesc": "Look at two European number plates and say whether the second is older or newer. How many can you get in a row?",
  "oEasy": "Beginner",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Daily challenge",
+ "gFree": "Practice",
+ "gShare": "Share",
+ "gCopied": "Copied",
+ "gDays": "Days in a row: {p}",
+ "gWait": "Next challenge in {p}"
 }

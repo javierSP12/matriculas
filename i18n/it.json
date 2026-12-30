@@ -141,5 +141,11 @@
  "oBest": "Record: {p}",
  "oDesc": "Guarda due targhe europee e di' se la seconda è più vecchia o più recente. Quante ne indovini di fila?",
  "oEasy": "Principiante",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Sfida del giorno",
+ "gFree": "Allenamento",
+ "gShare": "Condividi",
+ "gCopied": "Copiato",
+ "gDays": "Giorni di fila: {p}",
+ "gWait": "Prossima sfida tra {p}"
 }

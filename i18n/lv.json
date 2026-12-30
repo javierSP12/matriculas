@@ -141,5 +141,11 @@
  "oBest": "Rekords: {p}",
  "oDesc": "Apskati divas Eiropas numura zīmes un pasaki, vai otrā ir vecāka vai jaunāka. Cik uzminēsi pēc kārtas?",
  "oEasy": "Iesācējs",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dienas izaicinājums",
+ "gFree": "Treniņš",
+ "gShare": "Kopīgot",
+ "gCopied": "Nokopēts",
+ "gDays": "Dienas pēc kārtas: {p}",
+ "gWait": "Nākamais izaicinājums pēc {p}"
 }

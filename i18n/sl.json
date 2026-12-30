@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Poglej dve evropski tablici in povej, ali je druga starejša ali novejša. Koliko jih uganeš zapored?",
  "oEasy": "Začetnik",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dnevni izziv",
+ "gFree": "Vaja",
+ "gShare": "Deli",
+ "gCopied": "Kopirano",
+ "gDays": "Dnevi zapored: {p}",
+ "gWait": "Naslednji izziv čez {p}"
 }

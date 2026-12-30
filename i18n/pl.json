@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Zobacz dwie europejskie tablice i powiedz, czy druga jest starsza, czy nowsza. Ile odgadniesz z rzędu?",
  "oEasy": "Początkujący",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Wyzwanie dnia",
+ "gFree": "Trening",
+ "gShare": "Udostępnij",
+ "gCopied": "Skopiowano",
+ "gDays": "Dni z rzędu: {p}",
+ "gWait": "Następne wyzwanie za {p}"
 }

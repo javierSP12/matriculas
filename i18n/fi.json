@@ -141,5 +141,11 @@
  "oBest": "Ennätys: {p}",
  "oDesc": "Katso kahta eurooppalaista kilpeä ja sano, onko toinen vanhempi vai uudempi. Montako saat oikein peräkkäin?",
  "oEasy": "Aloittelija",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Päivän haaste",
+ "gFree": "Harjoittelu",
+ "gShare": "Jaa",
+ "gCopied": "Kopioitu",
+ "gDays": "Päiviä peräkkäin: {p}",
+ "gWait": "Seuraava haaste: {p}"
 }

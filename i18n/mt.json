@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Ħares lejn żewġ pjanċi Ewropej u għid jekk it-tieni waħda hijiex eqdem jew aktar ġdida. Kemm taqta' wara xulxin?",
  "oEasy": "Prinċipjant",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Sfida tal-jum",
+ "gFree": "Prattika",
+ "gShare": "Aqsam",
+ "gCopied": "Ikkupjat",
+ "gDays": "Jiem wara xulxin: {p}",
+ "gWait": "Sfida li jmiss fi {p}"
 }

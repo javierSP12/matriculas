@@ -141,5 +141,11 @@
  "oBest": "Errekorra: {p}",
  "oDesc": "Begiratu Europako bi matrikula eta esan bigarrena zaharragoa edo berriagoa den. Zenbat asmatuko dituzu jarraian?",
  "oEasy": "Hasiberria",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Eguneko erronka",
+ "gFree": "Praktika",
+ "gShare": "Partekatu",
+ "gCopied": "Kopiatuta",
+ "gDays": "Egun jarraian: {p}",
+ "gWait": "Hurrengo erronkarako: {p}"
 }

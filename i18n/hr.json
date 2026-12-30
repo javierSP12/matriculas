@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Pogledaj dvije europske tablice i reci je li druga starija ili novija. Koliko ih možeš pogoditi zaredom?",
  "oEasy": "Početnik",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dnevni izazov",
+ "gFree": "Vježba",
+ "gShare": "Podijeli",
+ "gCopied": "Kopirano",
+ "gDays": "Dani zaredom: {p}",
+ "gWait": "Sljedeći izazov za {p}"
 }

@@ -141,5 +141,11 @@
  "oBest": "Rekor: {p}",
  "oDesc": "İki Avrupa plakasına bakın ve ikincisinin daha eski mi daha yeni mi olduğunu söyleyin. Art arda kaç tane bilirsiniz?",
  "oEasy": "Acemi",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Günün yarışması",
+ "gFree": "Alıştırma",
+ "gShare": "Paylaş",
+ "gCopied": "Kopyalandı",
+ "gDays": "Art arda gün: {p}",
+ "gWait": "Sonraki yarışmaya {p}"
 }

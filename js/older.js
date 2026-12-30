@@ -1,14 +1,14 @@
 // "Which plate is older?": the first plate shows its year; say whether the second is older or newer. A mistake ends the streak.
 // Beginners see the country of the second plate; pros only find out after answering.
 import { load, DATED } from './countries/index.js';
-import { initLang, t, lang, countryName, store } from './i18n.js';
+import { initLang, t, countryName, store } from './i18n.js';
 import { drawPlate } from './plate.js';
+import { number, shareButton } from './daily.js';
 import { nextPlate, yearsBetween } from './rounds.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const button = (cls, text, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
-const number = (n) => new Intl.NumberFormat(lang).format(n);
 const years = ({ from, to }) => (from === to ? String(from) : `${from}–${to}`);
 const panel = $('panel');
 
@@ -45,7 +45,8 @@ function answer(side) {
     timer = setTimeout(() => { left = right; right = nextPlate(modules, left, streak, blind()); turn(); if (focus) $(focus)?.focus({ preventScroll: true }); }, 1500);
     return;
   }
-  const again = button('go', t('gAgain'), () => { start(); $('older').focus({ preventScroll: true }); }); panel.replaceChildren(score(), v, again); again.focus({ preventScroll: true });
+  const again = button('go', t('gAgain'), () => { start(); $('older').focus({ preventScroll: true }); }); const row = el('div', 'options'); row.append(again, shareButton(`${t('older')}${blind() ? ` (${t('oPro')})` : ''}\n${t('oRun', { p: number(streak) })} ${'🔥'.repeat(Math.min(5, Math.ceil(streak / 3)))}`.trimEnd()));
+  panel.replaceChildren(score(), v, row); again.focus({ preventScroll: true });
 }
 
 try {

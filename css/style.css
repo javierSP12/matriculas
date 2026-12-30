@@ -218,7 +218,7 @@ button, .photo { font: 600 1.0625rem/1 Barlow, sans-serif; border-radius: 6px; b
 .pick[open] { animation: pick .22s ease-out; } @keyframes pick { from { opacity: 0; transform: translateY(14px); } }
 @media (prefers-reduced-motion: reduce) { .pick[open] { animation: none; } }
 .pick-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: .9rem; } .pick-head h2 { font: 600 1.35rem/1.2 Barlow, system-ui, sans-serif; margin: 0; }
-#pickClose { flex: none; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; } #pickClose svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
+.pick-close { flex: none; width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 6px; background: #fff; color: var(--ink); cursor: pointer; } .pick-close svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; }
 .pick-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(218px, 1fr)); gap: .8rem; }
 .pick-one { display: flex; flex-direction: column; align-items: center; gap: .5rem; padding: .8rem .6rem .7rem; border: 2px solid transparent; border-radius: 8px; background: #fff; color: var(--ink); cursor: pointer; }
 .pick-one:hover, .pick-one:focus-visible { border-color: var(--ink); outline: 0; background: #fff; } .pick-name { font: 600 1.1rem/1.2 Barlow, system-ui, sans-serif; }
@@ -243,3 +243,6 @@ button, .photo { font: 600 1.0625rem/1 Barlow, sans-serif; border-radius: 6px; b
 @media (max-width: 400px) { .scene .bar { gap: .3rem; padding-inline: .5rem; } .scene .bar select { padding: 0 .2rem; font-size: .9rem; } }
 @supports (height: 100dvh) { .car { --vh: 100dvh; } }
 .type-tag { position: absolute; z-index: 4; left: 50%; bottom: calc(31.4% - 8px); translate: -50% 0; width: max-content; max-width: calc(var(--pw) * .94); text-align: center; padding: .22rem .6rem .26rem; border-radius: 5px; background: #1c2321; color: #fff; font: 600 .95rem/1.15 Barlow, system-ui, sans-serif; pointer-events: none; } .type-tag[hidden] { display: none; }
+.bar .playBtn { position: relative; } .playBtn.new::after { content: ""; position: absolute; top: -4px; right: -4px; width: 13px; height: 13px; border-radius: 50%; background: #c0222a; border: 2px solid #fff; }
+.games { display: grid; gap: .7rem; } .game-one { display: grid; gap: .2rem; padding: .85rem 1rem; border: 2px solid transparent; border-radius: 8px; background: #fff; color: var(--ink); text-decoration: none; font: 500 1rem/1.25 Barlow, system-ui, sans-serif; } .game-one b { font-size: 1.2rem; font-weight: 600; } .game-one small { font-size: .95rem; color: var(--soft); } .game-one small:empty { display: none; }
+.game-one:hover, .game-one:focus-visible { border-color: var(--ink); outline: 0; } .game-one.first { background: #ffd617; color: #1c2321; } .game-one.first small { color: #1c2321; }

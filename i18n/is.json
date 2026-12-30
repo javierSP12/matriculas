@@ -141,5 +141,11 @@
  "oBest": "Met: {p}",
  "oDesc": "Skoðaðu tvær evrópskar bílplötur og segðu hvort sú seinni er eldri eða nýrri. Hve mörgum nærðu í röð?",
  "oEasy": "Byrjandi",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Áskorun dagsins",
+ "gFree": "Æfing",
+ "gShare": "Deila",
+ "gCopied": "Afritað",
+ "gDays": "Dagar í röð: {p}",
+ "gWait": "Næsta áskorun eftir {p}"
 }

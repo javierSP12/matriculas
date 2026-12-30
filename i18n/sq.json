@@ -141,5 +141,11 @@
  "oBest": "Rekordi: {p}",
  "oDesc": "Shiko dy targa evropiane dhe thuaj nëse e dyta është më e vjetër apo më e re. Sa i gjen radhazi?",
  "oEasy": "Fillestar",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Sfida e ditës",
+ "gFree": "Praktikë",
+ "gShare": "Shpërndaj",
+ "gCopied": "U kopjua",
+ "gDays": "Ditë radhazi: {p}",
+ "gWait": "Sfida tjetër pas {p}"
 }

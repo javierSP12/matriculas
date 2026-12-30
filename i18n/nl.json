@@ -141,5 +141,11 @@
  "oBest": "Record: {p}",
  "oDesc": "Bekijk twee Europese kentekens en zeg of het tweede ouder of nieuwer is. Hoeveel raad je er op rij?",
  "oEasy": "Beginner",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Dagelijkse uitdaging",
+ "gFree": "Oefenen",
+ "gShare": "Delen",
+ "gCopied": "Gekopieerd",
+ "gDays": "Dagen op rij: {p}",
+ "gWait": "Volgende uitdaging over {p}"
 }

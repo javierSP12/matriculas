@@ -141,5 +141,11 @@
  "oBest": "Rekord: {p}",
  "oDesc": "Sieh dir zwei europäische Kennzeichen an und sag, ob das zweite älter oder neuer ist. Wie viele schaffst du in Folge?",
  "oEasy": "Anfänger",
- "oPro": "Pro"
+ "oPro": "Pro",
+ "gDaily": "Tagesrätsel",
+ "gFree": "Üben",
+ "gShare": "Teilen",
+ "gCopied": "Kopiert",
+ "gDays": "Tage in Folge: {p}",
+ "gWait": "Nächstes Rätsel in {p}"
 }

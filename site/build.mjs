@@ -26,7 +26,7 @@ ${alternates}<meta property="og:type" content="website">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}${clean(file)}">
-<meta property="og:image" content="${url}img/og.jpg">
+<meta property="og:image" content="${url}img/${/play\.html$/.test(file) ? 'og-play' : /older\.html$/.test(file) ? 'og-older' : 'og'}.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
