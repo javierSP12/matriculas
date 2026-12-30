@@ -1,0 +1,4 @@
+- `vendor/ort`: onnxruntime-web 1.31.1, MIT, Microsoft. https://github.com/microsoft/onnxruntime
+- `models/yolo-v9-t-384-license-plates-end2end.onnx`: open-image-models, MIT, ankandrew. https://github.com/ankandrew/open-image-models
+- `models/cct_s_v2_global.onnx`: fast-plate-ocr, MIT, ankandrew. https://github.com/ankandrew/fast-plate-ocr
+- `vendor/fonts`: Barlow and Barlow Condensed, SIL OFL 1.1 (see `OFL.txt`).
