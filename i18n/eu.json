@@ -1,5 +1,5 @@
 {
- "title": "Zein urtetakoa da matrikula hau?",
+ "title": "Zein urtetakoa eta nongoa da matrikula hau?",
  "look": "Ikusi urtea",
  "photo": "Irakurri argazki bat",
  "info": "Matrikula motak",
@@ -114,6 +114,14 @@
  "night": "Gaua",
  "rain": "Euria",
  "snow": "Elurra",
- "desc": "Idatzi Espainiako matrikula bat edo atera argazki bat: urtea, probintzia eta plaka mota ikusiko dituzu, 1900etik gaur arte. Doan, argazkia inora bidali gabe.",
- "share": "Partekatu"
+ "desc": "Idatzi Europako auto-matrikula bat edo atera argazki bat: {n} herrialdetako urtea edo eskualdea ikusiko duzu. Doan, argazkia bidali gabe.",
+ "fReg": "Eskualdea",
+ "wReg": "Herrialde honetan plakak eskualdea adierazten du, ez urtea.",
+ "wTry": "Beste herrialde hauetako plakekin ere bat dator:",
+ "nOwn": "Plaka titularrarena da, eta auto batetik bestera pasa daiteke.",
+ "tEl": "Ibilgailu elektrikoa",
+ "land": "Plakaren herrialdea",
+ "auto": "Detektatu herrialdea",
+ "close": "Itxi",
+ "find": "Bilatu"
 }

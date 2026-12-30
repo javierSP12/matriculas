@@ -1,5 +1,5 @@
 {
- "title": "De que ano é esta matrícula espanhola?",
+ "title": "De que ano e de onde é esta matrícula?",
  "look": "Ver o ano",
  "photo": "Ler uma foto",
  "info": "Tipos de matrícula",
@@ -114,6 +114,14 @@
  "night": "Noite",
  "rain": "Chuva",
  "snow": "Neve",
- "desc": "Escreva uma matrícula espanhola ou tire uma foto: verá o ano, a província e o tipo de placa, de 1900 até hoje. Grátis, e a foto não sai do seu dispositivo.",
- "share": "Partilhar"
+ "desc": "Escreva uma matrícula europeia ou tire uma foto: verá o ano ou a região em {n} países. Grátis, e a foto não sai do seu dispositivo.",
+ "fReg": "Região",
+ "wReg": "Neste país a matrícula indica a região, não o ano.",
+ "wTry": "Também corresponde a matrículas de outros países:",
+ "nOwn": "A matrícula é do titular e pode passar de um carro para outro.",
+ "tEl": "Veículo elétrico",
+ "land": "País da matrícula",
+ "auto": "Detetar país",
+ "close": "Fechar",
+ "find": "Procurar"
 }

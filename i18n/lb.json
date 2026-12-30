@@ -1,5 +1,5 @@
 {
- "title": "Vu wéi engem Joer ass dës spuenesch Plack?",
+ "title": "Vu wéi engem Joer a vu wou ass dës Plack?",
  "look": "Joer weisen",
  "photo": "Foto liesen",
  "info": "Zorte vu Placken",
@@ -114,6 +114,14 @@
  "night": "Nuecht",
  "rain": "Reen",
  "snow": "Schnéi",
- "desc": "Tipp eng spuenesch Plack an oder maach eng Foto: Joer, Provënz an Aart vu Plack, vun 1900 bis haut. Gratis, an deng Foto bleift op dengem Apparat.",
- "share": "Deelen"
+ "desc": "Tipp eng europäesch Plack an oder maach eng Foto: Joer oder Regioun fir {n} Länner. Gratis, an deng Foto bleift op dengem Apparat.",
+ "fReg": "Regioun",
+ "wReg": "An dësem Land weist d'Plack d'Regioun, net d'Joer.",
+ "wTry": "Si passt och op Placke vun anere Länner:",
+ "nOwn": "D'Plack gehéiert dem Besëtzer a kann den Auto wiesselen.",
+ "tEl": "Elektroauto",
+ "land": "Land vun der Plack",
+ "auto": "Land erkennen",
+ "close": "Zoumaachen",
+ "find": "Sichen"
 }

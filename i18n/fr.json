@@ -1,5 +1,5 @@
 {
- "title": "De quelle année est cette plaque espagnole ?",
+ "title": "De quelle année et d'où vient cette plaque ?",
  "look": "Voir l'année",
  "photo": "Lire une photo",
  "info": "Types de plaques",
@@ -114,6 +114,14 @@
  "night": "Nuit",
  "rain": "Pluie",
  "snow": "Neige",
- "desc": "Saisissez une plaque espagnole ou prenez une photo : année, province et type de plaque, de 1900 à aujourd'hui. Gratuit, et votre photo reste sur votre appareil.",
- "share": "Partager"
+ "desc": "Saisissez une plaque européenne ou prenez une photo : année ou région pour {n} pays. Gratuit, et votre photo reste sur votre appareil.",
+ "fReg": "Région",
+ "wReg": "Dans ce pays, la plaque indique la région, pas l'année.",
+ "wTry": "Elle correspond aussi à des plaques d'autres pays :",
+ "nOwn": "La plaque appartient au titulaire et peut passer d'une voiture à l'autre.",
+ "tEl": "Véhicule électrique",
+ "land": "Pays de la plaque",
+ "auto": "Détecter le pays",
+ "close": "Fermer",
+ "find": "Chercher"
 }

@@ -1,5 +1,5 @@
 {
- "title": "Nga cili vit është kjo targë spanjolle?",
+ "title": "Nga cili vit dhe nga vjen kjo targë?",
  "look": "Shiko vitin",
  "photo": "Lexo një foto",
  "info": "Llojet e targave",
@@ -114,6 +114,14 @@
  "night": "Natë",
  "rain": "Shi",
  "snow": "Borë",
- "desc": "Shkruaj një targë spanjolle ose bëj një foto: shiko vitin, provincën dhe llojin e targës, nga 1900 deri sot. Falas, dhe fotoja mbetet në pajisjen tënde.",
- "share": "Ndaj"
+ "desc": "Shkruaj një targë evropiane ose bëj një foto: shiko vitin ose rajonin për {n} vende. Falas, dhe fotoja mbetet në pajisjen tënde.",
+ "fReg": "Rajoni",
+ "wReg": "Në këtë vend targa tregon rajonin, jo vitin.",
+ "wTry": "Përputhet edhe me targa nga vende të tjera:",
+ "nOwn": "Targa i përket pronarit dhe mund të kalojë nga një makinë te tjetra.",
+ "tEl": "Mjet elektrik",
+ "land": "Vendi i targës",
+ "auto": "Gjej vendin",
+ "close": "Mbyll",
+ "find": "Kërko"
 }

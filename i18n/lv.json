@@ -1,5 +1,5 @@
 {
- "title": "No kura gada ir šī Spānijas numura zīme?",
+ "title": "No kura gada un no kurienes ir šī numura zīme?",
  "look": "Rādīt gadu",
  "photo": "Nolasīt foto",
  "info": "Numura zīmju veidi",
@@ -114,6 +114,14 @@
  "night": "Nakts",
  "rain": "Lietus",
  "snow": "Sniegs",
- "desc": "Ieraksti Spānijas numura zīmi vai nofotografē to: redzēsi gadu, provinci un zīmes veidu no 1900. gada līdz šodienai. Bez maksas, un foto paliek tavā ierīcē.",
- "share": "Kopīgot"
+ "desc": "Ieraksti Eiropas numura zīmi vai nofotografē to: redzēsi gadu vai reģionu, {n} valstis. Bez maksas, un foto paliek tavā ierīcē.",
+ "fReg": "Reģions",
+ "wReg": "Šajā valstī numura zīme norāda reģionu, nevis gadu.",
+ "wTry": "Tā atbilst arī citu valstu numura zīmēm:",
+ "nOwn": "Numura zīme pieder īpašniekam un var pāriet no auto uz auto.",
+ "tEl": "Elektroauto",
+ "land": "Numura zīmes valsts",
+ "auto": "Noteikt valsti",
+ "close": "Aizvērt",
+ "find": "Meklēt"
 }

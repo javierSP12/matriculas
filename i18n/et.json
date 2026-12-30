@@ -1,5 +1,5 @@
 {
- "title": "Mis aastast on see Hispaania numbrimärk?",
+ "title": "Mis aastast ja kust on see numbrimärk?",
  "look": "Näita aastat",
  "photo": "Loe fotot",
  "info": "Numbrimärkide liigid",
@@ -114,6 +114,14 @@
  "night": "Öö",
  "rain": "Vihm",
  "snow": "Lumi",
- "desc": "Kirjuta Hispaania numbrimärk või tee foto: näed aastat, provintsi ja märgi liiki alates 1900. aastast tänaseni. Tasuta ja foto jääb sinu seadmesse.",
- "share": "Jaga"
+ "desc": "Kirjuta Euroopa numbrimärk või tee foto: näed aastat või piirkonda {n} riigi kohta. Tasuta ja foto jääb sinu seadmesse.",
+ "fReg": "Piirkond",
+ "wReg": "Selles riigis näitab numbrimärk piirkonda, mitte aastat.",
+ "wTry": "See sobib ka teiste riikide märkidega:",
+ "nOwn": "Märk kuulub omanikule ja võib liikuda ühelt autolt teisele.",
+ "tEl": "Elektrisõiduk",
+ "land": "Numbrimärgi riik",
+ "auto": "Tuvasta riik",
+ "close": "Sulge",
+ "find": "Otsi"
 }

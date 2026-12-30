@@ -1,5 +1,5 @@
 {
- "title": "De quin any és aquesta matrícula?",
+ "title": "De quin any i d'on és aquesta matrícula?",
  "look": "Veure l'any",
  "photo": "Llegir una foto",
  "info": "Tipus de matrícula",
@@ -114,6 +114,14 @@
  "night": "Nit",
  "rain": "Pluja",
  "snow": "Neu",
- "desc": "Escriu una matrícula espanyola o fes una foto: veuràs l'any, la província i el tipus de placa, des del 1900 fins avui. Gratis i sense enviar la foto.",
- "share": "Comparteix"
+ "desc": "Escriu una matrícula de cotxe europea o fes una foto: veuràs l'any o la regió de {n} països. Gratis i sense enviar la foto.",
+ "fReg": "Regió",
+ "wReg": "En aquest país la placa indica la regió, no l'any.",
+ "wTry": "També encaixa amb plaques d'altres països:",
+ "nOwn": "La placa és del titular i pot passar d'un cotxe a un altre.",
+ "tEl": "Vehicle elèctric",
+ "land": "País de la placa",
+ "auto": "Detecta el país",
+ "close": "Tanca",
+ "find": "Cerca"
 }

@@ -3,9 +3,10 @@ export const LANGS = [["es", "Español"], ["ca", "Català · Valencià"], ["gl",
 
 const codes = LANGS.map(([c]) => c);
 const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
+const COUNT = 30;                                 // countries covered, for the descriptions (checked by the tests)
 let dict = {}; export let lang = 'es';
 
-function preferred() {
+export function preferred() {
   const wanted = [new URLSearchParams(location.search).get('lang'), store.get('lang'), ...(navigator.languages || [])];
   for (const w of wanted) {
     const c = (w || '').toLowerCase().split('-')[0];
@@ -48,7 +49,7 @@ export const cap = (s) => s.charAt(0).toLocaleUpperCase(lang) + s.slice(1);
 // t('hSince', { a: 1999 }) or t(['hSince', { a: 1999 }])
 export function t(key, params) {
   if (Array.isArray(key)) [key, params] = key;
-  return (dict[key] ?? key).replace(/\{(\w)\}/g, (_, k) => params?.[k] ?? '');
+  return (dict[key] ?? key).replace(/\{(\w)\}/g, (_, k) => params?.[k] ?? (k === 'n' ? COUNT : ''));
 }
 
 export const month = (m, y) => t('my', { m: [].concat(m).map((i) => dict.months[i]).join(' / '), y });
@@ -61,4 +62,5 @@ export function value(v) {
   const backup = ['oc', 'ast', 'an'].includes(lang) ? 'es' : 'en';
   return cap(new Intl.DisplayNames([lang, backup], { type: 'region' }).of(v.region));
 }
+export const countryName = (cc) => cap(new Intl.DisplayNames([lang, ['oc', 'ast', 'an'].includes(lang) ? 'es' : 'en'], { type: 'region' }).of(cc.toUpperCase()));
 export { store };

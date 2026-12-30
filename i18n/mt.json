@@ -1,5 +1,5 @@
 {
- "title": "Ta' liema sena hi din il-pjanċa Spanjola?",
+ "title": "Ta' liema sena u minn fejn hi din il-pjanċa?",
  "look": "Uri s-sena",
  "photo": "Aqra ritratt",
  "info": "Tipi ta' pjanċi",
@@ -114,6 +114,14 @@
  "night": "Lejl",
  "rain": "Xita",
  "snow": "Borra",
- "desc": "Ikteb pjanċa Spanjola jew ħu ritratt: tara s-sena, il-provinċja u t-tip ta' pjanċa, mill-1900 sal-lum. B'xejn, u r-ritratt jibqa' fuq it-tagħmir tiegħek.",
- "share": "Aqsam"
+ "desc": "Ikteb pjanċa Ewropea jew ħu ritratt: tara s-sena jew ir-reġjun għal {n} pajjiż. B'xejn, u r-ritratt jibqa' fuq it-tagħmir tiegħek.",
+ "fReg": "Reġjun",
+ "wReg": "F'dan il-pajjiż il-pjanċa turi r-reġjun, mhux is-sena.",
+ "wTry": "Taqbel ukoll ma' pjanċi ta' pajjiżi oħra:",
+ "nOwn": "Il-pjanċa hija tas-sid u tista' tgħaddi minn karozza għal oħra.",
+ "tEl": "Vettura elettrika",
+ "land": "Pajjiż tal-pjanċa",
+ "auto": "Sib il-pajjiż",
+ "close": "Agħlaq",
+ "find": "Fittex"
 }

@@ -1,5 +1,5 @@
 {
- "title": "Frá hvaða ári er þetta spænska númer?",
+ "title": "Frá hvaða ári og hvaðan er þetta bílnúmer?",
  "look": "Sýna árið",
  "photo": "Lesa mynd",
  "info": "Gerðir númera",
@@ -114,6 +114,14 @@
  "night": "Nótt",
  "rain": "Rigning",
  "snow": "Snjór",
- "desc": "Sláðu inn spænskt bílnúmer eða taktu mynd og sjáðu ár, hérað og gerð plötu, frá 1900 til dagsins í dag. Ókeypis, og myndin fer ekki úr tækinu þínu.",
- "share": "Deila"
+ "desc": "Sláðu inn evrópskt bílnúmer eða taktu mynd og sjáðu ár eða svæði fyrir {n} lönd. Ókeypis, og myndin fer ekki úr tækinu þínu.",
+ "fReg": "Svæði",
+ "wReg": "Í þessu landi sýnir platan svæðið, ekki árið.",
+ "wTry": "Hún passar líka við plötur frá öðrum löndum:",
+ "nOwn": "Platan tilheyrir eigandanum og getur færst á milli bíla.",
+ "tEl": "Rafbíll",
+ "land": "Land plötunnar",
+ "auto": "Greina land",
+ "close": "Loka",
+ "find": "Leita"
 }

@@ -1,5 +1,5 @@
 {
- "title": "Z którego roku jest ta hiszpańska tablica?",
+ "title": "Z którego roku i skąd jest ta tablica?",
  "look": "Pokaż rok",
  "photo": "Odczytaj zdjęcie",
  "info": "Rodzaje tablic",
@@ -114,6 +114,14 @@
  "night": "Noc",
  "rain": "Deszcz",
  "snow": "Śnieg",
- "desc": "Wpisz hiszpańską tablicę lub zrób zdjęcie: zobaczysz rok, prowincję i rodzaj tablicy, od 1900 do dziś. Za darmo, a zdjęcie zostaje na twoim urządzeniu.",
- "share": "Udostępnij"
+ "desc": "Wpisz europejską tablicę lub zrób zdjęcie: zobaczysz rok albo region dla {n} krajów. Za darmo, a zdjęcie zostaje na twoim urządzeniu.",
+ "fReg": "Region",
+ "wReg": "W tym kraju tablica wskazuje region, a nie rok.",
+ "wTry": "Pasuje też do tablic z innych krajów:",
+ "nOwn": "Tablica należy do właściciela i może przechodzić z auta na auto.",
+ "tEl": "Pojazd elektryczny",
+ "land": "Kraj tablicy",
+ "auto": "Wykryj kraj",
+ "close": "Zamknij",
+ "find": "Szukaj"
 }

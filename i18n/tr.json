@@ -1,5 +1,5 @@
 {
- "title": "Bu İspanyol plakası hangi yıldan?",
+ "title": "Bu plaka hangi yıldan ve nereden?",
  "look": "Yılı göster",
  "photo": "Fotoğraf oku",
  "info": "Plaka türleri",
@@ -114,6 +114,14 @@
  "night": "Gece",
  "rain": "Yağmur",
  "snow": "Kar",
- "desc": "Bir İspanyol plakası yazın veya fotoğrafını çekin: 1900'den bugüne yılını, ilini ve plaka türünü görün. Ücretsizdir ve fotoğraf cihazınızda kalır.",
- "share": "Paylaş"
+ "desc": "Bir Avrupa plakası yazın veya fotoğrafını çekin: {n} ülke için yılı ya da bölgeyi görün. Ücretsizdir ve fotoğraf cihazınızda kalır.",
+ "fReg": "Bölge",
+ "wReg": "Bu ülkede plaka yılı değil, bölgeyi gösterir.",
+ "wTry": "Başka ülkelerin plakalarına da uyuyor:",
+ "nOwn": "Plaka sahibine aittir ve bir araçtan diğerine geçebilir.",
+ "tEl": "Elektrikli araç",
+ "land": "Plakanın ülkesi",
+ "auto": "Ülkeyi algıla",
+ "close": "Kapat",
+ "find": "Ara"
 }

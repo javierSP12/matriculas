@@ -1,6 +1,6 @@
-# ¿De qué año es esta matrícula?
+# ¿De qué año y de dónde es esta matrícula?
 
-Static site: type a Spanish plate (or give it a photo) and get its year and plate type. Photos are read in the browser. Built so other countries can be added.
+Static site: type a European plate (or give it a photo) and get its year, or its region where plates carry no date. 30 countries. Photos are read in the browser.
 
     npm start    # builds to dist/ and serves http://localhost:8000
     npm test
@@ -15,9 +15,10 @@ Once it is live, add the site to Google Search Console and submit `sitemap.xml`.
 
 ## What gets built
 
-`site/build.mjs` writes, from `index.html` and `info.html`:
+`site/build.mjs` writes, from the templates in `site/templates/`:
 
 - `/<language>/` and `/<language>/info.html`: 40 languages, linked to each other for search engines. The bare address adapts to the visitor's browser.
+- `/<language>/<country>/`: formats, dates and region codes of each country, in its own languages and English, from `site/country.mjs`.
 - `/es/espana/…`: tables by province and by year, plate types and the latest plate, from `site/countries/es.mjs`.
 - `sitemap.xml`, `robots.txt`, canonical links and share previews (`img/og.jpg`).
 
@@ -44,12 +45,23 @@ These are third-party compilations, not a DGT register.
 
 ## Scene
 
-`js/scene.js` handles day/night, rain and snow; the drawing is SVG in `index.html` and the motion is in `css/style.css`. Everything stops for visitors who ask for reduced motion. The plate types page is `info.html`.
+`js/scene.js` handles day/night, rain and snow; the drawing is SVG in `site/templates/index.html` and the motion is in `css/style.css`. Everything stops for visitors who ask for reduced motion. The plate types page is `info.html`.
 
-## Adding a country
+## Countries
 
-1. Write `js/countries/<cc>.js` with the same `analyze` / `plausibility` functions as `es.js`, and its data under `data/<cc>/`.
-2. Add it to `js/countries/index.js`, with sample plates.
-3. Optionally write `site/countries/<cc>.mjs` for its reference pages, in the language people there search in. They go to `/<language>/<country>/`.
+Spain has its own module (`js/countries/es.js`, `data/es/`). The other 29 share `js/countries/europe.js`, with one file each in `data/eu/`.
 
-Still tied to Spain and to change with the second country: `app.js` loads only `es`, the blue band shows "E", the sticker is the Spanish ITV one, and the texts in `i18n/` say "Spanish plate". The plate reader already handles other Latin-alphabet plates.
+| | Countries | What a plate gives |
+|---|---|---|
+| Date | GB, IE, FR, IT, NL, PT, BE, DK, HU, SE | Month or year. Older or newer formats sometimes only give a wide span or a region |
+| Region | DE, AT, CH, PL, CZ, SK, SI, HR, RS, ME, MK, XK, GR, BG, RO, UA, BY, TR, NO | District, city or county, no date |
+
+Not included: Finland, Estonia, Latvia, Lithuania, Luxembourg, Iceland, Malta, Cyprus, Albania, Bosnia and Herzegovina, Moldova. No reliable public table was found that ties their current plates to a date or place. Russia (region codes exist, the names still need checking) and the microstates are also missing.
+
+Sources are listed in `src` in each file. The Dutch ranges were computed from the open RDW register (first registration of non-imported cars, 5th to 95th percentile). Region names come from Wikidata (CC0), checked against Wikipedia. The Swedish, Hungarian, Italian and Danish tables are enthusiasts' or trade compilations.
+
+**Detecting the country**: `js/countries/guess.js` ranks every country whose rules fit, by how the plate is split (`GF-482-KT` or `GF 482 KT`), the visitor's language, the plate's age and, in photos, its colour. If more than one fits, a dialog shows the plate as each country writes it and the visitor picks; after that the plate itself works as a select (hover, tap or arrow keys) to change it. Visitors can also set the country beforehand. While the box is empty, the example plate rotates through the countries in `TOUR` (`js/app.js`).
+
+**Monthly update**: add the newest series to `series` (or `years`) in `fr`, `pt`, `be`, `it`, `nl` and `dk`, and raise `max`, the first series not yet assigned. GB and IE follow a rule and need nothing.
+
+**Adding a country**: write `data/eu/<cc>.json` (fields explained at the top of `europe.js`), list it in `js/countries/index.js`, change `COUNT` in `js/i18n.js`, and give its page a language in `site/country.mjs`. `npm test` checks the rest.

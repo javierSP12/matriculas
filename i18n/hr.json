@@ -1,5 +1,5 @@
 {
- "title": "Iz koje je godine ova španjolska tablica?",
+ "title": "Iz koje je godine i odakle je ova tablica?",
  "look": "Prikaži godinu",
  "photo": "Pročitaj fotografiju",
  "info": "Vrste tablica",
@@ -114,6 +114,14 @@
  "night": "Noć",
  "rain": "Kiša",
  "snow": "Snijeg",
- "desc": "Upiši španjolsku tablicu ili je fotografiraj: vidjet ćeš godinu, provinciju i vrstu tablice, od 1900. do danas. Besplatno, a fotografija ostaje na tvom uređaju.",
- "share": "Podijeli"
+ "desc": "Upiši europsku tablicu ili je fotografiraj: vidjet ćeš godinu ili regiju za {n} zemalja. Besplatno, a fotografija ostaje na tvom uređaju.",
+ "fReg": "Regija",
+ "wReg": "U ovoj zemlji tablica pokazuje regiju, a ne godinu.",
+ "wTry": "Odgovara i tablicama iz drugih zemalja:",
+ "nOwn": "Tablica pripada vlasniku i može prelaziti s auta na auto.",
+ "tEl": "Električno vozilo",
+ "land": "Zemlja tablice",
+ "auto": "Prepoznaj zemlju",
+ "close": "Zatvori",
+ "find": "Traži"
 }

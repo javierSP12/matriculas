@@ -1,5 +1,5 @@
 {
- "title": "Uit welk jaar is dit Spaanse kenteken?",
+ "title": "Uit welk jaar en waarvandaan komt dit kenteken?",
  "look": "Toon het jaar",
  "photo": "Foto lezen",
  "info": "Soorten kentekens",
@@ -114,6 +114,14 @@
  "night": "Nacht",
  "rain": "Regen",
  "snow": "Sneeuw",
- "desc": "Typ een Spaans kenteken of maak een foto en zie het jaar, de provincie en het soort plaat, van 1900 tot nu. Gratis, en je foto blijft op je apparaat.",
- "share": "Delen"
+ "desc": "Typ een Europees kenteken of maak een foto en zie het jaar of de regio, voor {n} landen. Gratis, en je foto blijft op je apparaat.",
+ "fReg": "Regio",
+ "wReg": "In dit land geeft het kenteken de regio aan, niet het jaar.",
+ "wTry": "Het past ook bij kentekens uit andere landen:",
+ "nOwn": "De plaat is van de houder en kan naar een andere auto gaan.",
+ "tEl": "Elektrisch voertuig",
+ "land": "Land van het kenteken",
+ "auto": "Land herkennen",
+ "close": "Sluiten",
+ "find": "Zoeken"
 }

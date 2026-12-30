@@ -1,5 +1,5 @@
 {
- "title": "Melyik évből való ez a spanyol rendszám?",
+ "title": "Melyik évből és honnan való ez a rendszám?",
  "look": "Mutasd az évet",
  "photo": "Fotó beolvasása",
  "info": "Rendszámtípusok",
@@ -114,6 +114,14 @@
  "night": "Éjszaka",
  "rain": "Eső",
  "snow": "Hó",
- "desc": "Írj be egy spanyol rendszámot, vagy fotózd le: látod az évet, a tartományt és a rendszám típusát 1900-tól máig. Ingyenes, és a fotó az eszközödön marad.",
- "share": "Megosztás"
+ "desc": "Írj be egy európai rendszámot, vagy fotózd le: látod az évet vagy a régiót, {n} országra. Ingyenes, és a fotó az eszközödön marad.",
+ "fReg": "Régió",
+ "wReg": "Ebben az országban a rendszám a régiót jelzi, nem az évet.",
+ "wTry": "Más országok rendszámaira is illik:",
+ "nOwn": "A rendszám a tulajdonosé, és átkerülhet másik autóra.",
+ "tEl": "Elektromos jármű",
+ "land": "A rendszám országa",
+ "auto": "Ország felismerése",
+ "close": "Bezárás",
+ "find": "Keresés"
 }

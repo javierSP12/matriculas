@@ -1,5 +1,5 @@
 {
- "title": "Vilket år är den här spanska skylten från?",
+ "title": "Från vilket år och varifrån är den här skylten?",
  "look": "Visa året",
  "photo": "Läs ett foto",
  "info": "Typer av skyltar",
@@ -114,6 +114,14 @@
  "night": "Natt",
  "rain": "Regn",
  "snow": "Snö",
- "desc": "Skriv en spansk registreringsskylt eller ta ett foto och se år, provins och skylttyp, från 1900 till i dag. Gratis, och fotot stannar på din enhet.",
- "share": "Dela"
+ "desc": "Skriv en europeisk registreringsskylt eller ta ett foto och se år eller region för {n} länder. Gratis, och fotot stannar på din enhet.",
+ "fReg": "Region",
+ "wReg": "I det här landet visar skylten regionen, inte året.",
+ "wTry": "Den passar också med skyltar från andra länder:",
+ "nOwn": "Skylten tillhör ägaren och kan flyttas mellan bilar.",
+ "tEl": "Elfordon",
+ "land": "Skyltens land",
+ "auto": "Identifiera land",
+ "close": "Stäng",
+ "find": "Sök"
 }

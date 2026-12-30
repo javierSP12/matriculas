@@ -1,5 +1,5 @@
 {
- "title": "Din ce an este acest număr spaniol?",
+ "title": "Din ce an și de unde este acest număr?",
  "look": "Vezi anul",
  "photo": "Citește o fotografie",
  "info": "Tipuri de numere",
@@ -114,6 +114,14 @@
  "night": "Noapte",
  "rain": "Ploaie",
  "snow": "Ninsoare",
- "desc": "Scrie un număr spaniol sau fă o fotografie: vezi anul, provincia și tipul de număr, din 1900 până azi. Gratuit, iar fotografia rămâne pe dispozitivul tău.",
- "share": "Distribuie"
+ "desc": "Scrie un număr de înmatriculare european sau fă o fotografie: vezi anul sau regiunea, pentru {n} țări. Gratuit, iar fotografia rămâne pe dispozitivul tău.",
+ "fReg": "Regiune",
+ "wReg": "În această țară numărul indică regiunea, nu anul.",
+ "wTry": "Se potrivește și cu numere din alte țări:",
+ "nOwn": "Numărul aparține titularului și poate trece de la o mașină la alta.",
+ "tEl": "Vehicul electric",
+ "land": "Țara numărului",
+ "auto": "Detectează țara",
+ "close": "Închide",
+ "find": "Caută"
 }

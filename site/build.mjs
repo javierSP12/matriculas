@@ -3,8 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LANGS, useDict, t, month, cap } from '../js/i18n.js';
+import { LANGS, useDict, t, month, cap, countryName } from '../js/i18n.js';
 import { COUNTRIES } from '../js/countries/index.js';
+import { countryPage, LANGS_OF, slugOf } from './country.mjs';
 
 const SRC = fileURLToPath(new URL('..', import.meta.url));
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -33,13 +34,13 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
 
   const countries = {};
   for (const [cc, c] of Object.entries(COUNTRIES)) {
-    const data = c.data.map((f) => JSON.parse(read(`data/${cc}/${f}.json`)));
+    const data = c.files.map((f) => JSON.parse(read(`data/${f}.json`)));
     const file = `site/countries/${cc}.mjs`;
-    countries[cc] = { ...c, data, api: c.create(data), site: fs.existsSync(path.join(SRC, file)) ? await import(`./countries/${cc}.mjs`) : null };
+    countries[cc] = { ...c, data, api: c.create(data), samples: c.samples || data[0].samples, site: fs.existsSync(path.join(SRC, file)) ? await import(`./countries/${cc}.mjs`) : null };
   }
 
   // Front page and plate types, once per language. The bare address adapts to the visitor's browser.
-  const templates = { 'index.html': read('index.html'), 'info.html': read('info.html') };
+  const templates = { 'index.html': read('site/templates/index.html'), 'info.html': read('site/templates/info.html') };
   for (const [name, tpl] of Object.entries(templates)) {
     const alternates = `${LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${url}${c}/${clean(name)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url}${name === 'index.html' ? '' : 'en/info.html'}">\n`;
     for (const code of [...LANGS.map(([c]) => c), ...(name === 'index.html' ? [null] : [])]) {
@@ -50,18 +51,20 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
       const refs = Object.entries(countries).filter(([, c]) => c.site).map(([cc, c]) => (lang === c.site.lang
         ? `<a href="${root}${c.site.lang}/${c.site.base}/">Tablas de matrículas por provincia y año</a><a href="${root}${c.site.lang}/${c.site.base}/ultima-matricula.html">Última matrícula</a>`
         : `<a href="${root}${c.site.lang}/${c.site.base}/" hreflang="${c.site.lang}">${esc(cap(names.of(cc.toUpperCase())))} (${esc(LANGS.find(([l]) => l === c.site.lang)[1])})</a>`)).join('');
-      const footer = `<footer class="site"><p data-t="desc">${esc(t('desc'))}</p><nav>${isHome ? `<a href="${root}${lang}/info.html" data-lang-link="info.html" data-t="info">${esc(t('info'))}</a>` : ''}${refs}</nav>
+      const own = Object.keys(countries).filter((cc) => LANGS_OF[cc]?.includes(lang)).map((cc) => `<a href="${root}${lang}/${slugOf(cc, lang)}/">${esc(countryName(cc))}</a>`).join('');
+      const footer = `<footer class="site"><p data-t="desc">${esc(t('desc'))}</p><nav>${isHome ? `<a href="${root}${lang}/info.html" data-lang-link="info.html" data-t="info">${esc(t('info'))}</a>` : ''}${refs}${own}</nav>
 <nav>${LANGS.map(([c, n]) => `<a href="${root}${c}/${clean(name)}" hreflang="${c}" lang="${c}">${n}</a>`).join('')}</nav></footer>`;
-      const samples = Object.values(countries).flatMap((c) => c.samples.map((text) => {
+      const byName = isHome ? [] : Object.entries(countries).sort(([a], [b]) => (b === 'es') - (a === 'es') || countryName(a).localeCompare(countryName(b), lang));
+      const samples = byName.map(([cc, c]) => `<h2>${esc(countryName(cc))}</h2><div class="samples">${c.samples.map((text) => {
         const r = c.api.analyze(text)[0];
-        return `<a class="sample" href="./#${text.replace(/ /g, '-')}"><span class="mini bg-${r.plate.bg} fg-${r.plate.fg}">${text}</span><span>${esc(r.name ? `${r.name} · ${t(r.type)}` : t(r.type))}</span></a>`;
-      })).join('\n');
+        return `<a class="sample" href="./#${cc === 'es' ? '' : `${cc}/`}${encodeURIComponent(text.replace(/ /g, '-'))}"><span class="mini bg-${r.plate.bg} fg-${r.plate.fg}">${text}</span><span>${esc([r.name || r.region?.name, r.region ? '' : t(r.type)].filter(Boolean).join(' · '))}</span></a>`;
+      }).join('')}</div>`).join('\n');
       const [y, m] = countries.es.api.updated.split('-');
       const ld = isHome ? { '@context': 'https://schema.org', '@type': 'WebApplication', name: title, description: t('desc'), url: url + clean(file), inLanguage: lang, applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' } } : null;
       let html = tpl.replace(/<html lang="es"/, `<html lang="${lang}" data-root="${root}" data-file="${isHome ? '' : name}"${code ? '' : ' data-auto'}`)
         .replace(/<title>.*?<\/title>/, `<title>${esc(title)}</title>`)
         .replace('<!-- head -->', () => head({ file, title, desc: isHome ? t('desc') : `${title}. ${t('desc')}`, alternates, ld }))
-        .replace('<!-- footer -->', () => footer).replace('<!-- samples -->', () => samples).replace('<!-- updated -->', () => esc(cap(t('upd', { d: month(m - 1, y) }))))
+        .replace('<!-- footer -->', () => footer).replace('<!-- samples -->', () => samples).replace('<!-- spain -->', () => esc(countryName('es'))).replace('<!-- updated -->', () => esc(cap(t('upd', { d: month(m - 1, y) }))))
         .replace(/(data-t="(\w+)"[^>]*>)[^<]*/g, (_, a, k) => a + esc(t(k)))
         .replace(/data-t-label="(\w+)"(?: aria-label="[^"]*")?/g, (_, k) => `data-t-label="${k}" aria-label="${esc(t(k))}" title="${esc(t(k))}"`)
         .replace(/(href|src)="(css|js|vendor|favicon)/g, `$1="${root}$2`);
@@ -102,6 +105,29 @@ ${p.html.replace('{{lookup}}', () => lookup)}
 </html>
 `);
       sitemap.push(file);
+    }
+  }
+  // /info.html without a language sends visitors to theirs
+  write('info.html', `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>${esc(dicts.en.info)}</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="${url}en/info.html">
+<script type="module">import { preferred } from './js/i18n.js'; location.replace(preferred() + '/info.html' + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/info.html"></noscript>
+</head>
+<body><p><a href="en/info.html">${esc(dicts.en.info)}</a></p></body>
+</html>
+`);
+
+  // One page per country, in its own languages and in English
+  for (const [cc, langs] of Object.entries(LANGS_OF)) {
+    const alternates = langs.map((l) => `<link rel="alternate" hreflang="${l}" href="${url}${l}/${slugOf(cc, l)}/">\n`).join('');
+    for (const lang of langs) {
+      useDict(lang, dicts[lang]); const file = `${lang}/${slugOf(cc, lang)}/index.html`;
+      write(file, countryPage({ cc, lang, country: countries[cc], head: (o) => head({ file, alternates, ...o }) })); sitemap.push(file);
     }
   }
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemap.map((f) => `<url><loc>${url}${clean(f)}</loc></url>`).join('\n')}\n</urlset>\n`);

@@ -1,5 +1,5 @@
 {
- "title": "Kurių metų yra šis ispaniškas numeris?",
+ "title": "Kurių metų ir iš kur yra šis numeris?",
  "look": "Rodyti metus",
  "photo": "Nuskaityti nuotrauką",
  "info": "Numerių tipai",
@@ -114,6 +114,14 @@
  "night": "Naktis",
  "rain": "Lietus",
  "snow": "Sniegas",
- "desc": "Įrašykite ispanišką numerį arba nufotografuokite: matysite metus, provinciją ir numerio tipą nuo 1900 m. iki šiandien. Nemokama, o nuotrauka lieka jūsų įrenginyje.",
- "share": "Bendrinti"
+ "desc": "Įrašykite europietišką numerį arba nufotografuokite: matysite metus arba regioną, {n} šalys. Nemokama, o nuotrauka lieka jūsų įrenginyje.",
+ "fReg": "Regionas",
+ "wReg": "Šioje šalyje numeris nurodo regioną, o ne metus.",
+ "wTry": "Jis tinka ir kitų šalių numeriams:",
+ "nOwn": "Numeris priklauso savininkui ir gali pereiti nuo vieno automobilio kitam.",
+ "tEl": "Elektromobilis",
+ "land": "Numerio šalis",
+ "auto": "Nustatyti šalį",
+ "close": "Uždaryti",
+ "find": "Ieškoti"
 }

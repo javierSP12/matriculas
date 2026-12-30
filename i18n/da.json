@@ -1,5 +1,5 @@
 {
- "title": "Hvilket år er denne spanske nummerplade fra?",
+ "title": "Hvilket år og hvor er denne nummerplade fra?",
  "look": "Vis året",
  "photo": "Læs et foto",
  "info": "Typer af nummerplader",
@@ -114,6 +114,14 @@
  "night": "Nat",
  "rain": "Regn",
  "snow": "Sne",
- "desc": "Skriv en spansk nummerplade eller tag et foto, og se år, provins og pladetype fra 1900 til i dag. Gratis, og dit foto bliver på din enhed.",
- "share": "Del"
+ "desc": "Skriv en europæisk nummerplade eller tag et foto, og se år eller region for {n} lande. Gratis, og dit foto bliver på din enhed.",
+ "fReg": "Region",
+ "wReg": "I dette land viser pladen regionen, ikke året.",
+ "wTry": "Den passer også til plader fra andre lande:",
+ "nOwn": "Pladen tilhører ejeren og kan flyttes fra bil til bil.",
+ "tEl": "Elbil",
+ "land": "Pladens land",
+ "auto": "Find landet",
+ "close": "Luk",
+ "find": "Søg"
 }

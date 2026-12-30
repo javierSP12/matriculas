@@ -1,5 +1,5 @@
 {
- "title": "De quin an ei aguesta matricula?",
+ "title": "De quin an e d'a on ei aguesta matricula?",
  "look": "Veir er an",
  "photo": "Liéger ua fòto",
  "info": "Tipes de matricula",
@@ -114,6 +114,14 @@
  "night": "Net",
  "rain": "Ploja",
  "snow": "Nhèu",
- "desc": "Escriu ua matricula espanhòla o hè ua fòto: veiràs er an, era província e eth tipe de placa, de 1900 enquia aué. Gratis e sense enviar era fòto.",
- "share": "Compartir"
+ "desc": "Escriu ua matricula de coche europèa o hè ua fòto: veiràs er an o era region de {n} païsi. Gratis e sense enviar era fòto.",
+ "fReg": "Region",
+ "wReg": "En aguest país era placa indique era region, non pas er an.",
+ "wTry": "Tanben correspon a plaques d'auti païsi:",
+ "nOwn": "Era placa ei deth titular e pòt passar d'un coche a un aute.",
+ "tEl": "Veïcul electric",
+ "land": "País dera placa",
+ "auto": "Detectar eth país",
+ "close": "Barrar",
+ "find": "Cercar"
 }

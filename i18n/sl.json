@@ -1,5 +1,5 @@
 {
- "title": "Iz katerega leta je ta španska tablica?",
+ "title": "Iz katerega leta in od kod je ta tablica?",
  "look": "Pokaži leto",
  "photo": "Preberi fotografijo",
  "info": "Vrste tablic",
@@ -114,6 +114,14 @@
  "night": "Noč",
  "rain": "Dež",
  "snow": "Sneg",
- "desc": "Vpiši špansko tablico ali jo fotografiraj: videl boš leto, provinco in vrsto tablice, od leta 1900 do danes. Brezplačno, fotografija ostane v tvoji napravi.",
- "share": "Deli"
+ "desc": "Vpiši evropsko tablico ali jo fotografiraj: videl boš leto ali regijo za {n} držav. Brezplačno, fotografija ostane v tvoji napravi.",
+ "fReg": "Regija",
+ "wReg": "V tej državi tablica kaže regijo, ne leta.",
+ "wTry": "Ustreza tudi tablicam iz drugih držav:",
+ "nOwn": "Tablica je last imetnika in se lahko seli z avta na avto.",
+ "tEl": "Električno vozilo",
+ "land": "Država tablice",
+ "auto": "Prepoznaj državo",
+ "close": "Zapri",
+ "find": "Išči"
 }

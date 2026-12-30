@@ -1,5 +1,5 @@
 {
- "title": "Aus welchem Jahr ist dieses spanische Kennzeichen?",
+ "title": "Aus welchem Jahr und woher ist dieses Kennzeichen?",
  "look": "Jahr anzeigen",
  "photo": "Foto auslesen",
  "info": "Kennzeichentypen",
@@ -114,6 +114,14 @@
  "night": "Nacht",
  "rain": "Regen",
  "snow": "Schnee",
- "desc": "Spanisches Kennzeichen eingeben oder fotografieren: Jahr, Provinz und Kennzeichentyp, von 1900 bis heute. Kostenlos, und dein Foto bleibt auf deinem Gerät.",
- "share": "Teilen"
+ "desc": "Europäisches Kennzeichen eingeben oder fotografieren: Jahr oder Region für {n} Länder. Kostenlos, und dein Foto bleibt auf deinem Gerät.",
+ "fReg": "Region",
+ "wReg": "In diesem Land zeigt das Kennzeichen die Region, nicht das Jahr.",
+ "wTry": "Es passt auch zu Kennzeichen anderer Länder:",
+ "nOwn": "Das Kennzeichen gehört dem Halter und kann das Auto wechseln.",
+ "tEl": "Elektrofahrzeug",
+ "land": "Land des Kennzeichens",
+ "auto": "Land erkennen",
+ "close": "Schließen",
+ "find": "Suchen"
 }

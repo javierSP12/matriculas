@@ -15,6 +15,7 @@ export const typeText = (r) => {
 
 export function headline(r) {
   if (r.invalid) return t('hNone');
+  if (r.region && !r.date) return r.region.name;
   if (r.date) return cap(dateText(r.date));
   if (r.since && r.until) return `${r.since}–${r.until}`;
   if (r.since) return t('hSince', { a: r.since });

@@ -1,0 +1,1 @@
+{"band":"BY","nostars":true,"src":["https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Belarus"],"samples":["4821 KT-7"],"regions":{"1":"Brest","2":"Vitebsk","3":"Gomel","4":"Grodno","5":"Minsk Region","6":"Mogilev","7":"Minsk"},"formats":[{"re":"^(\\d{4})([A-Z]{2})(\\d)$","sep":" ","join":"{0} {1}-{2}","reg":2}]}

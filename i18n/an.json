@@ -1,5 +1,5 @@
 {
- "title": "De qué anyo ye ista matricula?",
+ "title": "De qué anyo y d'án ye esta matricula?",
  "look": "Veyer l'anyo",
  "photo": "Leyer una foto",
  "info": "Tipos de matricula",
@@ -114,6 +114,14 @@
  "night": "Nueit",
  "rain": "Plevia",
  "snow": "Nieu",
- "desc": "Escribe una matricula espanyola u fe una foto: veyerás l'anyo, a provincia y o tipo de placa, dende 1900 dica hue. De baldes y sin ninviar a foto.",
- "share": "Compartir"
+ "desc": "Escribe una matricula de coche europea u fe una foto: veyerás l'anyo u a rechión de {n} países. De baldes y sin ninviar a foto.",
+ "fReg": "Rechión",
+ "wReg": "En este país a placa indica a rechión, no l'anyo.",
+ "wTry": "Tamién encaixa con placas d'atros países:",
+ "nOwn": "A placa ye d'o titular y puede pasar d'un coche a unatro.",
+ "tEl": "Vehiclo electrico",
+ "land": "País d'a placa",
+ "auto": "Detectar país",
+ "close": "Zarrar",
+ "find": "Buscar"
 }

@@ -1,0 +1,1 @@
+{"band":"RKS","nostars":true,"src":["https://en.wikipedia.org/wiki/Vehicle_registration_plates_of_Kosovo"],"samples":["01-482-KT"],"regions":{"01":"Prishtina","02":"Mitrovica","03":"Peja","04":"Prizren","05":"Ferizaj","06":"Gjilan","07":"Gjakova"},"formats":[{"re":"^(0\\d)(\\d{3})([A-Z]{2})$","sep":"-","reg":0}]}

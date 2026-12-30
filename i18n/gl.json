@@ -1,5 +1,5 @@
 {
- "title": "De que ano é esta matrícula?",
+ "title": "De que ano e de onde é esta matrícula?",
  "look": "Ver o ano",
  "photo": "Ler unha foto",
  "info": "Tipos de matrícula",
@@ -114,6 +114,14 @@
  "night": "Noite",
  "rain": "Chuvia",
  "snow": "Neve",
- "desc": "Escribe unha matrícula española ou fai unha foto: verás o ano, a provincia e o tipo de placa, desde 1900 ata hoxe. De balde e sen enviar a foto.",
- "share": "Compartir"
+ "desc": "Escribe unha matrícula de coche europea ou fai unha foto: verás o ano ou a rexión de {n} países. De balde e sen enviar a foto.",
+ "fReg": "Rexión",
+ "wReg": "Neste país a placa indica a rexión, non o ano.",
+ "wTry": "Tamén encaixa con placas doutros países:",
+ "nOwn": "A placa é do titular e pode pasar dun coche a outro.",
+ "tEl": "Vehículo eléctrico",
+ "land": "País da placa",
+ "auto": "Detectar país",
+ "close": "Pechar",
+ "find": "Buscar"
 }

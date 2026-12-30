@@ -1,5 +1,5 @@
 {
- "title": "What year is this Spanish plate from?",
+ "title": "What year is this number plate, and where is it from?",
  "look": "Show the year",
  "photo": "Read a photo",
  "info": "Plate types",
@@ -114,6 +114,14 @@
  "night": "Night",
  "rain": "Rain",
  "snow": "Snow",
- "desc": "Type a Spanish number plate or take a photo to see its year, province and plate type, from 1900 to today. Free, and your photo never leaves your device.",
- "share": "Share"
+ "desc": "Type a European number plate or take a photo to see its year or region, for {n} countries. Free, and your photo never leaves your device.",
+ "fReg": "Region",
+ "wReg": "In this country the plate shows the region, not the year.",
+ "wTry": "It also matches plates from other countries:",
+ "nOwn": "The plate belongs to the owner and can move from car to car.",
+ "tEl": "Electric vehicle",
+ "land": "Country of the plate",
+ "auto": "Detect country",
+ "close": "Close",
+ "find": "Look up"
 }

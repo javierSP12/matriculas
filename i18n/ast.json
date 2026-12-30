@@ -1,5 +1,5 @@
 {
- "title": "¿De qué añu ye esta matrícula?",
+ "title": "¿De qué añu y d'ónde ye esta matrícula?",
  "look": "Ver l'añu",
  "photo": "Lleer una foto",
  "info": "Tipos de matrícula",
@@ -114,6 +114,14 @@
  "night": "Nueche",
  "rain": "Lluvia",
  "snow": "Nieve",
- "desc": "Escribi una matrícula española o fai una foto: verás l'añu, la provincia y el tipu de placa, dende 1900 hasta güei. De baldre y ensin unviar la foto.",
- "share": "Compartir"
+ "desc": "Escribi una matrícula de coche europea o fai una foto: verás l'añu o la rexón de {n} países. De baldre y ensin unviar la foto.",
+ "fReg": "Rexón",
+ "wReg": "Nesti país la placa indica la rexón, non l'añu.",
+ "wTry": "Tamién encaxa con plaques d'otros países:",
+ "nOwn": "La placa ye del titular y pue pasar d'un coche a otru.",
+ "tEl": "Vehículu llétricu",
+ "land": "País de la placa",
+ "auto": "Detectar país",
+ "close": "Zarrar",
+ "find": "Buscar"
 }

@@ -1,5 +1,5 @@
 {
- "title": "Di che anno è questa targa spagnola?",
+ "title": "Di che anno e di dove è questa targa?",
  "look": "Mostra l'anno",
  "photo": "Leggi una foto",
  "info": "Tipi di targa",
@@ -114,6 +114,14 @@
  "night": "Notte",
  "rain": "Pioggia",
  "snow": "Neve",
- "desc": "Scrivi una targa spagnola o scatta una foto: vedrai anno, provincia e tipo di targa, dal 1900 a oggi. Gratis, e la foto resta sul tuo dispositivo.",
- "share": "Condividi"
+ "desc": "Scrivi una targa europea o scatta una foto: vedrai l'anno o la regione per {n} paesi. Gratis, e la foto resta sul tuo dispositivo.",
+ "fReg": "Zona",
+ "wReg": "In questo paese la targa indica la zona, non l'anno.",
+ "wTry": "Corrisponde anche a targhe di altri paesi:",
+ "nOwn": "La targa è del titolare e può passare da un'auto all'altra.",
+ "tEl": "Veicolo elettrico",
+ "land": "Paese della targa",
+ "auto": "Rileva il paese",
+ "close": "Chiudi",
+ "find": "Cerca"
 }

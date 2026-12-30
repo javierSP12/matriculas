@@ -2,5 +2,5 @@
 const form = document.querySelector('.lookup');
 form.addEventListener('submit', (e) => {
   e.preventDefault(); const v = form.elements.plate.value.trim();
-  if (v) location.href = `${form.getAttribute('action')}#${encodeURIComponent(v.replace(/ /g, '-'))}`;
+  if (v) location.href = `${form.getAttribute('action')}#${form.dataset.country || ''}${encodeURIComponent(v.replace(/ /g, '-'))}`;
 });

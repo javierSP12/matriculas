@@ -1,5 +1,5 @@
 {
- "title": "Z ktorého roku je táto španielska značka?",
+ "title": "Z ktorého roku a odkiaľ je táto značka?",
  "look": "Zobraziť rok",
  "photo": "Prečítať fotku",
  "info": "Druhy značiek",
@@ -114,6 +114,14 @@
  "night": "Noc",
  "rain": "Dážď",
  "snow": "Sneh",
- "desc": "Napíšte španielsku značku alebo ju odfoťte: uvidíte rok, provinciu a druh značky, od roku 1900 dodnes. Zadarmo a fotka zostáva vo vašom zariadení.",
- "share": "Zdieľať"
+ "desc": "Napíšte európsku značku alebo ju odfoťte: uvidíte rok alebo región pre {n} krajín. Zadarmo a fotka zostáva vo vašom zariadení.",
+ "fReg": "Región",
+ "wReg": "V tejto krajine značka ukazuje región, nie rok.",
+ "wTry": "Zodpovedá aj značkám z iných krajín:",
+ "nOwn": "Značka patrí držiteľovi a môže prechádzať z auta na auto.",
+ "tEl": "Elektromobil",
+ "land": "Krajina značky",
+ "auto": "Rozpoznať krajinu",
+ "close": "Zavrieť",
+ "find": "Hľadať"
 }

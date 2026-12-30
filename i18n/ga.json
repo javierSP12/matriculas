@@ -1,5 +1,5 @@
 {
- "title": "Cén bhliain lena mbaineann an phláta Spáinneach seo?",
+ "title": "Cén bhliain agus cén áit lena mbaineann an uimhirphláta seo?",
  "look": "Taispeáin an bhliain",
  "photo": "Léigh grianghraf",
  "info": "Cineálacha plátaí",
@@ -114,6 +114,14 @@
  "night": "Oíche",
  "rain": "Báisteach",
  "snow": "Sneachta",
- "desc": "Scríobh uimhirphláta Spáinneach nó tóg grianghraf: feicfidh tú an bhliain, an cúige agus an cineál pláta, ó 1900 go dtí inniu. Saor in aisce, agus fanann do ghrianghraf ar do ghléas.",
- "share": "Comhroinn"
+ "desc": "Scríobh uimhirphláta Eorpach nó tóg grianghraf: feicfidh tú an bhliain nó an réigiún, do {n} tír. Saor in aisce, agus fanann do ghrianghraf ar do ghléas.",
+ "fReg": "Réigiún",
+ "wReg": "Sa tír seo taispeánann an pláta an réigiún, ní an bhliain.",
+ "wTry": "Oireann sé freisin do phlátaí ó thíortha eile:",
+ "nOwn": "Leis an úinéir an pláta agus féadann sé bogadh ó charr go carr.",
+ "tEl": "Feithicil leictreach",
+ "land": "Tír an phláta",
+ "auto": "Aimsigh an tír",
+ "close": "Dún",
+ "find": "Cuardaigh"
 }

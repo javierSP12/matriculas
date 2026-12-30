@@ -1,5 +1,5 @@
 {
- "title": "Miltä vuodelta tämä espanjalainen kilpi on?",
+ "title": "Miltä vuodelta ja mistä tämä kilpi on?",
  "look": "Näytä vuosi",
  "photo": "Lue kuva",
  "info": "Kilpityypit",
@@ -114,6 +114,14 @@
  "night": "Yö",
  "rain": "Sade",
  "snow": "Lumi",
- "desc": "Kirjoita espanjalainen rekisteritunnus tai ota kuva: näet vuoden, maakunnan ja kilpityypin vuodesta 1900 tähän päivään. Ilmainen, ja kuva pysyy laitteellasi.",
- "share": "Jaa"
+ "desc": "Kirjoita eurooppalainen rekisteritunnus tai ota kuva: näet vuoden tai alueen, {n} maata. Ilmainen, ja kuva pysyy laitteellasi.",
+ "fReg": "Alue",
+ "wReg": "Tässä maassa kilpi kertoo alueen, ei vuotta.",
+ "wTry": "Se sopii myös muiden maiden kilpiin:",
+ "nOwn": "Kilpi kuuluu haltijalle ja voi siirtyä autosta toiseen.",
+ "tEl": "Sähköajoneuvo",
+ "land": "Kilven maa",
+ "auto": "Tunnista maa",
+ "close": "Sulje",
+ "find": "Hae"
 }
