@@ -132,5 +132,14 @@
  "gNext": "Naprej",
  "gAgain": "Igraj znova",
  "gPts": "Točke: {p}",
- "gDesc": "Ugani državo, regijo in leto 5 evropskih tablic na zemljevidu."
+ "gDesc": "Ugani državo, regijo in leto 5 evropskih tablic na zemljevidu.",
+ "older": "Katera tablica je starejša?",
+ "oAsk": "Druga tablica je…",
+ "oOld": "Starejša",
+ "oNew": "Novejša",
+ "oRun": "Niz: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Poglej dve evropski tablici in povej, ali je druga starejša ali novejša. Koliko jih uganeš zapored?",
+ "oEasy": "Začetnik",
+ "oPro": "Pro"
 }

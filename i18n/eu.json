@@ -132,5 +132,14 @@
  "gNext": "Hurrengoa",
  "gAgain": "Jokatu berriro",
  "gPts": "{p} puntu",
- "gDesc": "Asmatu Europako 5 matrikularen herrialdea, eskualdea eta urtea mapan."
+ "gDesc": "Asmatu Europako 5 matrikularen herrialdea, eskualdea eta urtea mapan.",
+ "older": "Zein matrikula da zaharragoa?",
+ "oAsk": "Bigarren matrikula…",
+ "oOld": "Zaharragoa da",
+ "oNew": "Berriagoa da",
+ "oRun": "Bolada: {p}",
+ "oBest": "Errekorra: {p}",
+ "oDesc": "Begiratu Europako bi matrikula eta esan bigarrena zaharragoa edo berriagoa den. Zenbat asmatuko dituzu jarraian?",
+ "oEasy": "Hasiberria",
+ "oPro": "Pro"
 }

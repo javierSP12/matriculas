@@ -132,5 +132,14 @@
  "gNext": "Toliau",
  "gAgain": "Žaisti dar kartą",
  "gPts": "Taškai: {p}",
- "gDesc": "Atspėkite 5 europietiškų numerių šalį, regioną ir metus žemėlapyje."
+ "gDesc": "Atspėkite 5 europietiškų numerių šalį, regioną ir metus žemėlapyje.",
+ "older": "Kuris numeris senesnis?",
+ "oAsk": "Antras numeris yra…",
+ "oOld": "Senesnis",
+ "oNew": "Naujesnis",
+ "oRun": "Iš eilės: {p}",
+ "oBest": "Rekordas: {p}",
+ "oDesc": "Pažiūrėkite į du europietiškus numerius ir pasakykite, ar antras senesnis, ar naujesnis. Kiek atspėsite iš eilės?",
+ "oEasy": "Naujokas",
+ "oPro": "Pro"
 }

@@ -132,5 +132,14 @@
  "gNext": "Suivant",
  "gAgain": "Rejouer",
  "gPts": "{p} points",
- "gDesc": "Devinez le pays, la région et l'année de 5 plaques européennes sur la carte."
+ "gDesc": "Devinez le pays, la région et l'année de 5 plaques européennes sur la carte.",
+ "older": "Quelle plaque est la plus ancienne ?",
+ "oAsk": "La deuxième plaque est…",
+ "oOld": "Plus ancienne",
+ "oNew": "Plus récente",
+ "oRun": "Série : {p}",
+ "oBest": "Record : {p}",
+ "oDesc": "Regardez deux plaques européennes et dites si la deuxième est plus ancienne ou plus récente. Combien de bonnes réponses d'affilée ?",
+ "oEasy": "Débutant",
+ "oPro": "Pro"
 }

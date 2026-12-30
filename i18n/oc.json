@@ -132,5 +132,14 @@
  "gNext": "Següent",
  "gAgain": "Tornar a jogar",
  "gPts": "{p} punts",
- "gDesc": "Endonviena eth país, era region e er an de 5 matricules europèes ena mapa."
+ "gDesc": "Endonviena eth país, era region e er an de 5 matricules europèes ena mapa.",
+ "older": "Quina matricula ei mès anciana?",
+ "oAsk": "Era dusau matricula ei…",
+ "oOld": "Mès anciana",
+ "oNew": "Mès naua",
+ "oRun": "Ratxa: {p}",
+ "oBest": "Rècord: {p}",
+ "oDesc": "Guarda dues matricules europèes e ditz se era dusau ei mès anciana o mès naua. Guaires n'endonvies de seguit?",
+ "oEasy": "Principiant",
+ "oPro": "Pro"
 }

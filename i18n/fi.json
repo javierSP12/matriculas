@@ -132,5 +132,14 @@
  "gNext": "Seuraava",
  "gAgain": "Pelaa uudelleen",
  "gPts": "{p} pistettä",
- "gDesc": "Arvaa 5 eurooppalaisen kilven maa, alue ja vuosi kartalla."
+ "gDesc": "Arvaa 5 eurooppalaisen kilven maa, alue ja vuosi kartalla.",
+ "older": "Kumpi kilpi on vanhempi?",
+ "oAsk": "Toinen kilpi on…",
+ "oOld": "Vanhempi",
+ "oNew": "Uudempi",
+ "oRun": "Putki: {p}",
+ "oBest": "Ennätys: {p}",
+ "oDesc": "Katso kahta eurooppalaista kilpeä ja sano, onko toinen vanhempi vai uudempi. Montako saat oikein peräkkäin?",
+ "oEasy": "Aloittelija",
+ "oPro": "Pro"
 }

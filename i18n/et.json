@@ -132,5 +132,14 @@
  "gNext": "Edasi",
  "gAgain": "Mängi uuesti",
  "gPts": "{p} punkti",
- "gDesc": "Arva ära 5 Euroopa numbrimärgi riik, piirkond ja aasta kaardil."
+ "gDesc": "Arva ära 5 Euroopa numbrimärgi riik, piirkond ja aasta kaardil.",
+ "older": "Kumb numbrimärk on vanem?",
+ "oAsk": "Teine numbrimärk on…",
+ "oOld": "Vanem",
+ "oNew": "Uuem",
+ "oRun": "Järjest: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Vaata kahte Euroopa numbrimärki ja ütle, kas teine on vanem või uuem. Mitu sa järjest ära arvad?",
+ "oEasy": "Algaja",
+ "oPro": "Pro"
 }

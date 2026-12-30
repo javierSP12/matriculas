@@ -132,5 +132,14 @@
  "gNext": "Next",
  "gAgain": "Play again",
  "gPts": "{p} points",
- "gDesc": "Guess the country, region and year of 5 European number plates on the map."
+ "gDesc": "Guess the country, region and year of 5 European number plates on the map.",
+ "older": "Which plate is older?",
+ "oAsk": "The second plate is…",
+ "oOld": "Older",
+ "oNew": "Newer",
+ "oRun": "Streak: {p}",
+ "oBest": "Best: {p}",
+ "oDesc": "Look at two European number plates and say whether the second is older or newer. How many can you get in a row?",
+ "oEasy": "Beginner",
+ "oPro": "Pro"
 }

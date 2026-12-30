@@ -132,5 +132,14 @@
  "gNext": "Dalje",
  "gAgain": "Igraj ponovno",
  "gPts": "Bodovi: {p}",
- "gDesc": "Pogodi zemlju, regiju i godinu 5 europskih tablica na karti."
+ "gDesc": "Pogodi zemlju, regiju i godinu 5 europskih tablica na karti.",
+ "older": "Koja je tablica starija?",
+ "oAsk": "Druga tablica je…",
+ "oOld": "Starija",
+ "oNew": "Novija",
+ "oRun": "Niz: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Pogledaj dvije europske tablice i reci je li druga starija ili novija. Koliko ih možeš pogoditi zaredom?",
+ "oEasy": "Početnik",
+ "oPro": "Pro"
 }

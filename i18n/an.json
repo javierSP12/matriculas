@@ -132,5 +132,14 @@
  "gNext": "Siguient",
  "gAgain": "Chugar atra vegada",
  "gPts": "{p} puntos",
- "gDesc": "Adivina o país, a rechión y l'anyo de 5 matriculas europeas en o mapa."
+ "gDesc": "Adivina o país, a rechión y l'anyo de 5 matriculas europeas en o mapa.",
+ "older": "Qué matricula ye más antiga?",
+ "oAsk": "A segunda matricula ye…",
+ "oOld": "Más antiga",
+ "oNew": "Más nueva",
+ "oRun": "Racha: {p}",
+ "oBest": "Récord: {p}",
+ "oDesc": "Mira dos matriculas europeas y di si a segunda ye más antiga u más nueva. Quántas n'aciertas seguidas?",
+ "oEasy": "Principiant",
+ "oPro": "Pro"
 }

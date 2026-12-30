@@ -132,5 +132,14 @@
  "gNext": "Næsta",
  "gAgain": "Spila aftur",
  "gPts": "{p} stig",
- "gDesc": "Giskaðu á land, svæði og ár 5 evrópskra bílnúmera á kortinu."
+ "gDesc": "Giskaðu á land, svæði og ár 5 evrópskra bílnúmera á kortinu.",
+ "older": "Hvor platan er eldri?",
+ "oAsk": "Seinni platan er…",
+ "oOld": "Eldri",
+ "oNew": "Nýrri",
+ "oRun": "Í röð: {p}",
+ "oBest": "Met: {p}",
+ "oDesc": "Skoðaðu tvær evrópskar bílplötur og segðu hvort sú seinni er eldri eða nýrri. Hve mörgum nærðu í röð?",
+ "oEasy": "Byrjandi",
+ "oPro": "Pro"
 }

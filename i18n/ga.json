@@ -132,5 +132,14 @@
  "gNext": "Ar aghaidh",
  "gAgain": "Imir arís",
  "gPts": "{p} pointe",
- "gDesc": "Tomhais tír, réigiún agus bliain 5 uimhirphláta Eorpacha ar an léarscáil."
+ "gDesc": "Tomhais tír, réigiún agus bliain 5 uimhirphláta Eorpacha ar an léarscáil.",
+ "older": "Cén pláta is sine?",
+ "oAsk": "Tá an dara pláta…",
+ "oOld": "Níos sine",
+ "oNew": "Níos nuaí",
+ "oRun": "As a chéile: {p}",
+ "oBest": "Is fearr: {p}",
+ "oDesc": "Féach ar dhá uimhirphláta Eorpacha agus abair an bhfuil an dara ceann níos sine nó níos nuaí. Cé mhéad a bheidh ceart agat as a chéile?",
+ "oEasy": "Tosaitheoir",
+ "oPro": "Pro"
 }

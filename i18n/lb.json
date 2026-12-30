@@ -132,5 +132,14 @@
  "gNext": "Weider",
  "gAgain": "Nach eng Kéier spillen",
  "gPts": "{p} Punkten",
- "gDesc": "Rot d'Land, d'Regioun an d'Joer vu 5 europäesche Placken op der Kaart."
+ "gDesc": "Rot d'Land, d'Regioun an d'Joer vu 5 europäesche Placken op der Kaart.",
+ "older": "Wéi eng Plack ass méi al?",
+ "oAsk": "Déi zweet Plack ass…",
+ "oOld": "Méi al",
+ "oNew": "Méi nei",
+ "oRun": "Serie: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Kuck der zwou europäesch Placken un a so, ob déi zweet méi al oder méi nei ass. Wéi vill packs du hannerteneen?",
+ "oEasy": "Ufänger",
+ "oPro": "Pro"
 }

@@ -14,7 +14,8 @@ const NO_ZERO = ['de', 'at', 'ch', 'ie', 'no', 'dk'];   // their numbers never s
 const RUDE = /SS|KKK|SEX|FUK|FUC|FCK|NIG|FAG|KUT|NSU|JEW|JUD|GAS|HH|AH|CUL|PIS|ASS|TIT|WTF|KZ|SA$/;
 export const YEARS = [1960, new Date().getFullYear()];
 
-export function makeRounds(modules, n = 5, random = Math.random) {
+// The tools both games share. `unique` drops plates that another country could have too.
+function workshop(modules, random, unique) {
   const pick = (list) => list[Math.floor(random() * list.length)];
   const shuffle = (list) => { const a = [...list]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   const place = (r) => r.region?.name ?? r.facts.find(([k]) => k === 'fProv')?.[1];
@@ -39,18 +40,38 @@ export function makeRounds(modules, n = 5, random = Math.random) {
       const name = place(r); const names = [...new Set(Object.values(m.regions || {}))];
       const region = names.includes(name) && names.length >= 4 ? { name, options: shuffle([name, ...shuffle(names.filter((x) => x !== name)).slice(0, 3)]) } : null;
       const year = r.date && r.date.to - r.date.from <= 9 && r.date.from >= YEARS[0] ? { from: r.date.from, to: r.date.to } : null;
-      if ((!region && !year) || twins(cc, text, r)) continue;
+      if ((!region && !year) || (unique && twins(cc, text, r))) continue;
       return { cc, text, result: r, region, year };
     }
     return null;
   }
+  return { pick, shuffle, make };
+}
 
+export function makeRounds(modules, n = 5, random = Math.random) {
+  const { shuffle, make } = workshop(modules, random, true);
   // At least two countries of each kind, so there are always years and regions to guess.
   const kinds = [shuffle(DATED), shuffle(PLACED)]; const rounds = [];
   for (let i = 0; rounds.length < n && (kinds[0].length || kinds[1].length); i++) {
     const cc = (kinds[i % 2].length ? kinds[i % 2] : kinds[1 - i % 2]).pop(); const q = modules[cc] && make(cc); if (q) rounds.push(q);
   }
   return shuffle(rounds);
+}
+
+// Years between two plates: negative when b is older, 0 when their dates overlap.
+export const yearsBetween = (a, b) => (b.from > a.to ? b.from - a.to : b.to < a.from ? b.to - a.from : 0);
+
+// "Older or newer?": a plate that can be dated and never overlaps the previous one. The gap shrinks as the streak grows.
+// `blind`: the country is hidden, so the plate must not fit another one.
+export function nextPlate(modules, last, streak = 0, blind = false, random = Math.random) {
+  const { pick, make } = workshop(modules, random, blind); const dated = DATED.filter((cc) => modules[cc]);
+  const min = Math.max(1, 10 - streak); const side = random() < 0.5 ? -1 : 1; let spare = null;
+  for (let i = 0; i < 400; i++) {
+    const q = make(pick(dated)); if (!q?.year) continue; if (!last) return q;
+    const gap = yearsBetween(last.year, q.year); if (!gap || q.text === last.text) continue;
+    if (Math.abs(gap) >= min) { if (gap * side > 0 || i > 60) return q; spare = q; } else spare ??= q;
+  }
+  return spare;
 }
 
 // 5000 points a round: 3000 for the country and 2000 for the rest.

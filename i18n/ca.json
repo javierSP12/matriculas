@@ -132,5 +132,14 @@
  "gNext": "Següent",
  "gAgain": "Torna a jugar",
  "gPts": "{p} punts",
- "gDesc": "Endevina el país, la regió i l'any de 5 matrícules europees al mapa."
+ "gDesc": "Endevina el país, la regió i l'any de 5 matrícules europees al mapa.",
+ "older": "Quina matrícula és més antiga?",
+ "oAsk": "La segona matrícula és…",
+ "oOld": "Més antiga",
+ "oNew": "Més nova",
+ "oRun": "Ratxa: {p}",
+ "oBest": "Rècord: {p}",
+ "oDesc": "Mira dues matrícules europees i digues si la segona és més antiga o més nova. Quantes n'encertes seguides?",
+ "oEasy": "Principiant",
+ "oPro": "Pro"
 }

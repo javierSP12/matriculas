@@ -40,19 +40,19 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
   }
 
   // Front page and plate types, once per language. The bare address adapts to the visitor's browser.
-  const templates = { 'index.html': read('site/templates/index.html'), 'info.html': read('site/templates/info.html'), 'play.html': read('site/templates/play.html') };
+  const templates = { 'index.html': read('site/templates/index.html'), 'info.html': read('site/templates/info.html'), 'play.html': read('site/templates/play.html'), 'older.html': read('site/templates/older.html') };
   for (const [name, tpl] of Object.entries(templates)) {
     const alternates = `${LANGS.map(([c]) => `<link rel="alternate" hreflang="${c}" href="${url}${c}/${clean(name)}">`).join('\n')}\n<link rel="alternate" hreflang="x-default" href="${url}${name === 'index.html' ? '' : `en/${name}`}">\n`;
     for (const code of [...LANGS.map(([c]) => c), ...(name === 'index.html' ? [null] : [])]) {
       const lang = code || 'en'; const root = code ? '../' : './'; const file = code ? `${code}/${name}` : name;
       useDict(lang, dicts[lang]);
-      const isHome = name === 'index.html'; const isInfo = name === 'info.html'; const title = t(isHome ? 'title' : isInfo ? 'info' : 'game'); const desc = isHome ? t('desc') : isInfo ? `${title}. ${t('desc')}` : t('gDesc');
+      const isHome = name === 'index.html'; const isInfo = name === 'info.html'; const title = t(isHome ? 'title' : isInfo ? 'info' : name === 'older.html' ? 'older' : 'game'); const desc = isHome ? t('desc') : isInfo ? `${title}. ${t('desc')}` : t(name === 'older.html' ? 'oDesc' : 'gDesc');
       const names = new Intl.DisplayNames([lang, 'en'], { type: 'region' });
       const refs = Object.entries(countries).filter(([, c]) => c.site).map(([cc, c]) => (lang === c.site.lang
         ? `<a href="${root}${c.site.lang}/${c.site.base}/">Tablas de matrículas por provincia y año</a><a href="${root}${c.site.lang}/${c.site.base}/ultima-matricula.html">Última matrícula</a>`
         : `<a href="${root}${c.site.lang}/${c.site.base}/" hreflang="${c.site.lang}">${esc(cap(names.of(cc.toUpperCase())))} (${esc(LANGS.find(([l]) => l === c.site.lang)[1])})</a>`)).join('');
       const own = Object.keys(countries).filter((cc) => LANGS_OF[cc]?.includes(lang)).map((cc) => `<a href="${root}${lang}/${slugOf(cc, lang)}/">${esc(countryName(cc))}</a>`).join('');
-      const footer = `<footer class="site"><p data-t="desc">${esc(t('desc'))}</p><nav>${isHome ? `<a href="${root}${lang}/info.html" data-lang-link="info.html" data-t="info">${esc(t('info'))}</a><a href="${root}${lang}/play.html" data-lang-link="play.html" data-t="game">${esc(t('game'))}</a>` : ''}${refs}${own}</nav>
+      const footer = `<footer class="site"><p data-t="desc">${esc(t('desc'))}</p><nav>${isHome ? `<a href="${root}${lang}/info.html" data-lang-link="info.html" data-t="info">${esc(t('info'))}</a><a href="${root}${lang}/play.html" data-lang-link="play.html" data-t="game">${esc(t('game'))}</a><a href="${root}${lang}/older.html" data-lang-link="older.html" data-t="older">${esc(t('older'))}</a>` : ''}${refs}${own}</nav>
 <nav>${LANGS.map(([c, n]) => `<a href="${root}${c}/${clean(name)}" hreflang="${c}" lang="${c}">${n}</a>`).join('')}</nav></footer>`;
       const byName = !isInfo ? [] : Object.entries(countries).sort(([a], [b]) => (b === 'es') - (a === 'es') || countryName(a).localeCompare(countryName(b), lang));
       const samples = byName.map(([cc, c]) => `<h2>${esc(countryName(cc))}</h2><div class="samples">${c.samples.map((text) => {
@@ -68,7 +68,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld).replace(/</g, '\
         .replace(/(data-t="(\w+)"[^>]*>)[^<]*/g, (_, a, k) => a + esc(t(k)))
         .replace(/data-t-label="(\w+)"(?: aria-label="[^"]*")?/g, (_, k) => `data-t-label="${k}" aria-label="${esc(t(k))}" title="${esc(t(k))}"`)
         .replace(/(href|src)="(css|js|vendor|favicon)/g, `$1="${root}$2`);
-      if (!code) html = html.replace('href="info.html"', 'href="en/info.html"').replace('href="play.html"', 'href="en/play.html"');
+      if (!code) html = html.replace('href="info.html"', 'href="en/info.html"').replace('href="play.html"', 'href="en/play.html"').replace('href="older.html"', 'href="en/older.html"');
       write(file, html); sitemap.push(file);
     }
   }
@@ -107,8 +107,8 @@ ${p.html.replace('{{lookup}}', () => lookup)}
       sitemap.push(file);
     }
   }
-  // /info.html and /play.html without a language send visitors to theirs
-  for (const [name, key] of [['info.html', 'info'], ['play.html', 'game']]) write(name, `<!doctype html>
+  // /info.html and the games without a language send visitors to theirs
+  for (const [name, key] of [['info.html', 'info'], ['play.html', 'game'], ['older.html', 'older']]) write(name, `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">

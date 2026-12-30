@@ -2,7 +2,7 @@
 export const LANGS = [["es", "Español"], ["ca", "Català · Valencià"], ["gl", "Galego"], ["eu", "Euskara"], ["oc", "Aranés (occitan)"], ["ast", "Asturianu"], ["an", "Aragonés"], ["da", "Dansk"], ["de", "Deutsch"], ["et", "Eesti"], ["en", "English"], ["fr", "Français"], ["ga", "Gaeilge"], ["hr", "Hrvatski"], ["it", "Italiano"], ["lv", "Latviešu"], ["lt", "Lietuvių"], ["lb", "Lëtzebuergesch"], ["hu", "Magyar"], ["mt", "Malti"], ["nl", "Nederlands"], ["no", "Norsk"], ["pl", "Polski"], ["pt", "Português"], ["ro", "Română"], ["sq", "Shqip"], ["sk", "Slovenčina"], ["sl", "Slovenščina"], ["fi", "Suomi"], ["sv", "Svenska"], ["tr", "Türkçe"], ["is", "Íslenska"], ["cs", "Čeština"], ["el", "Ελληνικά"], ["be", "Беларуская"], ["bg", "Български"], ["mk", "Македонски"], ["ru", "Русский"], ["sr", "Српски"], ["uk", "Українська"]];
 
 const codes = LANGS.map(([c]) => c);
-const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
+export const store = { get: (k) => { try { return localStorage.getItem(k); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
 const COUNT = 30;                                 // countries covered, for the descriptions (checked by the tests)
 let dict = {}; export let lang = 'es';
 
@@ -63,4 +63,4 @@ export function value(v) {
   return cap(new Intl.DisplayNames([lang, backup], { type: 'region' }).of(v.region));
 }
 export const countryName = (cc) => cap(new Intl.DisplayNames([lang, ['oc', 'ast', 'an'].includes(lang) ? 'es' : 'en'], { type: 'region' }).of(cc.toUpperCase()));
-export { store };
+

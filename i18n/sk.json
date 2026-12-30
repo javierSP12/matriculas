@@ -132,5 +132,14 @@
  "gNext": "Ďalej",
  "gAgain": "Hrať znova",
  "gPts": "Body: {p}",
- "gDesc": "Uhádnite krajinu, región a rok 5 európskych značiek na mape."
+ "gDesc": "Uhádnite krajinu, región a rok 5 európskych značiek na mape.",
+ "older": "Ktorá značka je staršia?",
+ "oAsk": "Druhá značka je…",
+ "oOld": "Staršia",
+ "oNew": "Novšia",
+ "oRun": "V rade: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Pozrite si dve európske značky a povedzte, či je druhá staršia alebo novšia. Koľko ich uhádnete v rade?",
+ "oEasy": "Začiatočník",
+ "oPro": "Pro"
 }

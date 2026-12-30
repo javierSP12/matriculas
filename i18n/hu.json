@@ -132,5 +132,14 @@
  "gNext": "Tovább",
  "gAgain": "Új játék",
  "gPts": "{p} pont",
- "gDesc": "Találd ki 5 európai rendszám országát, régióját és évét a térképen."
+ "gDesc": "Találd ki 5 európai rendszám országát, régióját és évét a térképen.",
+ "older": "Melyik rendszám régebbi?",
+ "oAsk": "A második rendszám…",
+ "oOld": "Régebbi",
+ "oNew": "Újabb",
+ "oRun": "Sorozat: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Nézz meg két európai rendszámot, és mondd meg, hogy a második régebbi vagy újabb. Hányat találsz el egymás után?",
+ "oEasy": "Kezdő",
+ "oPro": "Pro"
 }

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { COUNTRIES } from '../js/countries/index.js';
 import { written } from '../js/countries/guess.js';
-import { makeRounds, countryPoints, yearPoints } from '../js/rounds.js';
+import { makeRounds, nextPlate, yearsBetween, countryPoints, yearPoints } from '../js/rounds.js';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
 const modules = Object.fromEntries(Object.entries(COUNTRIES).map(([cc, c]) => [cc, c.create(c.files.map(read))]));
@@ -31,4 +31,17 @@ test('region maps use the names of the plates', () => {
 test('points', () => {
   assert.equal(countryPoints(0), 3000); assert.ok(countryPoints(300) > countryPoints(1500)); assert.ok(countryPoints(1) < 3000);
   assert.equal(yearPoints(2016, { from: 2015, to: 2016 }, 1000), 1000); assert.equal(yearPoints(1970, { from: 2015, to: 2016 }, 1000), 0); assert.equal(yearPoints(2012, { from: 2015, to: 2016 }, 1000), 750);
+});
+test('older or newer: always one right answer, both ways, and closer as the streak grows', () => {
+  let older = 0; let n = 0; const gaps = { start: [], end: [] };
+  for (let g = 0; g < 60; g++) {
+    const blind = g % 2 === 1; let last = nextPlate(modules, null, 0, blind); assert.ok(last.year);
+    for (let streak = 0; streak < 20; streak++) {
+      const q = nextPlate(modules, last, streak, blind); const gap = yearsBetween(last.year, q.year);
+      assert.ok(gap !== 0, `${last.text} ${q.text}`); assert.equal(gap > 0, q.year.from > last.year.to); n += 1; if (gap < 0) older += 1;
+      if (streak < 3) gaps.start.push(Math.abs(gap)); if (streak > 12) gaps.end.push(Math.abs(gap)); last = q;
+    }
+  }
+  assert.ok(older / n > 0.35 && older / n < 0.65, `older ${older / n}`);
+  const mean = (l) => l.reduce((a, b) => a + b, 0) / l.length; assert.ok(mean(gaps.start) > mean(gaps.end));
 });

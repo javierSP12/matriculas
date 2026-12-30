@@ -132,5 +132,14 @@
  "gNext": "Næste",
  "gAgain": "Spil igen",
  "gPts": "{p} point",
- "gDesc": "Gæt land, region og år for 5 europæiske nummerplader på kortet."
+ "gDesc": "Gæt land, region og år for 5 europæiske nummerplader på kortet.",
+ "older": "Hvilken nummerplade er ældst?",
+ "oAsk": "Den anden nummerplade er…",
+ "oOld": "Ældre",
+ "oNew": "Nyere",
+ "oRun": "I træk: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Se to europæiske nummerplader, og sig, om den anden er ældre eller nyere. Hvor mange kan du gætte i træk?",
+ "oEasy": "Begynder",
+ "oPro": "Pro"
 }

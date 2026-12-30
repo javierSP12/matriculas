@@ -132,5 +132,14 @@
  "gNext": "Neste",
  "gAgain": "Spill igjen",
  "gPts": "{p} poeng",
- "gDesc": "Gjett land, region og år for 5 europeiske bilskilt på kartet."
+ "gDesc": "Gjett land, region og år for 5 europeiske bilskilt på kartet.",
+ "older": "Hvilket skilt er eldst?",
+ "oAsk": "Det andre skiltet er…",
+ "oOld": "Eldre",
+ "oNew": "Nyere",
+ "oRun": "På rad: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Se på to europeiske bilskilt og si om det andre er eldre eller nyere. Hvor mange klarer du på rad?",
+ "oEasy": "Nybegynner",
+ "oPro": "Pro"
 }

@@ -132,5 +132,14 @@
  "gNext": "Tjetra",
  "gAgain": "Luaj përsëri",
  "gPts": "{p} pikë",
- "gDesc": "Gjej vendin, rajonin dhe vitin e 5 targave evropiane në hartë."
+ "gDesc": "Gjej vendin, rajonin dhe vitin e 5 targave evropiane në hartë.",
+ "older": "Cila targë është më e vjetër?",
+ "oAsk": "Targa e dytë është…",
+ "oOld": "Më e vjetër",
+ "oNew": "Më e re",
+ "oRun": "Radhazi: {p}",
+ "oBest": "Rekordi: {p}",
+ "oDesc": "Shiko dy targa evropiane dhe thuaj nëse e dyta është më e vjetër apo më e re. Sa i gjen radhazi?",
+ "oEasy": "Fillestar",
+ "oPro": "Pro"
 }

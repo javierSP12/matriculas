@@ -132,5 +132,14 @@
  "gNext": "Dalej",
  "gAgain": "Zagraj ponownie",
  "gPts": "Punkty: {p}",
- "gDesc": "Odgadnij kraj, region i rok 5 europejskich tablic na mapie."
+ "gDesc": "Odgadnij kraj, region i rok 5 europejskich tablic na mapie.",
+ "older": "Która tablica jest starsza?",
+ "oAsk": "Druga tablica jest…",
+ "oOld": "Starsza",
+ "oNew": "Nowsza",
+ "oRun": "Seria: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Zobacz dwie europejskie tablice i powiedz, czy druga jest starsza, czy nowsza. Ile odgadniesz z rzędu?",
+ "oEasy": "Początkujący",
+ "oPro": "Pro"
 }

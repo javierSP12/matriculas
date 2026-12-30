@@ -132,5 +132,14 @@
  "gNext": "Seguinte",
  "gAgain": "Xogar outra vez",
  "gPts": "{p} puntos",
- "gDesc": "Adiviña o país, a rexión e o ano de 5 matrículas europeas no mapa."
+ "gDesc": "Adiviña o país, a rexión e o ano de 5 matrículas europeas no mapa.",
+ "older": "Que matrícula é máis antiga?",
+ "oAsk": "A segunda matrícula é…",
+ "oOld": "Máis antiga",
+ "oNew": "Máis nova",
+ "oRun": "Racha: {p}",
+ "oBest": "Récord: {p}",
+ "oDesc": "Mira dúas matrículas europeas e di se a segunda é máis antiga ou máis nova. Cantas acertas seguidas?",
+ "oEasy": "Principiante",
+ "oPro": "Pro"
 }

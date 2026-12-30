@@ -132,5 +132,14 @@
  "gNext": "Nästa",
  "gAgain": "Spela igen",
  "gPts": "{p} poäng",
- "gDesc": "Gissa land, region och år för 5 europeiska skyltar på kartan."
+ "gDesc": "Gissa land, region och år för 5 europeiska skyltar på kartan.",
+ "older": "Vilken skylt är äldst?",
+ "oAsk": "Den andra skylten är…",
+ "oOld": "Äldre",
+ "oNew": "Nyare",
+ "oRun": "I rad: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Titta på två europeiska skyltar och säg om den andra är äldre eller nyare. Hur många klarar du i rad?",
+ "oEasy": "Nybörjare",
+ "oPro": "Pro"
 }

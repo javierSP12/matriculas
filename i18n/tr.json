@@ -132,5 +132,14 @@
  "gNext": "Sonraki",
  "gAgain": "Tekrar oyna",
  "gPts": "{p} puan",
- "gDesc": "5 Avrupa plakasının ülkesini, bölgesini ve yılını haritada tahmin edin."
+ "gDesc": "5 Avrupa plakasının ülkesini, bölgesini ve yılını haritada tahmin edin.",
+ "older": "Hangi plaka daha eski?",
+ "oAsk": "İkinci plaka…",
+ "oOld": "Daha eski",
+ "oNew": "Daha yeni",
+ "oRun": "Seri: {p}",
+ "oBest": "Rekor: {p}",
+ "oDesc": "İki Avrupa plakasına bakın ve ikincisinin daha eski mi daha yeni mi olduğunu söyleyin. Art arda kaç tane bilirsiniz?",
+ "oEasy": "Acemi",
+ "oPro": "Pro"
 }

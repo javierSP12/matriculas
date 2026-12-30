@@ -132,5 +132,14 @@
  "gNext": "Li jmiss",
  "gAgain": "Erġa' lgħab",
  "gPts": "{p} punti",
- "gDesc": "Aqta' l-pajjiż, ir-reġjun u s-sena ta' 5 pjanċi Ewropej fuq il-mappa."
+ "gDesc": "Aqta' l-pajjiż, ir-reġjun u s-sena ta' 5 pjanċi Ewropej fuq il-mappa.",
+ "older": "Liema pjanċa hija eqdem?",
+ "oAsk": "It-tieni pjanċa hija…",
+ "oOld": "Eqdem",
+ "oNew": "Aktar ġdida",
+ "oRun": "Wara xulxin: {p}",
+ "oBest": "Rekord: {p}",
+ "oDesc": "Ħares lejn żewġ pjanċi Ewropej u għid jekk it-tieni waħda hijiex eqdem jew aktar ġdida. Kemm taqta' wara xulxin?",
+ "oEasy": "Prinċipjant",
+ "oPro": "Pro"
 }

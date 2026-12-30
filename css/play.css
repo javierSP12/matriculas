@@ -24,3 +24,20 @@
 .total { margin: 0 0 .4rem; text-align: center; font: 600 3.4rem/1 Plate, sans-serif; color: var(--ink); } .total small { font-size: 1.5rem; color: var(--soft); }
 .play .pick-one { flex-direction: row; gap: .8rem; text-decoration: none; padding: .5rem .7rem; } .play .pick-one .plate { flex: none; --pw: 146px; height: 36px; } .play .tiny .num { font-size: 1.5rem; } .play .tiny.long .num { font-size: 1.25rem; } .play .pick-name { flex: 1; min-width: 0; } .play .pick-one b { font-variant-numeric: tabular-nums; } .play .pick-one .eu b { font: inherit; }
 @media (max-width: 640px) { .front { padding-inline: .5rem; gap: .35rem; } .tag { padding: .25rem .4rem; font-size: .85rem; } .panel { min-height: 104px; } }
+
+/* Older or newer */
+.defs { position: absolute; }
+.duel { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; background: #fff; }
+.side { container-type: size; position: relative; overflow: hidden; background: linear-gradient(#9cc3d6, #dfe9e6); }
+.side > * { --s: max(.1cqw, .125cqh); } .side > svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.side p { margin: 0; } .side .mount { position: absolute; left: 50%; bottom: calc(var(--s) * 160); translate: -50% 50%; }
+.play .side .plate.big { --pw: clamp(190px, 44cqw, 330px); }
+.year-tag { position: absolute; left: 50%; bottom: calc(var(--s) * 385); translate: -50% 50%; min-width: 3.2rem; padding: .3rem .8rem .35rem; border-radius: 8px; background: #fff; color: #1c2321; text-align: center; white-space: nowrap; font: 600 clamp(1.7rem, 7cqw, 3rem)/1 Plate, sans-serif; }
+.known .year-tag { background: #ffd617; } .good .year-tag { background: #1e8f52; color: #fff; } .bad .year-tag { background: #c0222a; color: #fff; }
+.from { position: absolute; left: 0; right: 0; bottom: calc(var(--s) * 40); translate: 0 50%; color: #fff; text-align: center; font: 600 1.05rem/1.1 Barlow, system-ui, sans-serif; }
+.lamps { transition: fill .25s; } .good .lamps { fill: #fff6c4; }
+.streak { color: var(--soft); text-align: center; font: 600 1rem/1.2 Barlow, system-ui, sans-serif; font-variant-numeric: tabular-nums; }
+.older .panel { min-height: 146px; } .older .game { background: #1c2321; }
+.levels { display: flex; flex: none; } .play .levels button { padding: 0 .7rem; } .levels button:first-child { border-radius: 6px 0 0 6px; } .levels button:last-child { border-radius: 0 6px 6px 0; }
+.enter .mount, .enter .from { animation: enter .45s cubic-bezier(.2, .8, .3, 1); } @keyframes enter { from { transform: translateX(60cqw); } } @media (prefers-reduced-motion: reduce) { .enter .mount, .enter .from { animation: none; } }
+@media (max-width: 640px) { .duel { grid-template: 1fr 1fr / 1fr; } .play .back span, .play .other span { display: none; } .play .bar a { padding: 0; } }

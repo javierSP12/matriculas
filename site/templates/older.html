@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es" data-title="older">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Qué matrícula es más antigua?</title>
+<!-- head -->
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/play.css">
+</head>
+<body class="play older">
+<section class="game">
+  <header class="bar">
+    <a class="back" href="./" data-lang-link=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5 8 12l6.5 7"/></svg><span data-t="back">Buscar una matrícula</span></a>
+    <div class="levels" id="levels"><button type="button" data-level="easy" aria-pressed="true" data-t="oEasy">Principiante</button><button type="button" data-level="pro" aria-pressed="false" data-t="oPro">Pro</button></div>
+    <select id="lang" data-t-label="lang" aria-label="Idioma"></select>
+  </header>
+  <h1 data-t="older">¿Qué matrícula es más antigua?</h1>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><defs><pattern id="mesh" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0H22M0 0V22" stroke="#8b948f" stroke-width="5" fill="none"/></pattern></defs></svg>
+  <div class="duel">
+    <section class="side" id="left">
+      <svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-900 260 60 250V800H-900zM940 250 1900 260V800H940z" fill="#4f6a55"/><path d="M190 60Q500 20 810 60L850 250H150z" fill="#4f6a55"/><path d="M150 250H850" stroke="#2f4236" stroke-width="8"/><rect x="60" y="250" width="880" height="400" fill="#4f6a55"/><rect x="180" y="258" width="640" height="392" fill="#3f5645"/><rect x="230" y="276" width="540" height="340" rx="12" fill="#161a19"/><rect x="230" y="276" width="540" height="340" rx="12" fill="url(#mesh)" stroke="#a9b1ad" stroke-width="9"/><g class="lamps" fill="#ccd6d5" stroke="#2b332f" stroke-width="12"><circle cx="105" cy="400" r="66"/><circle cx="895" cy="400" r="66"/></g><path d="M-900 590H1900V690H-900z" fill="#a9afad"/><path d="M-900 590H1900V602H-900z" fill="#e6e9e7"/><path d="M-900 690H1900V800H-900z" fill="#1c2321"/></svg>
+      <p class="year-tag"></p><div class="mount"></div><p class="from"></p>
+    </section>
+    <section class="side" id="right">
+      <svg viewBox="0 0 1000 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-900 260 60 250V800H-900zM940 250 1900 260V800H940z" fill="#4f6a55"/><path d="M190 60Q500 20 810 60L850 250H150z" fill="#4f6a55"/><path d="M150 250H850" stroke="#2f4236" stroke-width="8"/><rect x="60" y="250" width="880" height="400" fill="#4f6a55"/><rect x="180" y="258" width="640" height="392" fill="#3f5645"/><rect x="230" y="276" width="540" height="340" rx="12" fill="#161a19"/><rect x="230" y="276" width="540" height="340" rx="12" fill="url(#mesh)" stroke="#a9b1ad" stroke-width="9"/><g class="lamps" fill="#ccd6d5" stroke="#2b332f" stroke-width="12"><circle cx="105" cy="400" r="66"/><circle cx="895" cy="400" r="66"/></g><path d="M-900 590H1900V690H-900z" fill="#a9afad"/><path d="M-900 590H1900V602H-900z" fill="#e6e9e7"/><path d="M-900 690H1900V800H-900z" fill="#1c2321"/></svg>
+      <p class="year-tag"></p><div class="mount"></div><p class="from"></p>
+    </section>
+  </div>
+  <div id="panel" class="panel" aria-live="polite"><p class="ask" data-t="oDesc">Mira dos matrículas europeas y di si la segunda es más antigua o más nueva.</p></div>
+</section>
+<!-- footer -->
+<script type="module" src="js/older.js"></script>
+</body>
+</html>

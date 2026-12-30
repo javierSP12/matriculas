@@ -132,5 +132,14 @@
  "gNext": "Înainte",
  "gAgain": "Joacă din nou",
  "gPts": "Puncte: {p}",
- "gDesc": "Ghicește țara, regiunea și anul pentru 5 numere europene pe hartă."
+ "gDesc": "Ghicește țara, regiunea și anul pentru 5 numere europene pe hartă.",
+ "older": "Care număr este mai vechi?",
+ "oAsk": "Al doilea număr este…",
+ "oOld": "Mai vechi",
+ "oNew": "Mai nou",
+ "oRun": "Serie: {p}",
+ "oBest": "Record: {p}",
+ "oDesc": "Privește două numere europene și spune dacă al doilea este mai vechi sau mai nou. Câte ghicești la rând?",
+ "oEasy": "Începător",
+ "oPro": "Pro"
 }

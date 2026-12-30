@@ -132,5 +132,14 @@
  "gNext": "Avanti",
  "gAgain": "Gioca ancora",
  "gPts": "{p} punti",
- "gDesc": "Indovina paese, zona e anno di 5 targhe europee sulla mappa."
+ "gDesc": "Indovina paese, zona e anno di 5 targhe europee sulla mappa.",
+ "older": "Quale targa è più vecchia?",
+ "oAsk": "La seconda targa è…",
+ "oOld": "Più vecchia",
+ "oNew": "Più recente",
+ "oRun": "Serie: {p}",
+ "oBest": "Record: {p}",
+ "oDesc": "Guarda due targhe europee e di' se la seconda è più vecchia o più recente. Quante ne indovini di fila?",
+ "oEasy": "Principiante",
+ "oPro": "Pro"
 }

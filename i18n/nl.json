@@ -132,5 +132,14 @@
  "gNext": "Volgende",
  "gAgain": "Opnieuw spelen",
  "gPts": "{p} punten",
- "gDesc": "Raad het land, de regio en het jaar van 5 Europese kentekens op de kaart."
+ "gDesc": "Raad het land, de regio en het jaar van 5 Europese kentekens op de kaart.",
+ "older": "Welk kenteken is ouder?",
+ "oAsk": "Het tweede kenteken is…",
+ "oOld": "Ouder",
+ "oNew": "Nieuwer",
+ "oRun": "Reeks: {p}",
+ "oBest": "Record: {p}",
+ "oDesc": "Bekijk twee Europese kentekens en zeg of het tweede ouder of nieuwer is. Hoeveel raad je er op rij?",
+ "oEasy": "Beginner",
+ "oPro": "Pro"
 }

@@ -132,5 +132,14 @@
  "gNext": "Tālāk",
  "gAgain": "Spēlēt vēlreiz",
  "gPts": "Punkti: {p}",
- "gDesc": "Uzmini 5 Eiropas numura zīmju valsti, reģionu un gadu kartē."
+ "gDesc": "Uzmini 5 Eiropas numura zīmju valsti, reģionu un gadu kartē.",
+ "older": "Kura numura zīme ir vecāka?",
+ "oAsk": "Otrā numura zīme ir…",
+ "oOld": "Vecāka",
+ "oNew": "Jaunāka",
+ "oRun": "Pēc kārtas: {p}",
+ "oBest": "Rekords: {p}",
+ "oDesc": "Apskati divas Eiropas numura zīmes un pasaki, vai otrā ir vecāka vai jaunāka. Cik uzminēsi pēc kārtas?",
+ "oEasy": "Iesācējs",
+ "oPro": "Pro"
 }
