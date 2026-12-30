@@ -123,5 +123,14 @@
  "land": "Država tablice",
  "auto": "Prepoznaj državo",
  "close": "Zapri",
- "find": "Išči"
+ "find": "Išči",
+ "game": "Od kod je ta tablica?",
+ "play": "Igraj",
+ "gTap": "Dotakni se države na zemljevidu.",
+ "gOk": "Potrdi",
+ "gYear": "Leto",
+ "gNext": "Naprej",
+ "gAgain": "Igraj znova",
+ "gPts": "Točke: {p}",
+ "gDesc": "Ugani državo, regijo in leto 5 evropskih tablic na zemljevidu."
 }

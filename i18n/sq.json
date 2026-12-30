@@ -123,5 +123,14 @@
  "land": "Vendi i targës",
  "auto": "Gjej vendin",
  "close": "Mbyll",
- "find": "Kërko"
+ "find": "Kërko",
+ "game": "Nga vjen kjo targë?",
+ "play": "Luaj",
+ "gTap": "Prek vendin në hartë.",
+ "gOk": "Konfirmo",
+ "gYear": "Viti",
+ "gNext": "Tjetra",
+ "gAgain": "Luaj përsëri",
+ "gPts": "{p} pikë",
+ "gDesc": "Gjej vendin, rajonin dhe vitin e 5 targave evropiane në hartë."
 }

@@ -123,5 +123,14 @@
  "land": "Numerio šalis",
  "auto": "Nustatyti šalį",
  "close": "Uždaryti",
- "find": "Ieškoti"
+ "find": "Ieškoti",
+ "game": "Iš kur yra šis numeris?",
+ "play": "Žaisti",
+ "gTap": "Palieskite šalį žemėlapyje.",
+ "gOk": "Patvirtinti",
+ "gYear": "Metai",
+ "gNext": "Toliau",
+ "gAgain": "Žaisti dar kartą",
+ "gPts": "Taškai: {p}",
+ "gDesc": "Atspėkite 5 europietiškų numerių šalį, regioną ir metus žemėlapyje."
 }

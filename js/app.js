@@ -1,5 +1,6 @@
 import { load, homeOf, COUNTRIES, DATED, PLACED } from './countries/index.js';
 import { guess, written } from './countries/guess.js';
+import { drawPlate, star } from './plate.js';
 import { initLang, t, value, lang, store, countryName } from './i18n.js';
 import { dateText, typeText, headline } from './text.js';
 import { initScene } from './scene.js';
@@ -42,13 +43,13 @@ const ready = initLang($('lang')).then(() => {
 });
 ready.catch(() => { status.textContent = t('sLoad'); });
 
-for (let i = 0; i < 12; i++) {                    // EU band stars
-  const a = (i * Math.PI) / 6; const t = document.createElementNS(SVG, 'circle');
-  t.setAttribute('cx', 20 + 15 * Math.sin(a)); t.setAttribute('cy', 20 - 15 * Math.cos(a)); t.setAttribute('r', 2.4); $('stars').append(t);
-}
+for (let i = 0; i < 12; i++) $('stars').append(star(i));
 
 // --- plate look ---
+// Small label on the plate when it is a special one: "Trailer", "Police · Guardia Civil"
+const tagText = (r) => { const type = t(r.type).split(':')[0]; return r.name?.startsWith(type) ? r.name : [type, r.name].filter(Boolean).join(' · '); };
 function paint(p = country?.blank || { bg: 'white', fg: 'black', eu: true }) {
+  $('tag').hidden = true;
   plate.className = `plate bg-${p.bg} fg-${p.fg}${p.eu ? ' has-eu' : ''}${input.value.length > 8 ? ' long' : ''}`;
 }
 paint();
@@ -126,17 +127,17 @@ function put(results, others = []) {
   paint(r.plate); render(results);
   stick(r.date || (!r.invalid && r.region));
   if (r.invalid) plate.classList.add('no');
+  else if (!['tOrd', 'tProv'].includes(r.type)) { $('tag').textContent = tagText(r); $('tag').hidden = false; }
   const answer = r.date ? dateText(r.date) : headline(r);
-  show(r.invalid ? t(r.invalid) : auto ? `${countryName(country.cc)}: ${answer}` : `${typeText(r)}: ${answer}`);
+  const province = r.facts.find(([k]) => k === 'fProv');
+  const where = r.region ? r.date && r.region.name : province && !/:/.test(province[1]) && value(province[1]);   // España - Madrid: 1984
+  show(r.invalid ? t(r.invalid) : auto ? `${countryName(country.cc)}${where ? ` - ${where}` : ''}: ${answer}` : `${typeText(r)}: ${answer}`);
   history.replaceState(null, '', `#${country.cc === 'es' ? '' : country.cc + SEP}${encodeURIComponent(input.value.replace(/ /g, '-'))}`);
 }
 // A button with the plate drawn the way that country writes it.
 function option(f) {
-  const c = modules[f.cc]; const r = f.results[0]; const b = el('button', 'pick-one'); b.type = 'button';
-  const text = written(r); const p = el('span', `plate tiny bg-${r.plate.bg} fg-${r.plate.fg}${r.plate.eu ? ' has-eu' : ''}${text.length > 9 ? ' long' : ''}`);
-  const band = el('span', 'eu'); const stars = $('stars').closest('svg').cloneNode(true); stars.querySelector('g').removeAttribute('id'); stars.querySelector('g').style.display = c.stars ? '' : 'none';
-  band.append(stars, el('b', '', c.band)); band.setAttribute('aria-hidden', 'true'); p.append(band, el('span', 'num', text));
-  b.append(p, el('span', 'pick-name', countryName(f.cc))); return b;
+  const b = el('button', 'pick-one'); b.type = 'button';
+  b.append(drawPlate(modules[f.cc], f.results[0]), el('span', 'pick-name', countryName(f.cc))); return b;
 }
 // Several countries fit: let the visitor pick, each plate drawn the way that country writes it.
 function ask(found) {

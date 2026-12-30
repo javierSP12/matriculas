@@ -123,5 +123,14 @@
  "land": "Paese della targa",
  "auto": "Rileva il paese",
  "close": "Chiudi",
- "find": "Cerca"
+ "find": "Cerca",
+ "game": "Da dove viene questa targa?",
+ "play": "Gioca",
+ "gTap": "Tocca il paese sulla mappa.",
+ "gOk": "Conferma",
+ "gYear": "Anno",
+ "gNext": "Avanti",
+ "gAgain": "Gioca ancora",
+ "gPts": "{p} punti",
+ "gDesc": "Indovina paese, zona e anno di 5 targhe europee sulla mappa."
 }

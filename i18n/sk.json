@@ -123,5 +123,14 @@
  "land": "Krajina značky",
  "auto": "Rozpoznať krajinu",
  "close": "Zavrieť",
- "find": "Hľadať"
+ "find": "Hľadať",
+ "game": "Odkiaľ je táto značka?",
+ "play": "Hrať",
+ "gTap": "Ťuknite na krajinu na mape.",
+ "gOk": "Potvrdiť",
+ "gYear": "Rok",
+ "gNext": "Ďalej",
+ "gAgain": "Hrať znova",
+ "gPts": "Body: {p}",
+ "gDesc": "Uhádnite krajinu, región a rok 5 európskych značiek na mape."
 }

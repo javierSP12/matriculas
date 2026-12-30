@@ -123,5 +123,14 @@
  "land": "Země značky",
  "auto": "Rozpoznat zemi",
  "close": "Zavřít",
- "find": "Hledat"
+ "find": "Hledat",
+ "game": "Odkud je tato značka?",
+ "play": "Hrát",
+ "gTap": "Klepněte na zemi na mapě.",
+ "gOk": "Potvrdit",
+ "gYear": "Rok",
+ "gNext": "Další",
+ "gAgain": "Hrát znovu",
+ "gPts": "Body: {p}",
+ "gDesc": "Uhodněte zemi, region a rok 5 evropských značek na mapě."
 }

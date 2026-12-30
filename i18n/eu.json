@@ -123,5 +123,14 @@
  "land": "Plakaren herrialdea",
  "auto": "Detektatu herrialdea",
  "close": "Itxi",
- "find": "Bilatu"
+ "find": "Bilatu",
+ "game": "Nongoa da plaka hau?",
+ "play": "Jokatu",
+ "gTap": "Ukitu herrialdea mapan.",
+ "gOk": "Berretsi",
+ "gYear": "Urtea",
+ "gNext": "Hurrengoa",
+ "gAgain": "Jokatu berriro",
+ "gPts": "{p} puntu",
+ "gDesc": "Asmatu Europako 5 matrikularen herrialdea, eskualdea eta urtea mapan."
 }

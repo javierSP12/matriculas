@@ -123,5 +123,14 @@
  "land": "País d'a placa",
  "auto": "Detectar país",
  "close": "Zarrar",
- "find": "Buscar"
+ "find": "Buscar",
+ "game": "D'án ye esta placa?",
+ "play": "Chugar",
+ "gTap": "Toca o país en o mapa.",
+ "gOk": "Confirmar",
+ "gYear": "Anyo",
+ "gNext": "Siguient",
+ "gAgain": "Chugar atra vegada",
+ "gPts": "{p} puntos",
+ "gDesc": "Adivina o país, a rechión y l'anyo de 5 matriculas europeas en o mapa."
 }

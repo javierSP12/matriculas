@@ -123,5 +123,14 @@
  "land": "Pladens land",
  "auto": "Find landet",
  "close": "Luk",
- "find": "Søg"
+ "find": "Søg",
+ "game": "Hvor er denne nummerplade fra?",
+ "play": "Spil",
+ "gTap": "Tryk på landet på kortet.",
+ "gOk": "Bekræft",
+ "gYear": "År",
+ "gNext": "Næste",
+ "gAgain": "Spil igen",
+ "gPts": "{p} point",
+ "gDesc": "Gæt land, region og år for 5 europæiske nummerplader på kortet."
 }

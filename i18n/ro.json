@@ -123,5 +123,14 @@
  "land": "Țara numărului",
  "auto": "Detectează țara",
  "close": "Închide",
- "find": "Caută"
+ "find": "Caută",
+ "game": "De unde este acest număr?",
+ "play": "Joacă",
+ "gTap": "Atinge țara pe hartă.",
+ "gOk": "Confirmă",
+ "gYear": "An",
+ "gNext": "Înainte",
+ "gAgain": "Joacă din nou",
+ "gPts": "Puncte: {p}",
+ "gDesc": "Ghicește țara, regiunea și anul pentru 5 numere europene pe hartă."
 }

@@ -123,5 +123,14 @@
  "land": "Land plötunnar",
  "auto": "Greina land",
  "close": "Loka",
- "find": "Leita"
+ "find": "Leita",
+ "game": "Hvaðan er þessi plata?",
+ "play": "Spila",
+ "gTap": "Ýttu á landið á kortinu.",
+ "gOk": "Staðfesta",
+ "gYear": "Ár",
+ "gNext": "Næsta",
+ "gAgain": "Spila aftur",
+ "gPts": "{p} stig",
+ "gDesc": "Giskaðu á land, svæði og ár 5 evrópskra bílnúmera á kortinu."
 }

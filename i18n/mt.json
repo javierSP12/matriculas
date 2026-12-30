@@ -123,5 +123,14 @@
  "land": "Pajjiż tal-pjanċa",
  "auto": "Sib il-pajjiż",
  "close": "Agħlaq",
- "find": "Fittex"
+ "find": "Fittex",
+ "game": "Minn fejn hi din il-pjanċa?",
+ "play": "Ilgħab",
+ "gTap": "Agħfas il-pajjiż fuq il-mappa.",
+ "gOk": "Ikkonferma",
+ "gYear": "Sena",
+ "gNext": "Li jmiss",
+ "gAgain": "Erġa' lgħab",
+ "gPts": "{p} punti",
+ "gDesc": "Aqta' l-pajjiż, ir-reġjun u s-sena ta' 5 pjanċi Ewropej fuq il-mappa."
 }

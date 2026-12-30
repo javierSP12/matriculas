@@ -123,5 +123,14 @@
  "land": "Numbrimärgi riik",
  "auto": "Tuvasta riik",
  "close": "Sulge",
- "find": "Otsi"
+ "find": "Otsi",
+ "game": "Kust on see numbrimärk?",
+ "play": "Mängi",
+ "gTap": "Puuduta kaardil riiki.",
+ "gOk": "Kinnita",
+ "gYear": "Aasta",
+ "gNext": "Edasi",
+ "gAgain": "Mängi uuesti",
+ "gPts": "{p} punkti",
+ "gDesc": "Arva ära 5 Euroopa numbrimärgi riik, piirkond ja aasta kaardil."
 }

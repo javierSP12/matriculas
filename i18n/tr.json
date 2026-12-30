@@ -123,5 +123,14 @@
  "land": "Plakanın ülkesi",
  "auto": "Ülkeyi algıla",
  "close": "Kapat",
- "find": "Ara"
+ "find": "Ara",
+ "game": "Bu plaka nereden?",
+ "play": "Oyna",
+ "gTap": "Haritada ülkeye dokunun.",
+ "gOk": "Onayla",
+ "gYear": "Yıl",
+ "gNext": "Sonraki",
+ "gAgain": "Tekrar oyna",
+ "gPts": "{p} puan",
+ "gDesc": "5 Avrupa plakasının ülkesini, bölgesini ve yılını haritada tahmin edin."
 }

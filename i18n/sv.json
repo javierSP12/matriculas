@@ -123,5 +123,14 @@
  "land": "Skyltens land",
  "auto": "Identifiera land",
  "close": "Stäng",
- "find": "Sök"
+ "find": "Sök",
+ "game": "Varifrån är den här skylten?",
+ "play": "Spela",
+ "gTap": "Tryck på landet på kartan.",
+ "gOk": "Bekräfta",
+ "gYear": "År",
+ "gNext": "Nästa",
+ "gAgain": "Spela igen",
+ "gPts": "{p} poäng",
+ "gDesc": "Gissa land, region och år för 5 europeiska skyltar på kartan."
 }

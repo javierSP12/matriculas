@@ -123,5 +123,14 @@
  "land": "A rendszám országa",
  "auto": "Ország felismerése",
  "close": "Bezárás",
- "find": "Keresés"
+ "find": "Keresés",
+ "game": "Honnan való ez a rendszám?",
+ "play": "Játék",
+ "gTap": "Koppints az országra a térképen.",
+ "gOk": "Megerősítés",
+ "gYear": "Év",
+ "gNext": "Tovább",
+ "gAgain": "Új játék",
+ "gPts": "{p} pont",
+ "gDesc": "Találd ki 5 európai rendszám országát, régióját és évét a térképen."
 }

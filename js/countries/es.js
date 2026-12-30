@@ -287,5 +287,6 @@ export function createSpain({ national, provincial }, now = () => new Date()) {
     return r.some((x) => !x.invalid) ? 2 : 1;
   }
 
-  return { analyze, plausibility, updated: national.updated };
+  const regions = Object.fromEntries(Object.entries(provincial.provinces).map(([k, p]) => [k, p.name]));
+  return { analyze, plausibility, regions, updated: national.updated };
 }

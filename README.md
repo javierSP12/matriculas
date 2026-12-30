@@ -22,6 +22,14 @@ Once it is live, add the site to Google Search Console and submit `sitemap.xml`.
 - `/es/espana/…`: tables by province and by year, plate types and the latest plate, from `site/countries/es.mjs`.
 - `sitemap.xml`, `robots.txt`, canonical links and share previews (`img/og.jpg`).
 
+## Map game
+
+`/<language>/play.html` (`site/templates/play.html`, `js/play.js`, `css/play.css`): five plates, tap the country, then its region and year. `js/rounds.js` invents the plates from `SHAPES`, checks them with the same country modules as the detector, and drops any that looks identical in another country. 5000 points a round: 3000 for the country (less with distance), 2000 for region and year.
+
+The region is picked on a map for the countries in `data/regions/` (Natural Earth 1:10m provinces, same projection; `n` holds the region names used by the country module) and from four options elsewhere.
+
+`data/map.json` comes from Natural Earth 1:50m (public domain), equal-area projection. Crimea is drawn as part of Ukraine, matching the plate codes.
+
 ## Promo video
 
 `python3 promo/video.py es your-address.com` records a 26-second vertical video from the real site (needs Python Playwright, Chrome and ffmpeg). `en` makes the English one.

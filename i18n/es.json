@@ -123,5 +123,14 @@
  "land": "País de la placa",
  "auto": "Detectar país",
  "close": "Cerrar",
- "find": "Buscar"
+ "find": "Buscar",
+ "game": "¿De dónde es esta placa?",
+ "play": "Jugar",
+ "gTap": "Toca el país en el mapa.",
+ "gOk": "Confirmar",
+ "gYear": "Año",
+ "gNext": "Siguiente",
+ "gAgain": "Jugar otra vez",
+ "gPts": "{p} puntos",
+ "gDesc": "Adivina el país, la región y el año de 5 matrículas europeas en el mapa."
 }

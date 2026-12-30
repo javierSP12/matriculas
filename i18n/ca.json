@@ -123,5 +123,14 @@
  "land": "País de la placa",
  "auto": "Detecta el país",
  "close": "Tanca",
- "find": "Cerca"
+ "find": "Cerca",
+ "game": "D'on és aquesta placa?",
+ "play": "Juga",
+ "gTap": "Toca el país al mapa.",
+ "gOk": "Confirma",
+ "gYear": "Any",
+ "gNext": "Següent",
+ "gAgain": "Torna a jugar",
+ "gPts": "{p} punts",
+ "gDesc": "Endevina el país, la regió i l'any de 5 matrícules europees al mapa."
 }

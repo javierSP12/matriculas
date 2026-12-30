@@ -123,5 +123,14 @@
  "land": "Numura zīmes valsts",
  "auto": "Noteikt valsti",
  "close": "Aizvērt",
- "find": "Meklēt"
+ "find": "Meklēt",
+ "game": "No kurienes ir šī numura zīme?",
+ "play": "Spēlēt",
+ "gTap": "Pieskaries valstij kartē.",
+ "gOk": "Apstiprināt",
+ "gYear": "Gads",
+ "gNext": "Tālāk",
+ "gAgain": "Spēlēt vēlreiz",
+ "gPts": "Punkti: {p}",
+ "gDesc": "Uzmini 5 Eiropas numura zīmju valsti, reģionu un gadu kartē."
 }

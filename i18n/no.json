@@ -123,5 +123,14 @@
  "land": "Skiltets land",
  "auto": "Finn landet",
  "close": "Lukk",
- "find": "Søk"
+ "find": "Søk",
+ "game": "Hvor er dette skiltet fra?",
+ "play": "Spill",
+ "gTap": "Trykk på landet på kartet.",
+ "gOk": "Bekreft",
+ "gYear": "År",
+ "gNext": "Neste",
+ "gAgain": "Spill igjen",
+ "gPts": "{p} poeng",
+ "gDesc": "Gjett land, region og år for 5 europeiske bilskilt på kartet."
 }

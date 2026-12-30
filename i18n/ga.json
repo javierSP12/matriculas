@@ -123,5 +123,14 @@
  "land": "Tír an phláta",
  "auto": "Aimsigh an tír",
  "close": "Dún",
- "find": "Cuardaigh"
+ "find": "Cuardaigh",
+ "game": "Cad as an pláta seo?",
+ "play": "Imir",
+ "gTap": "Tapáil an tír ar an léarscáil.",
+ "gOk": "Deimhnigh",
+ "gYear": "Bliain",
+ "gNext": "Ar aghaidh",
+ "gAgain": "Imir arís",
+ "gPts": "{p} pointe",
+ "gDesc": "Tomhais tír, réigiún agus bliain 5 uimhirphláta Eorpacha ar an léarscáil."
 }

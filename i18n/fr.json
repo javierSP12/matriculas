@@ -123,5 +123,14 @@
  "land": "Pays de la plaque",
  "auto": "Détecter le pays",
  "close": "Fermer",
- "find": "Chercher"
+ "find": "Chercher",
+ "game": "D'où vient cette plaque ?",
+ "play": "Jouer",
+ "gTap": "Touchez le pays sur la carte.",
+ "gOk": "Valider",
+ "gYear": "Année",
+ "gNext": "Suivant",
+ "gAgain": "Rejouer",
+ "gPts": "{p} points",
+ "gDesc": "Devinez le pays, la région et l'année de 5 plaques européennes sur la carte."
 }

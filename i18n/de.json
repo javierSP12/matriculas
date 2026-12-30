@@ -123,5 +123,14 @@
  "land": "Land des Kennzeichens",
  "auto": "Land erkennen",
  "close": "Schließen",
- "find": "Suchen"
+ "find": "Suchen",
+ "game": "Woher kommt dieses Kennzeichen?",
+ "play": "Spielen",
+ "gTap": "Tippe das Land auf der Karte an.",
+ "gOk": "Bestätigen",
+ "gYear": "Jahr",
+ "gNext": "Weiter",
+ "gAgain": "Nochmal spielen",
+ "gPts": "{p} Punkte",
+ "gDesc": "Errate Land, Region und Jahr von 5 europäischen Kennzeichen auf der Karte."
 }

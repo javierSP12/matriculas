@@ -123,5 +123,14 @@
  "land": "Land vun der Plack",
  "auto": "Land erkennen",
  "close": "Zoumaachen",
- "find": "Sichen"
+ "find": "Sichen",
+ "game": "Vu wou ass dës Plack?",
+ "play": "Spillen",
+ "gTap": "Tipp d'Land op der Kaart un.",
+ "gOk": "Confirméieren",
+ "gYear": "Joer",
+ "gNext": "Weider",
+ "gAgain": "Nach eng Kéier spillen",
+ "gPts": "{p} Punkten",
+ "gDesc": "Rot d'Land, d'Regioun an d'Joer vu 5 europäesche Placken op der Kaart."
 }

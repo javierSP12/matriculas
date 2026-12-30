@@ -116,5 +116,5 @@ export function createCountry(cc, d, now = () => new Date()) {
     return [];
   }
   const plausibility = (text) => { const r = analyze(text); return !r.length ? 0 : r[0].invalid ? 1 : 2; };
-  return { cc, dated: d.formats.some((f) => f.reg === undefined) || ['gb', 'ie'].includes(cc), analyze, plausibility, band: d.band || '', stars: !d.nostars, blank: look([]), sample: d.samples[0], label: d.band || cc.toUpperCase() };
+  return { cc, regions, dated: d.formats.some((f) => f.reg === undefined) || ['gb', 'ie'].includes(cc), analyze, plausibility, band: d.band || '', stars: !d.nostars, blank: look([]), sample: d.samples[0], label: d.band || cc.toUpperCase() };
 }

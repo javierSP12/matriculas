@@ -123,5 +123,14 @@
  "land": "País dera placa",
  "auto": "Detectar eth país",
  "close": "Barrar",
- "find": "Cercar"
+ "find": "Cercar",
+ "game": "D'a on ei aguesta placa?",
+ "play": "Jogar",
+ "gTap": "Toca eth país ena mapa.",
+ "gOk": "Confirmar",
+ "gYear": "An",
+ "gNext": "Següent",
+ "gAgain": "Tornar a jogar",
+ "gPts": "{p} punts",
+ "gDesc": "Endonviena eth país, era region e er an de 5 matricules europèes ena mapa."
 }

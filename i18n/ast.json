@@ -123,5 +123,14 @@
  "land": "País de la placa",
  "auto": "Detectar país",
  "close": "Zarrar",
- "find": "Buscar"
+ "find": "Buscar",
+ "game": "¿D'ónde ye esta placa?",
+ "play": "Xugar",
+ "gTap": "Toca'l país nel mapa.",
+ "gOk": "Confirmar",
+ "gYear": "Añu",
+ "gNext": "Siguiente",
+ "gAgain": "Xugar otra vegada",
+ "gPts": "{p} puntos",
+ "gDesc": "Adivina'l país, la rexón y l'añu de 5 matrícules europees nel mapa."
 }

@@ -123,5 +123,14 @@
  "land": "Kilven maa",
  "auto": "Tunnista maa",
  "close": "Sulje",
- "find": "Hae"
+ "find": "Hae",
+ "game": "Mistä tämä kilpi on?",
+ "play": "Pelaa",
+ "gTap": "Napauta maata kartalla.",
+ "gOk": "Vahvista",
+ "gYear": "Vuosi",
+ "gNext": "Seuraava",
+ "gAgain": "Pelaa uudelleen",
+ "gPts": "{p} pistettä",
+ "gDesc": "Arvaa 5 eurooppalaisen kilven maa, alue ja vuosi kartalla."
 }

@@ -123,5 +123,14 @@
  "land": "Kraj tablicy",
  "auto": "Wykryj kraj",
  "close": "Zamknij",
- "find": "Szukaj"
+ "find": "Szukaj",
+ "game": "Skąd jest ta tablica?",
+ "play": "Graj",
+ "gTap": "Dotknij kraju na mapie.",
+ "gOk": "Potwierdź",
+ "gYear": "Rok",
+ "gNext": "Dalej",
+ "gAgain": "Zagraj ponownie",
+ "gPts": "Punkty: {p}",
+ "gDesc": "Odgadnij kraj, region i rok 5 europejskich tablic na mapie."
 }

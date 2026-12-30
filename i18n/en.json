@@ -123,5 +123,14 @@
  "land": "Country of the plate",
  "auto": "Detect country",
  "close": "Close",
- "find": "Look up"
+ "find": "Look up",
+ "game": "Where is this plate from?",
+ "play": "Play",
+ "gTap": "Tap the country on the map.",
+ "gOk": "Confirm",
+ "gYear": "Year",
+ "gNext": "Next",
+ "gAgain": "Play again",
+ "gPts": "{p} points",
+ "gDesc": "Guess the country, region and year of 5 European number plates on the map."
 }

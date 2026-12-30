@@ -123,5 +123,14 @@
  "land": "Zemlja tablice",
  "auto": "Prepoznaj zemlju",
  "close": "Zatvori",
- "find": "Traži"
+ "find": "Traži",
+ "game": "Odakle je ova tablica?",
+ "play": "Igraj",
+ "gTap": "Dodirni zemlju na karti.",
+ "gOk": "Potvrdi",
+ "gYear": "Godina",
+ "gNext": "Dalje",
+ "gAgain": "Igraj ponovno",
+ "gPts": "Bodovi: {p}",
+ "gDesc": "Pogodi zemlju, regiju i godinu 5 europskih tablica na karti."
 }

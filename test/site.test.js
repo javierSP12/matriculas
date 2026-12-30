@@ -15,7 +15,7 @@ test('built site: links work, titles are unique, addresses are absolute', async 
     for (const f of files) {
       const html = fs.readFileSync(path.join(out, f), 'utf8');
       assert.doesNotMatch(html, /\{\{|undefined|NaN|<!-- (head|footer|samples|updated)/, f);
-      if (f !== 'info.html') assert.ok(html.includes(`<link rel="canonical" href="https://example.org/x/${f.replace(/index\.html$/, '')}">`), f);
+      if (!['info.html', 'play.html'].includes(f)) assert.ok(html.includes(`<link rel="canonical" href="https://example.org/x/${f.replace(/index\.html$/, '')}">`), f);
       for (const [, h] of html.matchAll(/(?:href|src|action)="([^"]*)"/g)) {
         if (/^(https?:|#)/.test(h)) continue;
         let p = path.join(out, path.dirname(f), h.split('#')[0]); if (h.split('#')[0].endsWith('/') || h.startsWith('./#') || h === './') p = path.join(p, 'index.html');

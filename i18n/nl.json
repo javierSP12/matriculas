@@ -123,5 +123,14 @@
  "land": "Land van het kenteken",
  "auto": "Land herkennen",
  "close": "Sluiten",
- "find": "Zoeken"
+ "find": "Zoeken",
+ "game": "Waar komt dit kenteken vandaan?",
+ "play": "Spelen",
+ "gTap": "Tik op het land op de kaart.",
+ "gOk": "Bevestigen",
+ "gYear": "Jaar",
+ "gNext": "Volgende",
+ "gAgain": "Opnieuw spelen",
+ "gPts": "{p} punten",
+ "gDesc": "Raad het land, de regio en het jaar van 5 Europese kentekens op de kaart."
 }
