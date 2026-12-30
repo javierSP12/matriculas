@@ -295,5 +295,19 @@ async function fromHash() {
   if (h && auto) first = cc; else if (h && cc !== country.cc) await setCountry(cc);
   if (h && h.replace(/\W/g, '') !== input.value.replace(/\W/g, '')) { input.value = h.slice(0, 14); look(); }
 }
+// Phones scroll the page to make room for the keyboard: go back to the top once it closes, unless the visitor tapped something further down.
+if (matchMedia('(pointer: coarse)').matches) {
+  const vv = window.visualViewport; const size = () => vv.height * vv.scale;
+  let tall = vv ? size() : 0; let wide = innerWidth; let up = false; let stay = false; let later;
+  const home = () => { if (!stay && scrollY + (vv?.offsetTop ?? 0) > 0) scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
+  input.addEventListener('focus', () => { clearTimeout(later); stay = false; });
+  input.addEventListener('blur', () => { later = setTimeout(home, 400); });
+  document.addEventListener('click', (e) => { if (e.target.closest('#more, #result, #reading')) stay = true; }, true);
+  vv?.addEventListener('resize', () => {            // Android can close the keyboard and keep the focus
+    if (innerWidth !== wide) { wide = innerWidth; tall = 0; up = false; }
+    const h = size(); tall = Math.max(tall, h);
+    if (h < tall - 120) { if (document.activeElement === input && !up) { up = true; stay = false; } } else if (up) { up = false; home(); }
+  });
+}
 $('more').addEventListener('click', (e) => { e.preventDefault(); $('result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 ready.then(fromHash, () => {}); addEventListener('hashchange', fromHash);
