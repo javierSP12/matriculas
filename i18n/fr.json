@@ -113,5 +113,7 @@
  "day": "Jour",
  "night": "Nuit",
  "rain": "Pluie",
- "snow": "Neige"
+ "snow": "Neige",
+ "desc": "Saisissez une plaque espagnole ou prenez une photo : année, province et type de plaque, de 1900 à aujourd'hui. Gratuit, et votre photo reste sur votre appareil.",
+ "share": "Partager"
 }

@@ -113,5 +113,7 @@
  "day": "Päivä",
  "night": "Yö",
  "rain": "Sade",
- "snow": "Lumi"
+ "snow": "Lumi",
+ "desc": "Kirjoita espanjalainen rekisteritunnus tai ota kuva: näet vuoden, maakunnan ja kilpityypin vuodesta 1900 tähän päivään. Ilmainen, ja kuva pysyy laitteellasi.",
+ "share": "Jaa"
 }

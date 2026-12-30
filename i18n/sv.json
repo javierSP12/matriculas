@@ -113,5 +113,7 @@
  "day": "Dag",
  "night": "Natt",
  "rain": "Regn",
- "snow": "Snö"
+ "snow": "Snö",
+ "desc": "Skriv en spansk registreringsskylt eller ta ett foto och se år, provins och skylttyp, från 1900 till i dag. Gratis, och fotot stannar på din enhet.",
+ "share": "Dela"
 }

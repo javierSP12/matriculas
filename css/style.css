@@ -187,3 +187,21 @@ button, .photo { font: 600 1.0625rem/1 Barlow, sans-serif; border-radius: 6px; b
 /* Phones: no wheels or axle, a plain dark underbody instead */
 @media (max-width: 640px) and (max-aspect-ratio: 3/4) { .tyreL, .tyreR, .axle { display: none; } .skirt { display: inline; } }
 @media (max-width: 400px) { .actions button, .photo { padding-inline: .55rem; font-size: .95rem; } }
+
+/* --- share button --- */
+#share { display: inline-flex; border: 0; border-radius: 6px; padding: .5rem .7rem; background: #ffd617; color: #1c2321; cursor: pointer; } #share[hidden], #more[hidden] { display: none; }
+#share svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+#share .i-ok, #share.done .i-share { display: none; } #share.done .i-ok { display: inline; }
+
+/* --- footer and reference pages --- */
+.site { background: #1c2321; color: #e8ece9; padding: 2.2rem max(1rem, calc(50vw - 28rem)) 3rem; line-height: 1.5; }
+.site p { max-width: 62ch; margin: 0 0 1rem; } .site a { color: #fff; } .site nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin-top: 1rem; } .site nav a { padding: .25rem 0; }
+.crumbs { font-size: 1rem; margin: 0 0 1rem; } .page h1 { font-size: clamp(1.7rem, 1.2rem + 2vw, 2.5rem); margin-bottom: .8rem; }
+.page main { width: min(100% - 2rem, 46rem); margin: 1.2rem auto 3.5rem; } .page main > p, .page main li { max-width: 65ch; line-height: 1.55; } .page h2 { margin: 2.2rem 0 .7rem; font: 600 1.4rem/1.2 Barlow, system-ui, sans-serif; }
+.page table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; } .page th, .page td { text-align: left; padding: .5rem .8rem .5rem 0; border-bottom: 1px solid #d5dad6; } .page th { font-weight: 600; } .page td.n, .page th.n { text-align: right; padding-right: 0; }
+.page td b { font: 600 1.2rem/1 Plate, sans-serif; letter-spacing: .02em; white-space: nowrap; }
+.links { display: grid; grid-template-columns: repeat(auto-fill, minmax(10.5rem, 1fr)); gap: .15rem 1rem; padding: 0; list-style: none; } .links.years { grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr)); } .links a { display: block; padding: .4rem 0; }
+.lookup { display: flex; flex-wrap: wrap; gap: .6rem; margin: 1.4rem 0; } .lookup input { flex: 1 1 12rem; min-width: 0; max-width: 18rem; font: 600 1.8rem/1 Plate, sans-serif; text-align: center; text-transform: uppercase; padding: .5rem; border: 3px solid #14181a; border-radius: 6px; background: #fff; color: #14181a; }
+.lookup button { border: 0; border-radius: 6px; background: #ffd617; color: #1c2321; font: 600 1.1rem/1 Barlow, system-ui, sans-serif; padding: .8rem 1.2rem; cursor: pointer; }
+.page .mini { display: inline-flex; align-items: center; justify-content: center; min-width: 9rem; margin: .2rem .5rem .2rem 0; vertical-align: middle; } .page li:has(.mini) { list-style: none; margin-left: -1.5rem; }
+@media (max-width: 420px) { .page th, .page td { padding-right: .4rem; } .page td b { font-size: 1.1rem; } }

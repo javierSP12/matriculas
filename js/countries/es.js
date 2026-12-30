@@ -7,26 +7,26 @@ const FIRST = 'ABCDEFGHIJKLMNOPSTUVWXYZ';       // provincial suffix, 1st letter
 const SECOND = 'BCDFGHJKLMNPSTUVWXYZ';          // provincial suffix, 2nd letter (no A, E, I, O either)
 const SERIES = `[${CONS}]{3}`;
 
-const ALIASES = { GI: 'GE', IB: 'PM', OU: 'OR', PA: 'NA', ALB: 'AB', CAC: 'CC', CAS: 'CS', SEG: 'SG', TER: 'TE' };
+export const ALIASES = { GI: 'GE', IB: 'PM', OU: 'OR', PA: 'NA', ALB: 'AB', CAC: 'CC', CAS: 'CS', SEG: 'SG', TER: 'TE' };
 const ALIAS_NEWER = { GE: 'GI', PM: 'IB', OR: 'OU' };          // GE became GI, etc.
 const ALIAS_LAST_YEAR = { PA: 1918, ALB: 1926, CAC: 1926, CAS: 1926, SEG: 1926, TER: 1926 };
 
 const DIPLO = { CD: ['tCD', 'red'], CC: ['tCC', 'green'], OI: ['tOI', 'blue'], TA: ['tTA', 'yellow'] };
 // Prefixes assigned to each mission (matriculasdelmundo.com): ISO country codes, or =name for organisations.
 // Doubtful ones are left out.
-const DIPLO_CODES = Object.fromEntries(`1 VA|2 DE|3 SA|4 DZ|5 AR|6 AU|7 AT|8 BE|9 BO|10 BR|11 BG|12 CM|13 CA|14 CO|15 KR|16 CI|17 CR|18 CU|19 CZ|20 CL|21 CN|22 DK|23 EC|24 EG|25 SV|26 AE|27 US|28 PH|29 FI|30 FR|31 GA|32 GB|33 GR|34 GT|35 GQ|36 HT|37 HN|38 HU|39 IN|40 ID|41 IQ|42 IR|43 IE|44 IT|45 JP|46 JO|47 KW|48 LB|49 LY|50 MA|51 MR|52 MX|53 NI|54 NG|55 NO|56 =SMOM (Malta)|57 NL|58 PK|59 PA|60 PY|61 PE|62 PL|63 PT|64 KZ|65 DO|66 RO|67 SY|68 ZA|69 SE|70 CH|71 TH|72 TN|73 TR|74 RU|75 UY|76 VE|77 RS|78 CD|80 SK|81 QA|82 HR|83 IL|84 MY|85 AO|86 LU|88 BD|93 GM|94 CY|96 GN|101 MT|102 MC|103 NP|104 NZ|105 SM|107 SN|116 OM|118 YE|122 VN|124 CV|128 AL|131 LT|132 LV|133 SI|134 ML|135 GE|139 BY|140 AD|142 BA|143 GH|144 UA|145 MK|148 EE|150 =Consejo Oleícola Internacional (COI)|151 =Organización de Estados Iberoamericanos (OEI)|152 =World Tourism Organization (UNWTO)|153 EU|155 =League of Arab States|157 =Secretaría General Iberoamericana (SEGIB)|159 =International Labour Organization (ILO)|160 =ICCAT|162 =European Space Agency (ESA)|163 =UNHCR|164 =Organismo Internacional de Juventud (OIJ)|200 PS|300 =EUIPO|303 =EU SatCen|304 =NATO|307 =CAF|309 =UN-Water|310 =ITER|311 =COMJIB|312 =IOM|314 =UNICTF|320 =World Food Programme (WFP)|400 KE|405 SD|406 AF|410 MD|411 MZ|414 UZ|415 AM|416 KP|419 AZ|426 ME`
+export const DIPLO_CODES = Object.fromEntries(`1 VA|2 DE|3 SA|4 DZ|5 AR|6 AU|7 AT|8 BE|9 BO|10 BR|11 BG|12 CM|13 CA|14 CO|15 KR|16 CI|17 CR|18 CU|19 CZ|20 CL|21 CN|22 DK|23 EC|24 EG|25 SV|26 AE|27 US|28 PH|29 FI|30 FR|31 GA|32 GB|33 GR|34 GT|35 GQ|36 HT|37 HN|38 HU|39 IN|40 ID|41 IQ|42 IR|43 IE|44 IT|45 JP|46 JO|47 KW|48 LB|49 LY|50 MA|51 MR|52 MX|53 NI|54 NG|55 NO|56 =SMOM (Malta)|57 NL|58 PK|59 PA|60 PY|61 PE|62 PL|63 PT|64 KZ|65 DO|66 RO|67 SY|68 ZA|69 SE|70 CH|71 TH|72 TN|73 TR|74 RU|75 UY|76 VE|77 RS|78 CD|80 SK|81 QA|82 HR|83 IL|84 MY|85 AO|86 LU|88 BD|93 GM|94 CY|96 GN|101 MT|102 MC|103 NP|104 NZ|105 SM|107 SN|116 OM|118 YE|122 VN|124 CV|128 AL|131 LT|132 LV|133 SI|134 ML|135 GE|139 BY|140 AD|142 BA|143 GH|144 UA|145 MK|148 EE|150 =Consejo Oleícola Internacional (COI)|151 =Organización de Estados Iberoamericanos (OEI)|152 =World Tourism Organization (UNWTO)|153 EU|155 =League of Arab States|157 =Secretaría General Iberoamericana (SEGIB)|159 =International Labour Organization (ILO)|160 =ICCAT|162 =European Space Agency (ESA)|163 =UNHCR|164 =Organismo Internacional de Juventud (OIJ)|200 PS|300 =EUIPO|303 =EU SatCen|304 =NATO|307 =CAF|309 =UN-Water|310 =ITER|311 =COMJIB|312 =IOM|314 =UNICTF|320 =World Food Programme (WFP)|400 KE|405 SD|406 AF|410 MD|411 MZ|414 UZ|415 AM|416 KP|419 AZ|426 ME`
   .split('|').map((s) => [Number(s.slice(0, s.indexOf(' '))), s.slice(s.indexOf(' ') + 1)]));
 
 // Positions in the 'veh' list of the i18n files
 const V = { car: 0, van: 1, moto: 2, offroad: 3, bus: 4, goods: 5, special: 6, sidecar: 7, office: 8, prisoner: 9, transport: 10, detachment: 11, services: 12, photo: 13, reports: 14, representation: 15, general: 16, rental: 17 };
-const PGC = {
+export const PGC = {
   D: V.detachment, U: V.detachment, E: V.services, F: V.photo, I: V.reports, L: V.moto, K: V.moto, J: V.moto, V: V.moto, W: V.moto, Y: V.moto,
   M: V.goods, P: V.bus, R: V.representation, S: V.general, B: V.general, C: V.general, G: V.general, H: V.general,
   T: V.offroad, N: V.offroad, O: V.offroad, Q: V.offroad, X: V.sidecar, Z: V.special,
 };
-const CNP = { 2: V.car, 3: V.van, 4: V.moto, 6: V.office, 7: V.prisoner, 8: V.offroad, 9: V.transport };
-const CME = ['Especial', 'Barcelona', 'Metropolitana Norte', 'Metropolitana Sur', 'Girona', 'Pirineo Occidental', 'Ponent', "Terres de l'Ebre", 'Tarragona', 'Centro'];
-const CGPC = { 1: 'Lanzarote', 2: 'Fuerteventura', 3: 'Gran Canaria', 4: 'Tenerife', 5: 'La Palma', 6: 'La Gomera', 7: 'El Hierro' };
+export const CNP = { 2: V.car, 3: V.van, 4: V.moto, 6: V.office, 7: V.prisoner, 8: V.offroad, 9: V.transport };
+export const CME = ['Especial', 'Barcelona', 'Metropolitana Norte', 'Metropolitana Sur', 'Girona', 'Pirineo Occidental', 'Ponent', "Terres de l'Ebre", 'Tarragona', 'Centro'];
+export const CGPC = { 1: 'Lanzarote', 2: 'Fuerteventura', 3: 'Gran Canaria', 4: 'Tenerife', 5: 'La Palma', 6: 'La Gomera', 7: 'El Hierro' };
 
 // One-letter prefix + 0000 BBB
 const PREFIXED = {
@@ -54,7 +54,7 @@ const pad4 = (n) => String(n).padStart(4, '0');
 function serieIndex(s) { return [...s].reduce((a, c) => a * 20 + CONS.indexOf(c), 0); }
 function serieAt(i) { return CONS[Math.floor(i / 400)] + CONS[Math.floor(i / 20) % 20] + CONS[i % 20]; }
 
-function alphaKey(num, letters) {
+export function alphaKey(num, letters) {
   const a = FIRST.indexOf(letters[0]);
   if (a < 0) return null;
   if (letters.length === 1) return a * 10000 + num;

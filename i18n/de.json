@@ -113,5 +113,7 @@
  "day": "Tag",
  "night": "Nacht",
  "rain": "Regen",
- "snow": "Schnee"
+ "snow": "Schnee",
+ "desc": "Spanisches Kennzeichen eingeben oder fotografieren: Jahr, Provinz und Kennzeichentyp, von 1900 bis heute. Kostenlos, und dein Foto bleibt auf deinem Gerät.",
+ "share": "Teilen"
 }

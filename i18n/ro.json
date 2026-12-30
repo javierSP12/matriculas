@@ -113,5 +113,7 @@
  "day": "Zi",
  "night": "Noapte",
  "rain": "Ploaie",
- "snow": "Ninsoare"
+ "snow": "Ninsoare",
+ "desc": "Scrie un număr spaniol sau fă o fotografie: vezi anul, provincia și tipul de număr, din 1900 până azi. Gratuit, iar fotografia rămâne pe dispozitivul tău.",
+ "share": "Distribuie"
 }

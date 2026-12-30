@@ -113,5 +113,7 @@
  "day": "Día",
  "night": "Noite",
  "rain": "Chuvia",
- "snow": "Neve"
+ "snow": "Neve",
+ "desc": "Escribe unha matrícula española ou fai unha foto: verás o ano, a provincia e o tipo de placa, desde 1900 ata hoxe. De balde e sen enviar a foto.",
+ "share": "Compartir"
 }

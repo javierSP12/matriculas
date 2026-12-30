@@ -113,5 +113,7 @@
  "day": "Diena",
  "night": "Naktis",
  "rain": "Lietus",
- "snow": "Sniegas"
+ "snow": "Sniegas",
+ "desc": "Įrašykite ispanišką numerį arba nufotografuokite: matysite metus, provinciją ir numerio tipą nuo 1900 m. iki šiandien. Nemokama, o nuotrauka lieka jūsų įrenginyje.",
+ "share": "Bendrinti"
 }

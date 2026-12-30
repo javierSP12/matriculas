@@ -113,5 +113,7 @@
  "day": "Gündüz",
  "night": "Gece",
  "rain": "Yağmur",
- "snow": "Kar"
+ "snow": "Kar",
+ "desc": "Bir İspanyol plakası yazın veya fotoğrafını çekin: 1900'den bugüne yılını, ilini ve plaka türünü görün. Ücretsizdir ve fotoğraf cihazınızda kalır.",
+ "share": "Paylaş"
 }

@@ -113,5 +113,7 @@
  "day": "Dan",
  "night": "Noč",
  "rain": "Dež",
- "snow": "Sneg"
+ "snow": "Sneg",
+ "desc": "Vpiši špansko tablico ali jo fotografiraj: videl boš leto, provinco in vrsto tablice, od leta 1900 do danes. Brezplačno, fotografija ostane v tvoji napravi.",
+ "share": "Deli"
 }

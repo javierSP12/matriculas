@@ -113,5 +113,7 @@
  "day": "Giorno",
  "night": "Notte",
  "rain": "Pioggia",
- "snow": "Neve"
+ "snow": "Neve",
+ "desc": "Scrivi una targa spagnola o scatta una foto: vedrai anno, provincia e tipo di targa, dal 1900 a oggi. Gratis, e la foto resta sul tuo dispositivo.",
+ "share": "Condividi"
 }

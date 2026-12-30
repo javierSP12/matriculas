@@ -113,5 +113,7 @@
  "day": "Den",
  "night": "Noc",
  "rain": "Déšť",
- "snow": "Sníh"
+ "snow": "Sníh",
+ "desc": "Napište španělskou značku nebo ji vyfoťte: uvidíte rok, provincii a druh značky, od roku 1900 dodnes. Zdarma a fotka zůstává ve vašem zařízení.",
+ "share": "Sdílet"
 }

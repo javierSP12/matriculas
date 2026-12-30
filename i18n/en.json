@@ -113,5 +113,7 @@
  "day": "Day",
  "night": "Night",
  "rain": "Rain",
- "snow": "Snow"
+ "snow": "Snow",
+ "desc": "Type a Spanish number plate or take a photo to see its year, province and plate type, from 1900 to today. Free, and your photo never leaves your device.",
+ "share": "Share"
 }

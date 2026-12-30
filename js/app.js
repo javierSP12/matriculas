@@ -1,6 +1,6 @@
-import { normalize } from './countries/es.js';
-import { loadSpain } from './data.js';
-import { initLang, t, month, value, cap } from './i18n.js';
+import { load } from './countries/index.js';
+import { initLang, t, value } from './i18n.js';
+import { dateText, typeText, headline } from './text.js';
 import { initScene } from './scene.js';
 import { readPlates } from './ocr.js';
 
@@ -9,14 +9,12 @@ const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls)
 const [scene, car, plate, input, status] = [document.querySelector('.scene'), $('car'), $('plate'), $('input'), $('status')];
 const SVG = 'http://www.w3.org/2000/svg';
 
-// Status messages are kept as keys so they can be shown again in another language.
-let said = '';
-const say = (msg) => { said = msg; status.textContent = typeof msg === 'function' ? msg() : msg ? t(msg) : ''; $('more').hidden = $('result').hidden; };
-let shownResults; let shownPlate;
+const show = (text) => { status.textContent = text; $('more').hidden = $('share').hidden = $('result').hidden; };
+const say = (key) => show(key ? t(key) : '');
 
-let spain;
+let country;
 initScene();
-const ready = Promise.all([loadSpain(), initLang($('lang'), () => { say(said); if (shownResults && !$('result').hidden) render(shownResults); if (shownPlate) explain(shownPlate); })]).then(([s]) => { spain = s; });
+const ready = Promise.all([load('es'), initLang($('lang'))]).then(([c]) => { country = c; });
 ready.catch(() => { status.textContent = t('sLoad'); });
 
 for (let i = 0; i < 12; i++) {                    // EU band stars
@@ -53,31 +51,8 @@ function stick(date) {
   st.classList.add('on'); car.classList.add('sweep', 'nudge', 'flash');
 }
 
-// --- texts ---
-function dateText(d) {
-  if (!d.months) return d.from === d.to ? String(d.from) : `${d.from}–${d.to}`;
-  const [[y1, m1], [y2, m2]] = d.months;
-  if (y1 === y2) return month(m1 === m2 ? m1 : [m1, m2], y1);
-  return `${month(m1, y1)} ${d.recent ? '–' : '/'} ${month(m2, y2)}`;
-}
-// "Matrícula provincial · Madrid", "Guardia Civil · Policía"
-const typeText = (r) => {
-  const province = r.facts.find(([k]) => k === 'fProv');
-  return [r.name, t(r.type), province && value(province[1])].filter(Boolean).join('\u00a0· ');
-};
-
-function headline(r) {
-  if (r.invalid) return t('hNone');
-  if (r.date) return cap(dateText(r.date));
-  if (r.since && r.until) return `${r.since}–${r.until}`;
-  if (r.since) return t('hSince', { a: r.since });
-  if (r.until) return t('hUntil', { a: r.until });
-  return t('hNoDate');
-}
-
 function render(results) {
   const box = $('result'); const [r, ...rest] = results;
-  shownResults = results;
   box.replaceChildren(el('p', 'big', headline(r)), el('p', 'kind', typeText(r)));
   [r.text, r.invalid, r.why].filter(Boolean).forEach((k) => box.append(el('p', '', t(k))));
   if (r.facts.length) {
@@ -100,13 +75,13 @@ function render(results) {
 }
 
 function look(color) {
-  if (!spain) return;
+  if (!country) return;
   const text = input.value.trim();
   if (!text) { say('sEmpty'); input.focus(); return; }
-  const results = spain.analyze(text, { color });
+  const results = country.analyze(text, { color });
   if (!results.length) {
     stick(); paint(); $('result').hidden = true;
-    say(['sFormat', { x: '1234 BCD, M-1234-AB, B-123456' }]);
+    show(t('sFormat', { x: '1234 BCD, M-1234-AB, B-123456' }));
     plate.classList.add('no'); return;
   }
   const r = results[0];
@@ -114,15 +89,15 @@ function look(color) {
   paint(r.plate); render(results);
   stick(r.date);
   if (r.invalid) plate.classList.add('no');
-  say(() => (r.invalid ? t(r.invalid) : `${typeText(r)}: ${r.date ? dateText(r.date) : headline(r)}`));
+  show(r.invalid ? t(r.invalid) : `${typeText(r)}: ${r.date ? dateText(r.date) : headline(r)}`);
   history.replaceState(null, '', `#${encodeURIComponent(input.value.replace(/ /g, '-'))}`);
 }
 
 $('form').addEventListener('submit', (e) => { e.preventDefault(); input.blur(); $('reading').hidden = true; look(); });
-input.addEventListener('input', () => { stick(); paint(); $('result').hidden = true; say(''); });
+input.addEventListener('input', () => { stick(); paint(country?.analyze(input.value)[0]?.plate); $('result').hidden = true; say(''); });
 
 // --- photo ---
-function explain(p) { shownPlate = p; $('readingText').textContent = t(p.valid && p.p > 0.6 ? 'rOk' : 'rDoubt'); }
+function explain(p) { $('readingText').textContent = t(p.valid && p.p > 0.6 ? 'rOk' : 'rDoubt'); }
 let job = 0;
 async function photo(file) {
   if (!file || !file.type.startsWith('image/')) { say('sNotImg'); return; }
@@ -131,7 +106,7 @@ async function photo(file) {
   car.classList.add('busy');
   try {
     await ready; say('sReading');
-    const { bitmap, plates } = await readPlates(file, spain.plausibility);
+    const { bitmap, plates } = await readPlates(file, country.plausibility);
     if (mine !== job) return;
     car.classList.remove('busy');
     if (!plates.length) { say('sNone'); return; }
@@ -159,7 +134,14 @@ addEventListener('drop', (e) => { e.preventDefault(); scene.classList.remove('dr
 // Shareable links: …/#1234-BCD
 function fromHash() {
   const h = decodeURIComponent(location.hash.slice(1));
-  if (h && normalize(h) !== normalize(input.value)) { input.value = h.slice(0, 14); look(); }
+  if (h && h.replace(/\W/g, '') !== input.value.replace(/\W/g, '')) { input.value = h.slice(0, 14); look(); }
 }
+$('share').addEventListener('click', async () => {
+  const data = { text: `${input.value}: ${headline(country.analyze(input.value)[0])}`, url: location.href };
+  try {
+    if (navigator.share) { await navigator.share(data); return; }
+    await navigator.clipboard.writeText(data.url); $('share').classList.add('done'); setTimeout(() => $('share').classList.remove('done'), 1600);
+  } catch { /* cancelled */ }
+});
 $('more').addEventListener('click', (e) => { e.preventDefault(); $('result').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 ready.then(fromHash, () => {}); addEventListener('hashchange', fromHash);

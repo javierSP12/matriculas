@@ -113,5 +113,7 @@
  "day": "Dag",
  "night": "Nacht",
  "rain": "Regen",
- "snow": "Sneeuw"
+ "snow": "Sneeuw",
+ "desc": "Typ een Spaans kenteken of maak een foto en zie het jaar, de provincie en het soort plaat, van 1900 tot nu. Gratis, en je foto blijft op je apparaat.",
+ "share": "Delen"
 }

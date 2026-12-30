@@ -113,5 +113,7 @@
  "day": "Päev",
  "night": "Öö",
  "rain": "Vihm",
- "snow": "Lumi"
+ "snow": "Lumi",
+ "desc": "Kirjuta Hispaania numbrimärk või tee foto: näed aastat, provintsi ja märgi liiki alates 1900. aastast tänaseni. Tasuta ja foto jääb sinu seadmesse.",
+ "share": "Jaga"
 }

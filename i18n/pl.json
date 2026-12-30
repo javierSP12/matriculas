@@ -113,5 +113,7 @@
  "day": "Dzień",
  "night": "Noc",
  "rain": "Deszcz",
- "snow": "Śnieg"
+ "snow": "Śnieg",
+ "desc": "Wpisz hiszpańską tablicę lub zrób zdjęcie: zobaczysz rok, prowincję i rodzaj tablicy, od 1900 do dziś. Za darmo, a zdjęcie zostaje na twoim urządzeniu.",
+ "share": "Udostępnij"
 }

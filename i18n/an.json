@@ -113,5 +113,7 @@
  "day": "Día",
  "night": "Nueit",
  "rain": "Plevia",
- "snow": "Nieu"
+ "snow": "Nieu",
+ "desc": "Escribe una matricula espanyola u fe una foto: veyerás l'anyo, a provincia y o tipo de placa, dende 1900 dica hue. De baldes y sin ninviar a foto.",
+ "share": "Compartir"
 }

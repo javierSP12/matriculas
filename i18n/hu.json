@@ -113,5 +113,7 @@
  "day": "Nappal",
  "night": "Éjszaka",
  "rain": "Eső",
- "snow": "Hó"
+ "snow": "Hó",
+ "desc": "Írj be egy spanyol rendszámot, vagy fotózd le: látod az évet, a tartományt és a rendszám típusát 1900-tól máig. Ingyenes, és a fotó az eszközödön marad.",
+ "share": "Megosztás"
 }

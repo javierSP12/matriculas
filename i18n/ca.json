@@ -113,5 +113,7 @@
  "day": "Dia",
  "night": "Nit",
  "rain": "Pluja",
- "snow": "Neu"
+ "snow": "Neu",
+ "desc": "Escriu una matrícula espanyola o fes una foto: veuràs l'any, la província i el tipus de placa, des del 1900 fins avui. Gratis i sense enviar la foto.",
+ "share": "Comparteix"
 }

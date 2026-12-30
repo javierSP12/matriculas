@@ -1,1 +1,1 @@
-{ "name": "matriculas", "private": true, "type": "module", "scripts": { "test": "node --test", "start": "python3 -m http.server 8000" } }
+{ "name": "matriculas", "private": true, "type": "module", "scripts": { "test": "node --test", "build": "node site/build.mjs", "start": "npm run build && python3 -m http.server 8000 -d dist" } }

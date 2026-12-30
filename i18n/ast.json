@@ -113,5 +113,7 @@
  "day": "Día",
  "night": "Nueche",
  "rain": "Lluvia",
- "snow": "Nieve"
+ "snow": "Nieve",
+ "desc": "Escribi una matrícula española o fai una foto: verás l'añu, la provincia y el tipu de placa, dende 1900 hasta güei. De baldre y ensin unviar la foto.",
+ "share": "Compartir"
 }

@@ -15,25 +15,31 @@ function preferred() {
   return 'es';
 }
 
-export async function setLang(code) {
+export function useDict(code, d) { dict = d; lang = code; }
+
+async function load(code) {
   const r = await fetch(new URL(`../i18n/${code}.json`, import.meta.url));
   if (!r.ok) throw new Error(code);
-  dict = await r.json(); lang = code;
-  document.documentElement.lang = code;
-  document.querySelectorAll('[data-t]').forEach((e) => { e.textContent = t(e.dataset.t); });
-  document.querySelectorAll('[data-t-label]').forEach((e) => { e.setAttribute('aria-label', t(e.dataset.tLabel)); e.title = t(e.dataset.tLabel); });
-  document.title = t(document.documentElement.dataset.title);
+  useDict(code, await r.json());
 }
 
-// Fills the language menu and loads the visitor's language. onChange runs after every switch.
-export async function initLang(select, onChange = () => {}) {
+// The built pages are already written in their language (data-lang). Only the front page (data-auto) adapts to the visitor.
+export async function initLang(select) {
+  const html = document.documentElement; const { root = './', file = '' } = html.dataset;
+  const auto = 'auto' in html.dataset;
   for (const [label, list] of [['España', LANGS.slice(0, 7)], ['Europa', LANGS.slice(7)]]) {
     const g = document.createElement('optgroup'); g.label = label;
     list.forEach(([c, n]) => { const o = new Option(n, c); o.lang = c; g.append(o); });
     select.append(g);
   }
-  select.addEventListener('change', async () => { await setLang(select.value); store.set('lang', select.value); onChange(); });
-  try { await setLang(preferred()); } catch { await setLang('es'); }
+  select.addEventListener('change', () => { store.set('lang', select.value); location.href = `${root}${select.value}/${file}${location.hash}`; });
+  try { await load(auto ? preferred() : html.lang); } catch { await load('es'); }
+  if (auto) {
+    html.lang = lang; document.title = t(html.dataset.title);
+    document.querySelectorAll('[data-t]').forEach((e) => { e.textContent = t(e.dataset.t); });
+    document.querySelectorAll('[data-t-label]').forEach((e) => { e.setAttribute('aria-label', t(e.dataset.tLabel)); e.title = t(e.dataset.tLabel); });
+    document.querySelectorAll('[data-lang-link]').forEach((e) => { e.setAttribute('href', `${root}${lang}/${e.dataset.langLink}`); });
+  }
   select.value = lang;
 }
 

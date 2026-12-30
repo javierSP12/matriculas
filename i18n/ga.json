@@ -113,5 +113,7 @@
  "day": "Lá",
  "night": "Oíche",
  "rain": "Báisteach",
- "snow": "Sneachta"
+ "snow": "Sneachta",
+ "desc": "Scríobh uimhirphláta Spáinneach nó tóg grianghraf: feicfidh tú an bhliain, an cúige agus an cineál pláta, ó 1900 go dtí inniu. Saor in aisce, agus fanann do ghrianghraf ar do ghléas.",
+ "share": "Comhroinn"
 }

@@ -113,5 +113,7 @@
  "day": "Ditë",
  "night": "Natë",
  "rain": "Shi",
- "snow": "Borë"
+ "snow": "Borë",
+ "desc": "Shkruaj një targë spanjolle ose bëj një foto: shiko vitin, provincën dhe llojin e targës, nga 1900 deri sot. Falas, dhe fotoja mbetet në pajisjen tënde.",
+ "share": "Ndaj"
 }

@@ -113,5 +113,7 @@
  "day": "Dia",
  "night": "Noite",
  "rain": "Chuva",
- "snow": "Neve"
+ "snow": "Neve",
+ "desc": "Escreva uma matrícula espanhola ou tire uma foto: verá o ano, a província e o tipo de placa, de 1900 até hoje. Grátis, e a foto não sai do seu dispositivo.",
+ "share": "Partilhar"
 }

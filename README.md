@@ -1,13 +1,29 @@
 # ¿De qué año es esta matrícula?
 
-Static site: type a Spanish plate (or give it a photo) and get its registration date and plate type. No build step, no server; photos are read in the browser.
+Static site: type a Spanish plate (or give it a photo) and get its year and plate type. Photos are read in the browser. Built so other countries can be added.
 
-    npm start    # http://localhost:8000 (opening index.html directly won't work)
+    npm start    # builds to dist/ and serves http://localhost:8000
     npm test
+
+Needs Node 20 or later, no packages.
 
 ## Deploy to GitHub Pages
 
-Push this folder to a repository, then Settings → Pages → Deploy from a branch → `main`, `/ (root)`. All paths are relative, so it works under `/<repo>/`.
+Push this folder to a repository (branch `main` or `master`), then Settings → Pages → Source: **GitHub Actions**. `.github/workflows/pages.yml` tests, builds and publishes on every push, using the address set in Settings → Pages, so a custom domain needs no code change (run the workflow again after setting it).
+
+Once it is live, add the site to Google Search Console and submit `sitemap.xml`.
+
+## What gets built
+
+`site/build.mjs` writes, from `index.html` and `info.html`:
+
+- `/<language>/` and `/<language>/info.html`: 40 languages, linked to each other for search engines. The bare address adapts to the visitor's browser.
+- `/es/espana/…`: tables by province and by year, plate types and the latest plate, from `site/countries/es.mjs`.
+- `sitemap.xml`, `robots.txt`, canonical links and share previews (`img/og.jpg`).
+
+## Promo video
+
+`python3 promo/video.py es your-address.com` records a 26-second vertical video from the real site (needs Python Playwright, Chrome and ffmpeg). `en` makes the English one.
 
 ## Monthly update
 
@@ -24,7 +40,7 @@ These are third-party compilations, not a DGT register.
 
 ## Languages
 
-`js/i18n.js` lists the 40 languages; each has a file in `i18n/` with the same keys as `es.json` (`npm test` checks this). The visitor's browser language is used unless they pick another; `?lang=ca` forces one.
+`js/i18n.js` lists the 40 languages; each has a file in `i18n/` with the same keys as `es.json` (`npm test` checks this). The visitor's browser language is used unless they pick another; `/ca/` is always Catalan.
 
 ## Scene
 
@@ -32,4 +48,8 @@ These are third-party compilations, not a DGT register.
 
 ## Adding a country
 
-Write `js/countries/<cc>.js` with the same `analyze` / `plausibility` functions as `es.js`, and its data under `data/<cc>/`. The plate reader already handles other Latin-alphabet plates.
+1. Write `js/countries/<cc>.js` with the same `analyze` / `plausibility` functions as `es.js`, and its data under `data/<cc>/`.
+2. Add it to `js/countries/index.js`, with sample plates.
+3. Optionally write `site/countries/<cc>.mjs` for its reference pages, in the language people there search in. They go to `/<language>/<country>/`.
+
+Still tied to Spain and to change with the second country: `app.js` loads only `es`, the blue band shows "E", the sticker is the Spanish ITV one, and the texts in `i18n/` say "Spanish plate". The plate reader already handles other Latin-alphabet plates.
