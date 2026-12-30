@@ -246,3 +246,10 @@ button, .photo { font: 600 1.0625rem/1 Barlow, sans-serif; border-radius: 6px; b
 .bar .playBtn { position: relative; } .playBtn.new::after { content: ""; position: absolute; top: -4px; right: -4px; width: 13px; height: 13px; border-radius: 50%; background: #c0222a; border: 2px solid #fff; }
 .games { display: grid; gap: .7rem; } .game-one { display: grid; gap: .2rem; padding: .85rem 1rem; border: 2px solid transparent; border-radius: 8px; background: #fff; color: var(--ink); text-decoration: none; font: 500 1rem/1.25 Barlow, system-ui, sans-serif; } .game-one b { font-size: 1.2rem; font-weight: 600; } .game-one small { font-size: .95rem; color: var(--soft); } .game-one small:empty { display: none; }
 .game-one:hover, .game-one:focus-visible { border-color: var(--ink); outline: 0; } .game-one.first { background: #ffd617; color: #1c2321; } .game-one.first small { color: #1c2321; }
+/* iPhone: 100dvh ends above Safari's floating toolbar but the page shows through it, so the road carries on --under it.
+   svh, not dvh: the car keeps its size when the toolbar shrinks. */
+@supports (-webkit-touch-callout: none) and (height: 100svh) { @media (max-width: 640px) and (max-aspect-ratio: 3/4) {
+  .scene { --under: max(110px, 100lvh - 100svh); --horizon: calc(23% + .77 * var(--under)); min-height: calc(100svh + var(--under)); padding-bottom: calc(58px + var(--under)); }
+  .foot { bottom: var(--under); } .car { --vh: 100svh; }
+} }
+@supports (-webkit-touch-callout: none) and (height: 100svh) { @media (max-width: 640px) and (max-aspect-ratio: 3/4) and (max-height: 700px) { .scene { padding-bottom: calc(84px + var(--under)); } } }

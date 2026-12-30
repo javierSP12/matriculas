@@ -24,7 +24,7 @@ Once it is live, add the site to Google Search Console and submit `sitemap.xml`.
 
 ## Map game
 
-`/<language>/play.html` (`site/templates/play.html`, `js/play.js`, `css/play.css`): five plates, tap the country, then its region and year. `js/rounds.js` invents the plates from `SHAPES`, checks them with the same country modules as the detector, and drops any that looks identical in another country. 5000 points a round: 3000 for the country (less with distance), 2000 for region and year.
+`/<language>/play.html` (`site/templates/play.html`, `js/play.js`, `css/play.css`): five plates, tap the country, then its region and year. `js/rounds.js` invents the plates from `SHAPES`, checks them with the same country modules as the detector, and drops any that looks identical in another country. 5000 points a round: 3000 for the country (less with distance), 2000 for region and year. Speed adds up to 1000 more (`timeBonus`), in proportion to the points earned: full for the first 3 seconds, nothing after 20. The clock (`js/clock.js`) stops between questions and running out has no other penalty.
 
 The region is picked on a map for the countries in `data/regions/` (Natural Earth 1:10m provinces, same projection; `n` holds the region names used by the country module) and from four options elsewhere.
 
@@ -36,7 +36,7 @@ The region is picked on a map for the countries in `data/regions/` (Natural Eart
 
 ## Older or newer game
 
-`/<language>/older.html` (`site/templates/older.html`, `js/older.js`): one plate shows its year, the visitor says whether the next is older or newer, and a mistake ends the streak. `nextPlate` in `js/rounds.js` only uses plates dated within ten years whose dates don't overlap; the gap starts at 10 years and shrinks to 1. Beginners see the country; in Pro it is hidden until the answer, and plates that fit another country are left out. The best streak of each level stays in the browser (`localStorage`).
+`/<language>/older.html` (`site/templates/older.html`, `js/older.js`): one plate shows its year, the visitor says whether the next is older or newer, and a mistake ends the streak. `nextPlate` in `js/rounds.js` only uses plates dated within ten years whose dates don't overlap; the gap starts at 10 years and shrinks to 1. Beginners see the country; in Pro it is hidden until the answer, and plates that fit another country are left out. Points and streak are separate scores: a right answer is worth 100, plus up to 100 for close dates and up to 100 for answering within 10 seconds (`duelPoints`). The best of each, per level, stays in the browser (`localStorage`).
 
 ## Promo video
 

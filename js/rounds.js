@@ -74,7 +74,15 @@ export function nextPlate(modules, last, streak = 0, blind = false, random = Mat
   return spare;
 }
 
-// 5000 points a round: 3000 for the country and 2000 for the rest.
+// A round of the map game: up to 1000 more for speed, in proportion to the points earned, so rushing a wrong answer doesn't pay.
+export const ROUND_TIME = 20; export const ROUND_MAX = 6000;
+export const timeBonus = (points, secs) => Math.round(points / 5 * within(secs, 3, ROUND_TIME) / 10) * 10;
+// Older or newer: 100 for being right, up to 100 for close dates and up to 100 for speed.
+export const DUEL_TIME = 10;
+export const duelPoints = (gap, secs) => 100 + Math.round(10 * Math.max(0, 1 - (Math.abs(gap) - 1) / 20)) * 10 + Math.round(10 * within(secs, 1, DUEL_TIME)) * 10;
+const within = (secs, free, limit) => Math.min(1, Math.max(0, (limit - secs) / (limit - free)));   // 1 during the first `free` seconds, 0 at the limit
+
+// 5000 points a round before the time bonus: 3000 for the country and 2000 for the rest.
 export const countryPoints = (km) => (km === 0 ? 3000 : Math.round(1800 * Math.exp(-km / 700) / 10) * 10);
 export const regionPoints = (km, max) => (km === 0 ? max : Math.round((max / 2) * Math.exp(-km / 150) / 10) * 10);
 export const yearPoints = (year, { from, to }, max) => Math.max(0, Math.round(max * (1 - Math.max(from - year, year - to, 0) / 12) / 10) * 10);

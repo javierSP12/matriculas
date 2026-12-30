@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { COUNTRIES } from '../js/countries/index.js';
 import { written } from '../js/countries/guess.js';
-import { makeRounds, nextPlate, yearsBetween, countryPoints, yearPoints } from '../js/rounds.js';
+import { makeRounds, nextPlate, yearsBetween, countryPoints, yearPoints, timeBonus, duelPoints } from '../js/rounds.js';
 import { dayNumber, seeded, squares } from '../js/daily.js';
 
 const read = (f) => JSON.parse(fs.readFileSync(new URL(`../data/${f}.json`, import.meta.url)));
@@ -32,6 +32,11 @@ test('region maps use the names of the plates', () => {
 test('points', () => {
   assert.equal(countryPoints(0), 3000); assert.ok(countryPoints(300) > countryPoints(1500)); assert.ok(countryPoints(1) < 3000);
   assert.equal(yearPoints(2016, { from: 2015, to: 2016 }, 1000), 1000); assert.equal(yearPoints(1970, { from: 2015, to: 2016 }, 1000), 0); assert.equal(yearPoints(2012, { from: 2015, to: 2016 }, 1000), 750);
+});
+test('speed is worth points, but only with a good answer', () => {
+  assert.equal(timeBonus(5000, 3), 1000); assert.equal(timeBonus(5000, 20), 0); assert.equal(timeBonus(5000, 500), 0); assert.equal(timeBonus(0, 1), 0);
+  assert.ok(timeBonus(5000, 6) > timeBonus(5000, 15)); assert.ok(timeBonus(5000, 10) > timeBonus(2000, 10));
+  assert.equal(duelPoints(1, 0), 300); assert.equal(duelPoints(-1, 0), 300); assert.equal(duelPoints(40, 99), 100); assert.ok(duelPoints(3, 2) > duelPoints(15, 2)); assert.ok(duelPoints(3, 2) > duelPoints(3, 8));
 });
 test('older or newer: always one right answer, both ways, and closer as the streak grows', () => {
   let older = 0; let n = 0; const gaps = { start: [], end: [] };

@@ -3,12 +3,14 @@ import { load, COUNTRIES } from './countries/index.js';
 import { initLang, t, lang, countryName, store } from './i18n.js';
 import { dayNumber, seeded, played, save, daysRun, finishDay, untilTomorrow, squares, number, shareButton } from './daily.js';
 import { drawPlate } from './plate.js';
-import { makeRounds, countryPoints, regionPoints, yearPoints, YEARS } from './rounds.js';
+import { makeRounds, countryPoints, regionPoints, yearPoints, timeBonus, ROUND_TIME, ROUND_MAX, YEARS } from './rounds.js';
+import { gameClock } from './clock.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const button = (cls, text, onclick) => { const b = el('button', cls, text); b.type = 'button'; b.onclick = onclick; return b; };
 const SVG = 'http://www.w3.org/2000/svg';
+const watch = gameClock($('clock'), ROUND_TIME);
 const svg = $('map'); const panel = $('panel'); const list = $('guess');
 
 let daily = location.hash !== '#free'; let day; let clock;
@@ -77,7 +79,7 @@ function leave() {                                  // back from the regions to 
   flight += 1; zones = null; zone = null; $('zones').replaceChildren(); delete svg.dataset.mode; svg.querySelectorAll('.gone').forEach((p) => p.classList.remove('gone')); look(0, 0, 1);
 }
 function start() {
-  clearInterval(clock); day = dayNumber(); const done = daily ? played(day) : [];
+  clearInterval(clock); watch.hold(); day = dayNumber(); const done = daily ? played(day) : [];
   $('levels').querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', (b.dataset.level === 'daily') === daily));
   rounds = daily ? makeRounds(modules, 5, seeded(day)) : makeRounds(modules, 5);
   rounds.forEach((q, i) => { q.points = done[i] ?? 0; if (q.region && i >= done.length) q.map = regionsOf(q.cc); }); at = Math.min(done.length, rounds.length); total = done.reduce((a, b) => a + b, 0); document.body.classList.remove('over'); $('end').replaceChildren(); if (at < rounds.length) question(); else finish();
@@ -86,10 +88,10 @@ function question() {
   const q = rounds[at]; q.points = 0; chosen = null; open = true; score(); leave();
   svg.querySelectorAll('.sel, .good, .bad').forEach((p) => p.classList.remove('sel', 'good', 'bad')); $('line').setAttribute('d', '');
   const c = modules[q.cc]; $('sign').replaceChildren(drawPlate(c, q.result, 'big secret'));
-  list.value = ''; const row = el('div', 'row'); const ok = button('go', t('gOk'), answer); ok.id = 'ok'; ok.disabled = true; row.append(list, ok); panel.replaceChildren(el('p', 'ask', t('gTap')), row);
+  list.value = ''; const row = el('div', 'row'); const ok = button('go', t('gOk'), answer); ok.id = 'ok'; ok.disabled = true; row.append(list, ok); panel.replaceChildren(el('p', 'ask', t('gTap')), row); watch.restart();
 }
 function answer() {
-  const q = rounds[at]; if (!chosen || !open) return; open = false;
+  const q = rounds[at]; if (!chosen || !open) return; open = false; watch.hold();
   const [a, b] = [map.countries[chosen].c, map.countries[q.cc].c]; const right = chosen === q.cc;
   const km = right ? 0 : Math.max(1, Math.round(Math.hypot(a[0] - b[0], a[1] - b[1]) / map.km / 10) * 10); const points = countryPoints(km);
   fly([0, 0, map.w, map.h]); shapes[chosen].classList.remove('sel'); if (!right) { shapes[chosen].classList.add('bad'); $('line').setAttribute('d', `M${a}L${b}`); } shapes[q.cc].classList.add('good'); shapes[q.cc].parentNode.append(shapes[q.cc]);
@@ -100,10 +102,12 @@ function answer() {
 function verdict(right, text, detail, points) {
   const p = el('p', `verdict ${right ? 'yes' : 'no'}`); p.append(el('b', '', text), el('span', '', [detail, `+${number(points)}`].filter(Boolean).join(' · '))); return p;
 }
-function add(points) { rounds[at].points += points; total += points; score(); }
+function add(points) { watch.hold(); rounds[at].points += points; total += points; score(); }
 function bonus(q, left, max, done) {
   const [what, ...rest] = left;
   if (!what) {
+    const secs = Math.round(watch.secs()); const extra = timeBonus(rounds[at].points, watch.secs()); add(extra);
+    const speed = el('p', 'verdict time'); speed.append(el('b', '', `⏱ ${secs} s`), el('span', '', `+${number(extra)}`)); done = [...done, speed];
     if (daily) save(day, rounds.slice(0, at + 1).map((x) => x.points));   // a reload goes on from here
     const next = button('go', t('gNext'), () => { at += 1; if (at < rounds.length) question(); else finish(); });
     panel.replaceChildren(...done, next); next.focus({ preventScroll: true }); return;
@@ -121,7 +125,7 @@ function bonus(q, left, max, done) {
     box.append(...q.region.options.map((name) => button('', name, () => {
       const right = name === q.region.name; add(right ? max : 0); bonus(q, rest, max, [...done, verdict(right, q.region.name, right ? '' : `✗ ${name}`, right ? max : 0)]);
     })));
-    panel.replaceChildren(...done, el('p', 'ask', t('fReg')), box); box.firstChild.focus({ preventScroll: true }); return;
+    panel.replaceChildren(...done, el('p', 'ask', t('fReg')), box); watch.run(); box.firstChild.focus({ preventScroll: true }); return;
   }
   const row = el('div', 'row'); const out = el('output', 'year', '1995'); const range = el('input'); Object.assign(range, { type: 'range', min: YEARS[0], max: YEARS[1], step: 1, value: 1995 }); range.setAttribute('aria-label', t('gYear'));
   range.oninput = () => { out.textContent = range.value; };
@@ -131,7 +135,7 @@ function bonus(q, left, max, done) {
     const guess = Number(range.value); const points = yearPoints(guess, q.year, max); const right = guess >= q.year.from && guess <= q.year.to; add(points);
     bonus(q, rest, max, [...done, verdict(right, q.year.from === q.year.to ? String(q.year.from) : `${q.year.from}–${q.year.to}`, right ? '' : `✗ ${guess}`, points)]);
   }));
-  const ask = el('p', 'ask', t('gYear')); ask.append(' ', out); panel.replaceChildren(...done, ask, row); range.focus({ preventScroll: true });
+  const ask = el('p', 'ask', t('gYear')); ask.append(' ', out); panel.replaceChildren(...done, ask, row); watch.run(); range.focus({ preventScroll: true });
 }
 function askZone(q, m, rest, max, done) {
   const paths = m.regions.map((x, i) => { const p = document.createElementNS(SVG, 'path'); p.setAttribute('d', x.d); if (x.n.length) p.dataset.zone = i; return p; });
@@ -149,7 +153,7 @@ function askZone(q, m, rest, max, done) {
   ok.disabled = true;
   m.pick = (i) => { paths[zone]?.classList.remove('sel'); zone = i; paths[i].classList.add('sel'); $('zones').append(paths[i]); names.value = i; ok.disabled = false; };
   names.onchange = () => { if (names.value) m.pick(Number(names.value)); };
-  const row = el('div', 'row'); row.append(names, ok); panel.replaceChildren(...done, row);
+  const row = el('div', 'row'); row.append(names, ok); panel.replaceChildren(...done, row); watch.run();
 }
 function finish() {
   document.body.classList.add('over'); panel.replaceChildren(); $('score').textContent = '';
@@ -157,9 +161,9 @@ function finish() {
     const a = el('a', 'pick-one'); a.href = `./#${q.cc === 'es' ? '' : `${q.cc}/`}${encodeURIComponent(q.text.replace(/ /g, '-'))}`;
     a.append(drawPlate(modules[q.cc], q.result), el('span', 'pick-name', countryName(q.cc)), el('b', '', number(q.points))); return a;
   });
-  const big = el('p', 'total', number(total)); big.append(el('small', '', ` / ${number(rounds.length * 5000)}`));
+  const big = el('p', 'total', number(total)); big.append(el('small', '', ` / ${number(rounds.length * ROUND_MAX)}`));
   const marks = squares(rounds.map((q) => q.points)); const show = el('p', 'result-row', marks); show.setAttribute('aria-hidden', 'true');
-  const share = shareButton(`${t('game')}${daily ? ` #${day}` : ''}\n${marks} ${number(total)} / ${number(rounds.length * 5000)}`); const other = el('a', 'more-game', t('older')); other.href = 'older.html';
+  const share = shareButton(`${t('game')}${daily ? ` #${day}` : ''}\n${marks} ${number(total)} / ${number(rounds.length * ROUND_MAX)}`); const other = el('a', 'more-game', t('older')); other.href = 'older.html';
   if (daily) {
     finishDay(day); const run = el('p', 'streak', t('gDays', { p: number(daysRun(day)) })); const wait = el('p', 'streak');
     const tick = () => { if (dayNumber() !== day) { start(); return; } wait.textContent = t('gWait', { p: untilTomorrow() }); }; tick(); clock = setInterval(tick, 15000);
